@@ -139,7 +139,7 @@
     },
     {
       "account": "Citedu全媒",
-      "query": "\"Citedu全媒\" 微信公众号 最新文章 2026-11-19 至 2026-11-29；搜索服务失败，使用公开索引原文入口继续核验",
+      "query": "\"Citedu全媒\" 微信公众号 最新文章 2026-11-19 至 2026-11-30；搜索服务失败，使用公开索引原文入口继续核验",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [],
       "rejections": [
@@ -168,39 +168,15 @@
     },
     {
       "account": "教育技术学自留地",
-      "query": "\"教育技术学自留地\" 微信公众号 最新文章 2026-11-19 至 2026-11-29；搜索服务失败，使用公开索引原文入口继续核验",
-      "status": "确认目标账号来源 3 条；期刊线索/领域补充 0 条",
+      "query": "\"教育技术学自留地\" 微信公众号 最新文章 2026-11-19 至 2026-11-30；搜索服务失败，使用公开索引原文入口继续核验",
+      "status": "确认目标账号来源 1 条；期刊线索/领域补充 0 条",
       "sources": [
         {
           "id": 1,
-          "url": "https://mp.weixin.qq.com/s/dlDPA7DNtayHvqHJT9Lc6A",
-          "title": "在一个人工智能主导的社会中，我们如何才能重新学会独立思考？这篇推文的10个建议，让我们重新与自己的内心建立联系",
+          "url": "https://mp.weixin.qq.com/s/gQP9WUiNRf0cGKOiFQM8pA",
+          "title": "一位思想者与人工智能的对话：数字时代文学与人文思想者的伟大反击",
           "search_estimated_date": null,
-          "publication_date": "2026-11-29T08:28:00+08:00",
-          "author": "自留地君",
-          "publisher": "教育技术学自留地",
-          "biz": "MzUxMjA0NTU4Mw==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "公开文章索引（原文待核验）"
-        },
-        {
-          "id": 2,
-          "url": "https://mp.weixin.qq.com/s/MVZKOHKn3FnUrLw0GtFbJw",
-          "title": "安装这个Skill, 上传你的讲义，再配上一张你的正脸照片，它自动给你生成带口语化讲稿和丝滑配音，超级哇塞的数字人讲课视频",
-          "search_estimated_date": null,
-          "publication_date": "2026-11-28T07:59:00+08:00",
-          "author": "自留地君",
-          "publisher": "教育技术学自留地",
-          "biz": "MzUxMjA0NTU4Mw==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "公开文章索引（原文待核验）"
-        },
-        {
-          "id": 3,
-          "url": "https://mp.weixin.qq.com/s/1ErC0nHfbKBPwPj_aM6uzw",
-          "title": "人工智能不会摧毁思维，摧毁思维的是滥用。历史上技术恐慌反复出现，学校教育往往以旧能力为目标，要求新技术为其让路",
-          "search_estimated_date": null,
-          "publication_date": "2026-11-27T08:04:00+08:00",
+          "publication_date": "2026-11-30T08:00:00+08:00",
           "author": "自留地君",
           "publisher": "教育技术学自留地",
           "biz": "MzUxMjA0NTU4Mw==",
@@ -209,6 +185,9 @@
         }
       ],
       "rejections": [
+        "跳过已收录或重复链接",
+        "跳过已收录或重复链接",
+        "跳过已收录或重复链接",
         "跳过已收录或重复链接",
         "跳过已收录或重复链接",
         "跳过已收录或重复链接",
@@ -328,17 +307,17 @@
     "spark-x2.5-4b": 1,
     "spark-x2.5-1.7b": 1
   },
-  "included": 3,
-  "confirmed": 3,
-  "report": "2026-11-29_latest.md",
+  "included": 1,
+  "confirmed": 1,
+  "report": "2026-11-30_latest.md",
   "expanded": 0,
-  "merged_entries": 46,
+  "merged_entries": 47,
   "current_entries": 6,
-  "new_entries": 3,
+  "new_entries": 1,
   "archived_reports": 1,
   "briefing_error": "",
   "window_start": "2026-11-19",
-  "window_end": "2026-11-29T16:17:52.958677+08:00",
+  "window_end": "2026-11-30T17:26:16.910303+08:00",
   "discovery_events": [
     {
       "stage": "list",
@@ -419,6 +398,12 @@
     {
       "stage": "detail",
       "account": "Citedu全媒",
+      "status": "ok",
+      "links": 1
+    },
+    {
+      "stage": "detail",
+      "account": "教育技术学自留地",
       "status": "ok",
       "links": 1
     },
