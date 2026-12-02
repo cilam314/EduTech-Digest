@@ -3,147 +3,643 @@
   "accounts": [
     {
       "account": "电化教育研究",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；Tavily: api.tavily.com: HTTP 432（请查看提供商控制台的余额及错误说明）；spark-x2.5-4b: 星火未返回可解析的结构化信源；不将模型生成的链接当作已核验搜索结果；spark-x2.5-1.7b: 星火未返回可解析的结构化信源；不将模型生成的链接当作已核验搜索结果",
-      "sources": [],
-      "rejections": [],
-      "failed": true
+      "query": "\"电化教育研究\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"e-EducationResearch\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://mp.weixin.qq.com/s/1pbsb_VnWpOp8uppTTlo1A",
+          "title": "「年终学术盛宴」2026年度中国教育学十大学术热点评选活动开始啦！",
+          "search_estimated_date": null,
+          "publication_date": "2026-11-03T12:19:10+08:00",
+          "author": "人大书报资料中心",
+          "publisher": "电化教育研究",
+          "biz": "MzI5NjA1MzAyMA==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "用户样例/未记录"
+        },
+        {
+          "id": 2,
+          "url": "https://mp.weixin.qq.com/s/7y-3LTC3rRdxVBRlltfHcQ",
+          "title": "周六开播 | 兰州交通大学：GenAI时代的翻译产学新生态沙龙",
+          "search_estimated_date": null,
+          "publication_date": "2025-07-01T11:59:23+08:00",
+          "author": null,
+          "publisher": "翻译技术教育研究院",
+          "biz": "Mzg5NzcyMzQ3Nw==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        }
+      ],
+      "rejections": [
+        "候选2：账号标识不匹配或不可核实，未调用模型",
+        "未通过相关性、正文或发布日期筛选；不等于账号无更新"
+      ]
     },
     {
       "account": "开放教育研究",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
+      "query": "\"开放教育研究\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"gh_4f7e73e58c41\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
+      "sources": [
+        {
+          "id": 3,
+          "url": "https://mp.weixin.qq.com/s/-mT4DwKCBtrloSkn5aXv7g",
+          "title": "好课上新、体验焕新、服务暖心！第二届上海老年学习课程展11月2日开幕",
+          "search_estimated_date": null,
+          "publication_date": "2026-10-31T08:00:00+08:00",
+          "author": null,
+          "publisher": "开放教育研究",
+          "biz": "Mzg3NDU5MzU5Ng==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "用户样例/未记录"
+        },
+        {
+          "id": 4,
+          "url": "https://mp.weixin.qq.com/s/v_s_QaGSaozyZLV7ojb-sw",
+          "title": "“未来共创 教育向新：AI时代的全球教育趋势对问”主题论坛圆满落幕",
+          "search_estimated_date": null,
+          "publication_date": "2025-07-04T16:27:27+08:00",
+          "author": null,
+          "publisher": "上海交通大学出版社",
+          "biz": "MzA5MzI5NzQxNQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 5,
+          "url": "https://mp.weixin.qq.com/s/gJzAqULBC-UsVg8LuiTzXw",
+          "title": "人工智能与未来教育前沿研究｜杨海燕 李涛：ChatGPT教学应用：场景、局限与突破策略",
+          "search_estimated_date": null,
+          "publication_date": "2023-08-24T10:43:48+08:00",
+          "author": "编辑部",
+          "publisher": "中国教育信息化",
+          "biz": "MjM5MDExNTE2Nw==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        }
+      ],
+      "rejections": [
+        "候选4：账号标识不匹配或不可核实，未调用模型",
+        "候选5：账号标识不匹配或不可核实，未调用模型",
+        "日期未知或超出本期；且不是明确标有目标期刊名的期号/目录",
+        "未通过相关性、正文或发布日期筛选；不等于账号无更新"
+      ]
     },
     {
       "account": "现代远程教育研究",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
+      "query": "\"现代远程教育研究\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"xdyjyj\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
+      "sources": [
+        {
+          "id": 6,
+          "url": "https://mp.weixin.qq.com/s/Ng8lK8QeHvnpHZCNQng69Q",
+          "title": "「年终学术盛宴」2026年度中国教育学十大学术热点评选活动开始啦！",
+          "search_estimated_date": null,
+          "publication_date": "2026-11-03T11:20:40+08:00",
+          "author": "人大书报资料中心",
+          "publisher": "现代远程教育研究",
+          "biz": "MzIwMTQzMjY3OA==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "用户样例/未记录"
+        },
+        {
+          "id": 7,
+          "url": "https://mp.weixin.qq.com/s/OnzKKpDo2Y58ht9JfVN58g",
+          "title": "元宇宙学习空间构建：从“身体技术”到“技术身体”的范式转换",
+          "search_estimated_date": null,
+          "publication_date": "2025-11-17T00:00:00+08:00",
+          "author": "李小祖逸",
+          "publisher": "教育学人AIED",
+          "biz": "MzIxMDY1NDk4MQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 8,
+          "url": "https://mp.weixin.qq.com/s/7y-3LTC3rRdxVBRlltfHcQ",
+          "title": "周六开播 | 兰州交通大学：GenAI时代的翻译产学新生态沙龙",
+          "search_estimated_date": null,
+          "publication_date": "2025-07-01T11:59:23+08:00",
+          "author": null,
+          "publisher": "翻译技术教育研究院",
+          "biz": "Mzg5NzcyMzQ3Nw==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        }
+      ],
+      "rejections": [
+        "候选7：账号标识不匹配或不可核实，未调用模型",
+        "候选8：账号标识不匹配或不可核实，未调用模型",
+        "未通过相关性、正文或发布日期筛选；不等于账号无更新"
+      ]
     },
     {
       "account": "远程教育杂志",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
+      "query": "\"远程教育杂志\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"ycjyzz_zju\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
+      "sources": [
+        {
+          "id": 9,
+          "url": "https://mp.weixin.qq.com/s/jSUn-dEhZdW8KORO4OAOoA",
+          "title": "「年终学术盛宴」2026年度中国教育学十大学术热点评选活动开始啦！",
+          "search_estimated_date": null,
+          "publication_date": "2026-11-03T13:07:03+08:00",
+          "author": "人大书报资料中心",
+          "publisher": "远程教育杂志",
+          "biz": "Mzk1NzEyMzcwOA==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "用户样例/未记录"
+        }
+      ],
+      "rejections": [
+        "未通过相关性、正文或发布日期筛选；不等于账号无更新"
+      ]
     },
     {
       "account": "现代教育论丛",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
+      "query": "\"现代教育论丛\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"gh_e810783647a0\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
+      "sources": [
+        {
+          "id": 10,
+          "url": "https://mp.weixin.qq.com/s/r2HdwVqrtjhNHTQ8X3Ye1w",
+          "title": "「年终学术盛宴」2026年度中国教育学十大学术热点评选活动开始啦！",
+          "search_estimated_date": null,
+          "publication_date": "2026-11-03T17:34:39+08:00",
+          "author": "人大书报资料中心",
+          "publisher": "现代教育论丛",
+          "biz": "Mzg3NzU1MTQ4MA==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "用户样例/未记录"
+        }
+      ],
+      "rejections": [
+        "未通过相关性、正文或发布日期筛选；不等于账号无更新"
+      ]
     },
     {
       "account": "教育技术学",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
+      "query": "\"教育技术学\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"JYJSX2014\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
+      "sources": [
+        {
+          "id": 11,
+          "url": "https://mp.weixin.qq.com/s/x0BE5CjY7PRj6MSfYunJrA",
+          "title": "重磅！科大讯飞与西北师范大学举行签约揭牌仪式",
+          "search_estimated_date": null,
+          "publication_date": "2021-04-01T20:55:44+08:00",
+          "author": null,
+          "publisher": "科大讯飞智慧教育",
+          "biz": "MzA5NjYyMTA0OA==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 12,
+          "url": "https://mp.weixin.qq.com/s/jOEt6bBOsdKhPLaj7SAkZw",
+          "title": "2025年天津师范大学专业排名一览表",
+          "search_estimated_date": null,
+          "publication_date": "2025-06-19T15:24:45+08:00",
+          "author": null,
+          "publisher": "ABC排名",
+          "biz": "MzkwODM2NTU0Mw==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 13,
+          "url": "https://mp.weixin.qq.com/s/JO9NlSDh1v9TMkE1MgVEig",
+          "title": "2024届秋季双选会 | 名企齐聚！立秋来聘,硕果可期!",
+          "search_estimated_date": null,
+          "publication_date": "2023-11-09T09:40:09+08:00",
+          "author": null,
+          "publisher": "深圳大学学生会",
+          "biz": "MzI5MTc4Mjc1MQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 14,
+          "url": "https://mp.weixin.qq.com/s/CXgcMbDL8XDNv_VMO08uSg",
+          "title": "华师转专业方案公布！不容错过！",
+          "search_estimated_date": null,
+          "publication_date": "2023-03-09T18:06:03+08:00",
+          "author": "华南师大新闻社",
+          "publisher": "晚安华师",
+          "biz": "MzA5NTYyNDgxMQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 15,
+          "url": "https://mp.weixin.qq.com/s/w3FgKGe-dnUQChEzl_wy3Q",
+          "title": "GPT-5.6指令来袭！30个顶配提示词，半小时找到论文选题",
+          "search_estimated_date": null,
+          "publication_date": "2026-07-11T15:00:00+08:00",
+          "author": "全息学术",
+          "publisher": "学术AI大模型",
+          "biz": "Mzk0Mzc2MDQzOA==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        }
+      ],
+      "rejections": [
+        "跳过已收录或重复链接",
+        "候选11：账号标识不匹配或不可核实，未调用模型",
+        "候选12：账号标识不匹配或不可核实，未调用模型",
+        "候选13：账号标识不匹配或不可核实，未调用模型",
+        "候选14：账号标识不匹配或不可核实，未调用模型",
+        "候选15：账号标识不匹配或不可核实，未调用模型",
+        "未通过相关性、正文或发布日期筛选；不等于账号无更新"
+      ]
     },
     {
       "account": "西大教技",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
+      "query": "\"西大教技\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"xndxjyjs\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
+      "sources": [
+        {
+          "id": 16,
+          "url": "https://mp.weixin.qq.com/s/6l99L4KXbXmhRw-knAYyaA",
+          "title": "教育技术学院罗江华教授团队在教育技术顶级期刊《Computers&Education》发表高水平论文",
+          "search_estimated_date": null,
+          "publication_date": "2026-10-15T15:00:00+08:00",
+          "author": null,
+          "publisher": "西大教技",
+          "biz": "MzIzMjMwNDA3Mw==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "用户样例/未记录"
+        }
+      ],
+      "rejections": [
+        "候选16：页面发布日期2026-10-15超出本期，未调用模型",
+        "未通过相关性、正文或发布日期筛选；不等于账号无更新"
+      ]
     },
     {
       "account": "国际与比较教育研究所",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
+      "query": "\"国际与比较教育研究所\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"Edu-in\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
+      "sources": [
+        {
+          "id": 17,
+          "url": "https://mp.weixin.qq.com/s/54xsvs74irYgMAWm0x8sXg",
+          "title": "UNECSO发布全球学校性教育调查报告",
+          "search_estimated_date": null,
+          "publication_date": "2026-10-30T08:30:00+08:00",
+          "author": "IFRGE",
+          "publisher": "国际与比较教育研究所",
+          "biz": "MjM5MjM2NjM1Nw==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "用户样例/未记录"
+        },
+        {
+          "id": 18,
+          "url": "https://mp.weixin.qq.com/s/O72SmkaeAjFnlNdlck5Qtw",
+          "title": "如何免费获取 .edu 邮箱",
+          "search_estimated_date": null,
+          "publication_date": "2026-04-20T09:43:29+08:00",
+          "author": "麒之麟",
+          "publisher": "N学无止界",
+          "biz": "Mzk0MTY4NzcxMQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 19,
+          "url": "https://mp.weixin.qq.com/s/W7ldNHJCpAYR5s8enU_1Dw",
+          "title": "2026 最值得用的 AI Cloud IDE——Replit 介绍 + .edu 邮箱申请半价订阅一步到位",
+          "search_estimated_date": null,
+          "publication_date": "2026-07-05T11:51:25+08:00",
+          "author": "edumails.cn",
+          "publisher": "edumail",
+          "biz": "MzkzNjI5MjA2NA==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 20,
+          "url": "https://mp.weixin.qq.com/s/N87UmYnX6tHEZa4Z0y_-4Q",
+          "title": "NVIDIA Foundation4D：一个模型同时做深度、3D 检测、Occupancy 和 3DGS，长视频还能全局优化轨迹",
+          "search_estimated_date": null,
+          "publication_date": "2026-11-04T19:30:00+08:00",
+          "author": "自动驾驶前线",
+          "publisher": "计算机视觉life",
+          "biz": "MzIxOTczOTM4NA==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 21,
+          "url": "https://mp.weixin.qq.com/s/xrAGXQSxJikdpnhSLcONcQ",
+          "title": "edu漏洞挖掘实战案例分享",
+          "search_estimated_date": null,
+          "publication_date": "2025-10-29T19:04:01+08:00",
+          "author": "风*涯",
+          "publisher": "陌笙不太懂安全",
+          "biz": "Mzk1NzgzMjkxOQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 22,
+          "url": "https://mp.weixin.qq.com/s/HPoU5m3aV9Ctlob3KBxSdg",
+          "title": "Explore Teaching Jobs at the ISS EDU EXPO Shanghai | January 10",
+          "search_estimated_date": null,
+          "publication_date": "2026-01-05T17:00:00+08:00",
+          "author": null,
+          "publisher": "ThatsShanghai",
+          "biz": "MzIyNzIxMzIzOA==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        }
+      ],
+      "rejections": [
+        "候选17：页面发布日期2026-10-30超出本期，未调用模型",
+        "候选18：账号标识不匹配或不可核实，未调用模型",
+        "候选19：账号标识不匹配或不可核实，未调用模型",
+        "候选20：账号标识不匹配或不可核实，未调用模型",
+        "候选21：账号标识不匹配或不可核实，未调用模型",
+        "候选22：账号标识不匹配或不可核实，未调用模型",
+        "未通过相关性、正文或发布日期筛选；不等于账号无更新"
+      ]
     },
     {
       "account": "数字游戏学习研究",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
-    },
-    {
-      "account": "e2lab",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
-    },
-    {
-      "account": "EDU开源行动计划",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
-    },
-    {
-      "account": "中国教育技术协会",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
-    },
-    {
-      "account": "人文社科论文速览",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
-    },
-    {
-      "account": "学士讲科研",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
-    },
-    {
-      "account": "简小杰做科研",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
-    },
-    {
-      "account": "ET学术小站",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
-    },
-    {
-      "account": "教育数字化100人",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
-    },
-    {
-      "account": "Citedu全媒",
-      "query": "\"Citedu全媒\" 微信公众号 最新文章 2026-11-19 至 2026-11-30；搜索服务失败，使用公开索引原文入口继续核验",
+      "query": "\"数字游戏学习研究\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"ldmr0418\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [],
       "rejections": [
+        "跳过已收录或重复链接"
+      ]
+    },
+    {
+      "account": "e2lab",
+      "query": "\"e2lab\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"gh_20d97d24cc32\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
+      "sources": [],
+      "rejections": [
+        "跳过已收录或重复链接"
+      ]
+    },
+    {
+      "account": "EDU开源行动计划",
+      "query": "\"EDU开源行动计划\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"THU-MAIC\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
+      "sources": [
+        {
+          "id": 23,
+          "url": "https://mp.weixin.qq.com/s/MT18w-Fg__ZssGKsx1DehA",
+          "title": "THU-MAIC：走向 AI 原生的学习环境",
+          "search_estimated_date": null,
+          "publication_date": "2026-07-02T20:08:34+08:00",
+          "author": "THU-MAIC",
+          "publisher": "EDU开源行动计划",
+          "biz": "MzY4NjM2NTU1NQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "用户样例/未记录"
+        },
+        {
+          "id": 24,
+          "url": "https://mp.weixin.qq.com/s/bOlNQIB5yr-SWb1nxpXRng",
+          "title": "OpenMAIC v2-clean 清华 2026 开源多智能体虚拟教室:Teacher/TA/Peer 多 Agent 协作,5 分钟搭真实课堂体验",
+          "search_estimated_date": null,
+          "publication_date": "2026-09-05T21:00:00+08:00",
+          "author": "铁名",
+          "publisher": "量子域",
+          "biz": "MzE5ODE0MjYyNQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 25,
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU0MTE4ODU0Mw%3D%3D&mid=2247485594&idx=1&sn=ac18b9c3de756a48ac7e15f8f1136853&chksm=fa0466055ebb604b978cf27488e4d03f15806fc26d91042d1064e4ee7ef47e7b075c47170400&mpshare=1&scene=1&srcid=0831Pc9fiksibqspxOvB7sYN&sharer_shareinfo=341227b22cbfdb59826bde2cee5da2e9&sharer_shareinfo_first=341227b22cbfdb59826bde2cee5da2e9#rd",
+          "title": "THU-MAIC/OpenMAIC：清华开源，一句话生成完整课堂，AI 老师还会画白板",
+          "search_estimated_date": null,
+          "publication_date": "2026-08-31T14:49:18+08:00",
+          "author": "昕科技",
+          "publisher": "昕科技团队",
+          "biz": "MzU0MTE4ODU0Mw==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 26,
+          "url": "https://mp.weixin.qq.com/s/Au8svgG8jrf7FLlApLUgFQ",
+          "title": "GitHub狂揽17000星！清华OpenMAIC正在颠覆教育行业",
+          "search_estimated_date": null,
+          "publication_date": "2026-05-24T19:55:00+08:00",
+          "author": "蚁眼AI",
+          "publisher": "蚁眼AI",
+          "biz": "MzAxNjE0NDI4NA==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 27,
+          "url": "https://mp.weixin.qq.com/s/aUZ4eCR_1XDKGfjvlYfTYA",
+          "title": "清华开源 OpenMAIC：5.7 个月 30k stars，把 MOOC 录播革命成 AI 多 Agent 互动课堂",
+          "search_estimated_date": null,
+          "publication_date": "2026-09-08T07:29:00+08:00",
+          "author": "夜航星42",
+          "publisher": "智能时代蛮子",
+          "biz": "MzA3MDg1NTg0OQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 28,
+          "url": "https://mp.weixin.qq.com/s/SPn2dfw9dcQCfdTLrXDItA",
+          "title": "清华夯爆了，这个开源Agent项目屠榜Github！！",
+          "search_estimated_date": null,
+          "publication_date": "2026-09-03T08:54:53+08:00",
+          "author": null,
+          "publisher": "DASOU",
+          "biz": "MzIyNTY1MDUwNQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 29,
+          "url": "https://mp.weixin.qq.com/s/WsBvXuyohraoEYOQFv7qsA",
+          "title": "清华 OpenMAIC 同行者计划｜来和我们一起做 AI 教育",
+          "search_estimated_date": null,
+          "publication_date": "2026-10-19T09:00:00+08:00",
+          "author": "THU-MAIC",
+          "publisher": "Microcosmos志愿者营地",
+          "biz": "Mzg5MjAxMTI2MQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        }
+      ],
+      "rejections": [
         "跳过已收录或重复链接",
+        "候选23：页面发布日期2026-07-02超出本期，未调用模型",
+        "候选24：账号标识不匹配或不可核实，未调用模型",
+        "候选25：账号标识不匹配或不可核实，未调用模型",
+        "候选26：账号标识不匹配或不可核实，未调用模型",
+        "候选27：账号标识不匹配或不可核实，未调用模型",
+        "候选28：账号标识不匹配或不可核实，未调用模型",
+        "候选29：账号标识不匹配或不可核实，未调用模型",
+        "未通过相关性、正文或发布日期筛选；不等于账号无更新"
+      ]
+    },
+    {
+      "account": "中国教育技术协会",
+      "query": "\"中国教育技术协会\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"CAETbeijing\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
+      "sources": [
+        {
+          "id": 30,
+          "url": "https://mp.weixin.qq.com/s/8v_q6yeed8hpUDeu3-tHoA",
+          "title": "从“Debug高手”到“人生导师”，他教学生“写未来代码”",
+          "search_estimated_date": null,
+          "publication_date": "2025-11-12T21:15:19+08:00",
+          "author": "广州大学",
+          "publisher": "广州大学",
+          "biz": "MzAxMjExNTA1OQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        }
+      ],
+      "rejections": [
+        "跳过已收录或重复链接",
+        "候选30：账号标识不匹配或不可核实，未调用模型",
+        "未通过相关性、正文或发布日期筛选；不等于账号无更新"
+      ]
+    },
+    {
+      "account": "人文社科论文速览",
+      "query": "\"人文社科论文速览\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"gh_28787020eb96\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
+      "sources": [],
+      "rejections": [
+        "跳过已收录或重复链接"
+      ]
+    },
+    {
+      "account": "学士讲科研",
+      "query": "\"学士讲科研\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"XZSY20230426\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
+      "sources": [
+        {
+          "id": 31,
+          "url": "https://mp.weixin.qq.com/s/PkS2ZiU8LdfGXi3NOXfWuA",
+          "title": "fsQCA投稿前必须检查什么？一份可以直接使用的审稿人自查清单",
+          "search_estimated_date": null,
+          "publication_date": "2026-10-09T21:03:45+08:00",
+          "author": "吴学仕",
+          "publisher": "学士讲科研",
+          "biz": "Mzg2MDYzNzY4NQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "用户样例/未记录"
+        }
+      ],
+      "rejections": [
+        "候选31：页面发布日期2026-10-09超出本期，未调用模型",
+        "未通过相关性、正文或发布日期筛选；不等于账号无更新"
+      ]
+    },
+    {
+      "account": "简小杰做科研",
+      "query": "\"简小杰做科研\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"gh_0c8780a29b7b\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
+      "sources": [
+        {
+          "id": 32,
+          "url": "https://mp.weixin.qq.com/s/cHc9aaC4jBnIaHFToS1oPg",
+          "title": "从搜题软件到协作伙伴：如何通过教学干预让学生学会使用AI？",
+          "search_estimated_date": null,
+          "publication_date": "2026-10-07T18:38:40+08:00",
+          "author": "Jane Morii",
+          "publisher": "简小杰做科研",
+          "biz": "MzkzODk4OTAxMw==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "用户样例/未记录"
+        }
+      ],
+      "rejections": [
+        "候选32：页面发布日期2026-10-07超出本期，未调用模型",
+        "未通过相关性、正文或发布日期筛选；不等于账号无更新"
+      ]
+    },
+    {
+      "account": "ET学术小站",
+      "query": "\"ET学术小站\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"SuperResearchStudio\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
+      "sources": [
+        {
+          "id": 33,
+          "url": "https://mp.weixin.qq.com/s/lUsGUqKcUn1NjY8nm9SS8w",
+          "title": "【学术快报】《Learning and Instruction》Volume107",
+          "search_estimated_date": null,
+          "publication_date": "2026-11-01T20:00:00+08:00",
+          "author": "ET学术小站",
+          "publisher": "ET学术小站",
+          "biz": "MzIzNDgxNzYyNg==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "用户样例/未记录"
+        }
+      ],
+      "rejections": [
+        "候选33：页面发布日期2026-11-01超出本期，未调用模型",
+        "未通过相关性、正文或发布日期筛选；不等于账号无更新"
+      ]
+    },
+    {
+      "account": "教育数字化100人",
+      "query": "\"教育数字化100人\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"wuxianclassroom\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
+      "sources": [
+        {
+          "id": 34,
+          "url": "https://mp.weixin.qq.com/s/zIBQHN4Li45OR15ZVMwEOg",
+          "title": "第一批把作业外包给 AI 的中学生，中高考成绩暴跌",
+          "search_estimated_date": null,
+          "publication_date": "2026-09-21T11:50:00+08:00",
+          "author": "编辑部",
+          "publisher": "教育数字化100人",
+          "biz": "MzI2NzQ2NzE1NQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "用户样例/未记录"
+        }
+      ],
+      "rejections": [
+        "候选34：页面发布日期2026-09-21超出本期，未调用模型",
+        "未通过相关性、正文或发布日期筛选；不等于账号无更新"
+      ]
+    },
+    {
+      "account": "Citedu全媒",
+      "query": "\"Citedu全媒\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"chinaitedu\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 5 条（逐篇核验账号及日期）",
+      "status": "确认目标账号来源 2 条；期刊线索/领域补充 0 条",
+      "sources": [
+        {
+          "id": 35,
+          "url": "https://mp.weixin.qq.com/s/1u12TiSDKAwB6CbgS7FaFA",
+          "title": "权威解读 | 如何培养适应智能时代发展的中小学生？",
+          "search_estimated_date": null,
+          "publication_date": "2026-12-01T11:30:00+08:00",
+          "author": null,
+          "publisher": "Citedu全媒",
+          "biz": "MzIzNDE2NzQwOA==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "公开文章索引（原文待核验）"
+        },
+        {
+          "id": 36,
+          "url": "https://mp.weixin.qq.com/s/qKlTROnoV_kaEm3WyrldDg",
+          "title": "对话 | 魏雄鹰-方昱霞 融入与创新：中小学人工智能教育的浙江探索",
+          "search_estimated_date": null,
+          "publication_date": "2026-11-30T11:00:00+08:00",
+          "author": "魏雄鹰 方昱霞",
+          "publisher": "Citedu全媒",
+          "biz": "MzIzNDE2NzQwOA==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "公开文章索引（原文待核验）"
+        }
+      ],
+      "rejections": [
         "跳过已收录或重复链接",
         "跳过已收录或重复链接",
         "跳过已收录或重复链接",
@@ -152,31 +648,47 @@
     },
     {
       "account": "智慧教育 Smart Education",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
+      "query": "\"智慧教育 Smart Education\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"ZHJY_20260328\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
+      "sources": [
+        {
+          "id": 37,
+          "url": "https://mp.weixin.qq.com/s/mTJ2GSbsvf7D7YYksemZiw",
+          "title": "AI+STEM：中小学科学教育可持续生态体系建构",
+          "search_estimated_date": null,
+          "publication_date": "2026-10-28T12:00:00+08:00",
+          "author": "赵哲 王彬",
+          "publisher": "智慧教育 Smart Education",
+          "biz": "MzcwODI0Nzc1Ng==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "用户样例/未记录"
+        }
+      ],
+      "rejections": [
+        "候选37：页面发布日期2026-10-28超出本期，未调用模型",
+        "未通过相关性、正文或发布日期筛选；不等于账号无更新"
+      ]
     },
     {
       "account": "数教新知",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
+      "query": "\"数教新知\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"gh_ab0c709da6c5\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [],
-      "rejections": [],
-      "failed": true
+      "rejections": [
+        "跳过已收录或重复链接"
+      ]
     },
     {
       "account": "教育技术学自留地",
-      "query": "\"教育技术学自留地\" 微信公众号 最新文章 2026-11-19 至 2026-11-30；搜索服务失败，使用公开索引原文入口继续核验",
+      "query": "\"教育技术学自留地\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"ET2018A\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 8 条（逐篇核验账号及日期）",
       "status": "确认目标账号来源 1 条；期刊线索/领域补充 0 条",
       "sources": [
         {
-          "id": 1,
-          "url": "https://mp.weixin.qq.com/s/gQP9WUiNRf0cGKOiFQM8pA",
-          "title": "一位思想者与人工智能的对话：数字时代文学与人文思想者的伟大反击",
+          "id": 38,
+          "url": "https://mp.weixin.qq.com/s/pz7cxuBCoE11qAI4DpBJNw",
+          "title": "哈佛大学零点计划：Project Zero",
           "search_estimated_date": null,
-          "publication_date": "2026-11-30T08:00:00+08:00",
+          "publication_date": "2026-12-01T08:27:27+08:00",
           "author": "自留地君",
           "publisher": "教育技术学自留地",
           "biz": "MzUxMjA0NTU4Mw==",
@@ -192,132 +704,836 @@
         "跳过已收录或重复链接",
         "跳过已收录或重复链接",
         "跳过已收录或重复链接",
-        "跳过已收录或重复链接",
         "跳过已收录或重复链接"
       ]
     },
     {
       "account": "智慧教与学小能手",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
+      "query": "\"智慧教与学小能手\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"HSCKST\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
+      "sources": [
+        {
+          "id": 39,
+          "url": "https://mp.weixin.qq.com/s/d-o-gcKv_-x_7R2zoUaO1A",
+          "title": "学生把AI当伙伴，还是答案机器？",
+          "search_estimated_date": null,
+          "publication_date": "2026-10-16T20:36:17+08:00",
+          "author": null,
+          "publisher": "智慧教与学小能手",
+          "biz": "Mzg5ODAyMjA5NQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "用户样例/未记录"
+        }
+      ],
+      "rejections": [
+        "候选39：页面发布日期2026-10-16超出本期，未调用模型",
+        "未通过相关性、正文或发布日期筛选；不等于账号无更新"
+      ]
     },
     {
       "account": "视频课程与教师发展",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
+      "query": "\"视频课程与教师发展\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"ccnuvideolecture\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
+      "sources": [
+        {
+          "id": 40,
+          "url": "https://mp.weixin.qq.com/s/s8S7CY8EGANT6Xdv67IDPg",
+          "title": "实时热点 ｜ 《2026智能教育发展蓝皮书——人工智能助力打造未来课堂》精华报告",
+          "search_estimated_date": null,
+          "publication_date": "2026-11-02T12:00:45+08:00",
+          "author": null,
+          "publisher": "视频课程与教师发展",
+          "biz": "MzU3MTk0OTM4OQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "用户样例/未记录"
+        }
+      ],
+      "rejections": [
+        "候选40：页面发布日期2026-11-02超出本期，未调用模型",
+        "未通过相关性、正文或发布日期筛选；不等于账号无更新"
+      ]
     },
     {
       "account": "关于设计的",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
+      "query": "\"关于设计的\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"AboutDesign-TJ\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
+      "sources": [
+        {
+          "id": 41,
+          "url": "https://mp.weixin.qq.com/s/dBfgPWa9OnMGP-EOs5ckFA",
+          "title": "CHI'26交互设计顶会论文 | Best Paper Award | AI 当健身搭子，有用吗？",
+          "search_estimated_date": null,
+          "publication_date": "2026-11-02T12:19:03+08:00",
+          "author": "关于设计的",
+          "publisher": "关于设计的",
+          "biz": "MzU2NTM2MzI5OA==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "用户样例/未记录"
+        },
+        {
+          "id": 42,
+          "url": "https://mp.weixin.qq.com/s/qQhq9nxoeCD68iMwQoEVFQ",
+          "title": "腾讯悄悄上线了他们第一个设计Agent - Miora。",
+          "search_estimated_date": null,
+          "publication_date": "2026-07-22T12:22:55+08:00",
+          "author": "数字生命卡兹克",
+          "publisher": "数字生命卡兹克",
+          "biz": "MzIyMzA5NjEyMA==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 43,
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647684576&idx=1&sn=4223ca3e47a04e2199d367919fc61d16&chksm=f007a9b7c77020a14a3a3a048a99f7dd44e43411972fc4d279812183bdcdc183ab86282a242c&cur_album_id=4626997530147635200&scene=189",
+          "title": "腾讯悄悄上线了他们第一个设计Agent - Miora。",
+          "search_estimated_date": null,
+          "publication_date": "2026-07-22T12:22:55+08:00",
+          "author": "数字生命卡兹克",
+          "publisher": "数字生命卡兹克",
+          "biz": "MzIyMzA5NjEyMA==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 44,
+          "url": "https://mp.weixin.qq.com/s/TrvDYMyvprz-OL98sb9rSQ",
+          "title": "AI Agent正在持续重构设计工作流 #15",
+          "search_estimated_date": null,
+          "publication_date": "2026-05-29T14:25:27+08:00",
+          "author": "MUX",
+          "publisher": "腾讯音乐娱乐MUX",
+          "biz": "MzAwNDY1MDQ0OQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 45,
+          "url": "https://mp.weixin.qq.com/s/Dnp5kAmYJ1DlFxExYyk2RQ?click_id=2112770992",
+          "title": "应用从无人问津到月入5万，我做对了什么？---Starter Story创业故事",
+          "search_estimated_date": null,
+          "publication_date": "2026-09-30T20:30:00+08:00",
+          "author": null,
+          "publisher": "兔子窝被占了",
+          "biz": "MzA3MjU1MDQwNA==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        }
+      ],
+      "rejections": [
+        "跳过已收录或重复链接",
+        "候选41：页面发布日期2026-11-02超出本期，未调用模型",
+        "候选42：账号标识不匹配或不可核实，未调用模型",
+        "候选43：账号标识不匹配或不可核实，未调用模型",
+        "候选44：账号标识不匹配或不可核实，未调用模型",
+        "候选45：账号标识不匹配或不可核实，未调用模型",
+        "未通过相关性、正文或发布日期筛选；不等于账号无更新"
+      ]
     },
     {
       "account": "温州信息技术教研",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
+      "query": "\"温州信息技术教研\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"gh_cb2503511d73\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
+      "sources": [
+        {
+          "id": 46,
+          "url": "https://mp.weixin.qq.com/s/uFV3wYiCjAF9r7AaPwggTA",
+          "title": "一个网页，替老师干完了点名、积分、排座和成绩分析",
+          "search_estimated_date": null,
+          "publication_date": "2026-10-14T11:48:16+08:00",
+          "author": "Teacher FengJH",
+          "publisher": "温州信息技术教研",
+          "biz": "Mzg2NjE3Njg0Mg==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "用户样例/未记录"
+        }
+      ],
+      "rejections": [
+        "候选46：页面发布日期2026-10-14超出本期，未调用模型",
+        "未通过相关性、正文或发布日期筛选；不等于账号无更新"
+      ]
     },
     {
       "account": "欢喜莳",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
+      "query": "\"欢喜莳\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"gh_1a330a62ffc7\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [],
-      "rejections": [],
-      "failed": true
+      "rejections": [
+        "跳过已收录或重复链接"
+      ]
     },
     {
       "account": "PsyEcho 芯声",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
+      "query": "\"PsyEcho 芯声\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"gh_e4dff37b258f\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
+      "sources": [
+        {
+          "id": 47,
+          "url": "https://mp.weixin.qq.com/s/qy79cKSfB3U2gsgjcVxDlA",
+          "title": "Computers in Human Behavior | 批判性思维如何帮助学生识别AI生成的错误信息？两项实验给出答案",
+          "search_estimated_date": null,
+          "publication_date": "2026-11-02T14:30:00+08:00",
+          "author": "芯声",
+          "publisher": "PsyEcho 芯声",
+          "biz": "MzcwMjM2NTgyNQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "用户样例/未记录"
+        }
+      ],
+      "rejections": [
+        "候选47：页面发布日期2026-11-02超出本期，未调用模型",
+        "未通过相关性、正文或发布日期筛选；不等于账号无更新"
+      ]
     },
     {
       "account": "极客开源",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
+      "query": "\"极客开源\" 微信公众号 最新文章 2026-11-19 至 2026-12-03；补充微信号/原始ID：\"geekreading\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
+      "sources": [
+        {
+          "id": 48,
+          "url": "https://mp.weixin.qq.com/s/tpGx0WmF_0Q5XoBHNJaeEg",
+          "title": "AI大模型把Arduino、ESP32变成可交互的在线实验室",
+          "search_estimated_date": null,
+          "publication_date": "2026-10-26T18:19:28+08:00",
+          "author": "geek369",
+          "publisher": "极客开源",
+          "biz": "MzA4NjUxNTI5MA==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "用户样例/未记录"
+        },
+        {
+          "id": 49,
+          "url": "https://mp.weixin.qq.com/s/oexUAhS2fJmRKC1sLzYxNA",
+          "title": "别再花钱查陌生人底细了！GitHub开源神作：一键扒透骚扰电话、可疑IP与全网社交足迹，手机电脑都能跑！",
+          "search_estimated_date": null,
+          "publication_date": "2026-10-09T07:08:24+08:00",
+          "author": "奇点造物所",
+          "publisher": "奇点造物所",
+          "biz": "MzY4NzMyNzUzNg==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 50,
+          "url": "https://mp.weixin.qq.com/s/_whMW2-UTDyERlmYSAy3KA",
+          "title": "极客开源周刊#08",
+          "search_estimated_date": null,
+          "publication_date": "2026-03-13T18:39:29+08:00",
+          "author": "麦冬",
+          "publisher": "极客工具 XTool",
+          "biz": "MzA4Nzg2NTY2Mw==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        }
+      ],
+      "rejections": [
+        "候选48：页面发布日期2026-10-26超出本期，未调用模型",
+        "候选49：账号标识不匹配或不可核实，未调用模型",
+        "候选50：账号标识不匹配或不可核实，未调用模型",
+        "未通过相关性、正文或发布日期筛选；不等于账号无更新"
+      ]
     },
     {
       "account": "数字教育",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
+      "query": "\"数字教育\" 微信公众号 最新文章 2026-11-19 至 2026-12-03（优先限定mp.weixin.qq.com）；无结果后补充：\"数字教育\" 教育技术 教育数字化",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
+      "sources": [
+        {
+          "id": 51,
+          "url": "https://www.vietnam.vn/zh-cn/chuyen-doi-so-nganh-giao-duc-dua-tri-tue-nhan-tao-vao-giang-day-thuc-chat",
+          "title": "教育领域的数字化转型：将人工智能切实融入教学。",
+          "search_estimated_date": "Sat, 28 Nov 2026 09:07:43 GMT",
+          "publication_date": null,
+          "author": null,
+          "publisher": null,
+          "biz": null,
+          "read_status": "Tavily正文",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 52,
+          "url": "https://www.hnedutv.com/content/18534416",
+          "title": "政策密集出台，国家到地方正加速布局人工智能教育进学校-湖南教育电视台",
+          "search_estimated_date": "Mon, 30 Nov 2026 09:00:00 GMT",
+          "publication_date": null,
+          "author": null,
+          "publisher": null,
+          "biz": null,
+          "read_status": "Tavily正文",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 53,
+          "url": "https://m.sohu.com/a/1108723740_123753?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+          "title": "从浙江“村小”看AI时代乡村教育：如何看见每一个人？_搜狐网",
+          "search_estimated_date": "Tue, 01 Dec 2026 11:16:44 GMT",
+          "publication_date": null,
+          "author": null,
+          "publisher": null,
+          "biz": null,
+          "read_status": "Tavily正文",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 54,
+          "url": "https://shengzhouweishi.com/news/jiangsu1358",
+          "title": "数字教育研究全球十大热点（2026）发布",
+          "search_estimated_date": "Sat, 28 Nov 2026 22:00:00 GMT",
+          "publication_date": null,
+          "author": null,
+          "publisher": null,
+          "biz": null,
+          "read_status": "仅搜索摘要",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 55,
+          "url": "https://www.cnhsi.com.cn/News?id=90d0510be49b40ed9120ad65c542c996",
+          "title": "民办教育信息网(民教网)-唯一网址:www.cnhsi.com.cn",
+          "search_estimated_date": "Mon, 23 Nov 2026 04:00:00 GMT",
+          "publication_date": null,
+          "author": null,
+          "publisher": null,
+          "biz": null,
+          "read_status": "Tavily正文",
+          "search_provider": "Tavily"
+        }
+      ],
+      "rejections": [
+        "主题扩展缺少与教育技术直接相关的正文证据",
+        "主题扩展缺少与教育技术直接相关的正文证据",
+        "未通过相关性、正文或发布日期筛选；不等于账号无更新"
+      ]
     },
     {
       "account": "数智教育",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
+      "query": "\"数智教育\" 微信公众号 最新文章 2026-11-19 至 2026-12-03（优先限定mp.weixin.qq.com）；无结果后补充：\"数智教育\" 教育技术 教育数字化",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
+      "sources": [
+        {
+          "id": 56,
+          "url": "http://theory.people.com.cn/BIG5/n1/2026/1202/c40531-40844224.html",
+          "title": "促進人工智能助力教育模式變革（有的放矢） --理論-中國共產黨新聞網",
+          "search_estimated_date": "Wed, 02 Dec 2026 00:00:00 GMT",
+          "publication_date": null,
+          "author": null,
+          "publisher": null,
+          "biz": null,
+          "read_status": "Tavily正文",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 57,
+          "url": "https://news.qq.com/rain/a/20261201A0E5LH00",
+          "title": "AI重构教育，湾区作答！今天正式启动_腾讯新闻",
+          "search_estimated_date": "Tue, 01 Dec 2026 12:03:28 GMT",
+          "publication_date": null,
+          "author": null,
+          "publisher": null,
+          "biz": null,
+          "read_status": "Tavily正文",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 58,
+          "url": "https://www.sanyau.edu.cn/2026/1202/c531a461370/page.htm",
+          "title": "初心再燃启新程 破局突围谋发展 AI赋能焕“芯”生 三亚学院召开就业与招生、AI+HI 人才培养教学改革专题工作会议",
+          "search_estimated_date": null,
+          "publication_date": null,
+          "author": null,
+          "publisher": null,
+          "biz": null,
+          "read_status": "Tavily正文",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 59,
+          "url": "https://m.sohu.com/a/1108986260_161795?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+          "title": "AI重构教育，湾区作答！今天正式启动_搜狐网",
+          "search_estimated_date": "Tue, 01 Dec 2026 20:00:26 GMT",
+          "publication_date": null,
+          "author": null,
+          "publisher": null,
+          "biz": null,
+          "read_status": "Tavily正文",
+          "search_provider": "Tavily"
+        }
+      ],
+      "rejections": [
+        "主题扩展缺少与教育技术直接相关的正文证据",
+        "主题扩展缺少与教育技术直接相关的正文证据",
+        "主题扩展缺少与教育技术直接相关的正文证据",
+        "未通过相关性、正文或发布日期筛选；不等于账号无更新"
+      ]
     },
     {
       "account": "游戏化教学",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
+      "query": "\"游戏化教学\" 微信公众号 最新文章 2026-11-19 至 2026-12-03（优先限定mp.weixin.qq.com）；无结果后补充：\"游戏化教学\" 教育技术 教育数字化",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
+      "sources": [
+        {
+          "id": 60,
+          "url": "https://www.researchgate.net/publication/398067780_shuzihuazhuanxingbeijingxiazhiyejiaoyujiaoxuegaigelujingtansuo",
+          "title": "(PDF) 数字化转型背景下职业教育教学改革路径探索: - ResearchGate",
+          "search_estimated_date": null,
+          "publication_date": null,
+          "author": null,
+          "publisher": null,
+          "biz": null,
+          "read_status": "仅搜索摘要",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 61,
+          "url": "https://news.qq.com/rain/a/20261201A0C8K500",
+          "title": "不写代码，60名小学教师现场“造”出教学小游戏",
+          "search_estimated_date": null,
+          "publication_date": null,
+          "author": null,
+          "publisher": null,
+          "biz": null,
+          "read_status": "仅搜索摘要",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 62,
+          "url": "https://m.sohu.com/a/1108922330_121284943?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+          "title": "不写代码，60名小学教师现场“造”出教学小游戏 - 搜狐",
+          "search_estimated_date": null,
+          "publication_date": null,
+          "author": null,
+          "publisher": null,
+          "biz": null,
+          "read_status": "仅搜索摘要",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 63,
+          "url": "https://jyj.guiyang.gov.cn/newsite/xwzx/qxdt/202611/t20261130_91154217.html",
+          "title": "贵阳市教育局- 区县动态",
+          "search_estimated_date": "Mon, 30 Nov 2026 00:00:00 GMT",
+          "publication_date": null,
+          "author": null,
+          "publisher": null,
+          "biz": null,
+          "read_status": "Tavily正文",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 64,
+          "url": "https://www.ddxqjy.com/mainDetail?menuId=1&id=8717",
+          "title": "当代学前教育网 - 学前教育资源与幼儿教师教案分享平台",
+          "search_estimated_date": "Thu, 26 Nov 2026 16:00:00 GMT",
+          "publication_date": null,
+          "author": null,
+          "publisher": null,
+          "biz": null,
+          "read_status": "Tavily正文",
+          "search_provider": "Tavily"
+        }
+      ],
+      "rejections": [
+        "主题扩展未核实微信公众号身份，暂不加入候选关注",
+        "未通过相关性、正文或发布日期筛选；不等于账号无更新"
+      ]
     },
     {
       "account": "创客教育",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
+      "query": "\"创客教育\" 微信公众号 最新文章 2026-11-19 至 2026-12-03（优先限定mp.weixin.qq.com）；无结果后补充：\"创客教育\" 教育技术 教育数字化",
+      "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
+      "sources": [
+        {
+          "id": 65,
+          "url": "https://pub.timedg.com/s/2026-11/21/AP6b010a6fe4b0fee716eb7f40.html",
+          "title": "东莞市科协十大·代表风采｜讲台连着生产线：五位教育科技工作者串连育人“全链条”",
+          "search_estimated_date": "Sat, 21 Nov 2026 00:00:00 GMT",
+          "publication_date": null,
+          "author": null,
+          "publisher": null,
+          "biz": null,
+          "read_status": "Tavily正文",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 66,
+          "url": "https://zhuanlan.zhihu.com/p/2106705133300143280",
+          "title": "学术会议参会/征稿 | 第四届信息化教育与计算机技术国际学术会议（IECA 2027）",
+          "search_estimated_date": "Thu, 19 Nov 2026 10:00:00 GMT",
+          "publication_date": null,
+          "author": null,
+          "publisher": null,
+          "biz": null,
+          "read_status": "Tavily正文",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 67,
+          "url": "http://www.zj.xinhuanet.com/20261128/1175419cf3a7491d90aae189d4585c23/c.html",
+          "title": "“银龄向学·之江日新”‌③丨数智之上，皆是课堂-新华网",
+          "search_estimated_date": "Wed, 02 Dec 2026 00:00:00 GMT",
+          "publication_date": null,
+          "author": null,
+          "publisher": null,
+          "biz": null,
+          "read_status": "Tavily正文",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 68,
+          "url": "https://ex.chinadaily.com.cn/exchange/partners/82/rss/channel/cn/columns/sz8srm/stories//WS6b0f88aee4b0e14252fcecd5.html",
+          "title": "再添新力量！平阳县又有7所学校入选央馆人工智能课程试点校",
+          "search_estimated_date": null,
+          "publication_date": null,
+          "author": null,
+          "publisher": null,
+          "biz": null,
+          "read_status": "仅搜索摘要",
+          "search_provider": "Tavily"
+        }
+      ],
+      "rejections": [
+        "未通过相关性、正文或发布日期筛选；不等于账号无更新"
+      ]
     }
   ],
   "search_events": [
     {
       "provider": "Tavily",
-      "status": "disabled_this_run",
-      "reason": "api.tavily.com: HTTP 432（请查看提供商控制台的余额及错误说明）"
+      "status": "ok",
+      "results": 1
     },
     {
-      "provider": "spark-x2.5-4b",
-      "status": "disabled_this_run",
-      "reason": "星火未返回可解析的结构化信源；不将模型生成的链接当作已核验搜索结果"
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
     },
     {
-      "provider": "spark-x2.5-1.7b",
-      "status": "disabled_this_run",
-      "reason": "星火未返回可解析的结构化信源；不将模型生成的链接当作已核验搜索结果"
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 2
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 2
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 5
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 5
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 5
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 1
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 5
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 2
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 5
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 4
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 5
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 0
+    },
+    {
+      "provider": "Tavily",
+      "status": "ok",
+      "results": 4
     }
   ],
   "search_requests": {
-    "Tavily": 1,
-    "spark-x2.5-4b": 1,
-    "spark-x2.5-1.7b": 1
+    "Tavily": 64,
+    "spark-x2.5-4b": 0,
+    "spark-x2.5-1.7b": 0
   },
-  "included": 1,
-  "confirmed": 1,
-  "report": "2026-11-30_latest.md",
+  "included": 3,
+  "confirmed": 3,
+  "report": "2026-12-03_latest.md",
   "expanded": 0,
-  "merged_entries": 47,
+  "merged_entries": 50,
   "current_entries": 6,
-  "new_entries": 1,
+  "new_entries": 3,
   "archived_reports": 1,
   "briefing_error": "",
   "window_start": "2026-11-19",
-  "window_end": "2026-11-30T17:26:16.910303+08:00",
+  "window_end": "2026-12-03T06:23:07.558867+08:00",
   "discovery_events": [
     {
       "stage": "list",
@@ -398,18 +1614,6 @@
     {
       "stage": "detail",
       "account": "Citedu全媒",
-      "status": "ok",
-      "links": 1
-    },
-    {
-      "stage": "detail",
-      "account": "教育技术学自留地",
-      "status": "ok",
-      "links": 1
-    },
-    {
-      "stage": "detail",
-      "account": "教育技术学自留地",
       "status": "ok",
       "links": 1
     },
