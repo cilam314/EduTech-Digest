@@ -33,6 +33,69 @@ class PublicIndexTests(unittest.TestCase):
         index.get('其他账号')
         self.assertEqual(len(calls), 4)
 
+    def test_default_budget_gets_past_old_eight_page_limit(self):
+        now = datetime(2026, 12, 3, tzinfo=d.CN)
+        start = now.date().replace(month=11, day=19)
+        pages = []
+        def fetch(url):
+            page = int(url.split('=')[-1])
+            pages.append(page)
+            day = '2026-11-25' if page <= 13 else '2026-11-17'
+            return card(path=f'/items/{page}', day=day)
+        index = PublicArticleIndex('https://index.test', now, start, fetch)
+        index.load()
+        self.assertEqual(pages, list(range(1, 15)))
+        self.assertEqual(index.events[-1], {'stage': 'list', 'page': 14, 'status': 'window_boundary_reached',
+                                           'newest_index_date': '2026-11-17'})
+
+    def test_known_cap_still_leaves_window_retryable(self):
+        now = datetime(2026, 11, 6, tzinfo=d.CN)
+        def fetch(url):
+            return card(path='/items/' + url.split('=')[-1])
+        index = PublicArticleIndex('https://index.test', now, now.date(), fetch, max_pages=2)
+        index.load()
+        self.assertEqual(index.events[-1]['status'], 'page_limit_reached')
+        self.assertEqual(index.events[-1]['page'], 2)
+
+    def test_clamped_final_page_is_incomplete_before_date_boundary(self):
+        now = datetime(2026, 12, 3, tzinfo=d.CN)
+        first = card(path='/items/one')
+        last = card(path='/items/two', day='2026-10-22') + card(path='/items/three', day='2026-10-23')
+        calls = []
+        def fetch(url):
+            calls.append(url)
+            if len(calls) == 1:
+                return first
+            if len(calls) == 2:
+                return last
+            return card(path='/items/three', day='2026-10-23') + card(path='/items/two', day='2026-10-22')
+        index = PublicArticleIndex('https://index.test', now, now.date().replace(month=10, day=1), fetch)
+        index.load()
+        self.assertEqual(len(calls), 3)
+        self.assertEqual(len(index.cards), 3)
+        self.assertEqual(index.events[-1]['status'], 'page_repeated')
+        self.assertEqual(index.events[-1]['first_page'], 2)
+
+    def test_seen_and_duplicate_urls_do_not_use_the_account_budget(self):
+        now = datetime(2026, 11, 6, tzinfo=d.CN)
+        name = '教育技术学自留地'
+        known = 'https://mp.weixin.qq.com/s/known'
+        new = 'https://mp.weixin.qq.com/s/new'
+        pages = {
+            'https://index.test/all?page=1': card(path='/items/known') + card(path='/items/new'),
+            'https://index.test/all?page=2': card(source='其他账号', path='/items/old', day='2026-11-01'),
+            'https://index.test/items/known': f'<a href="{known}?from=rss">已见</a>',
+            'https://index.test/items/new': f'<a href="{new}">原文</a><a href="{new}?from=rss">重复</a>',
+        }
+        options = dict(url_key=d.article_key, excluded_keys={d.article_key(known)}, max_account_links=1)
+        index = PublicArticleIndex('https://index.test', now, now.date(), pages.__getitem__, **options)
+        self.assertEqual([r['url'] for r in index.get(name)], [new])
+        self.assertNotIn('account_limit_reached', {e['status'] for e in index.events})
+        pages['https://index.test/items/new'] += '<a href="https://mp.weixin.qq.com/s/another">更多</a>'
+        index = PublicArticleIndex('https://index.test', now, now.date(), pages.__getitem__, **options)
+        self.assertEqual([r['url'] for r in index.get(name)], [new])
+        self.assertEqual(index.events[-1]['status'], 'account_limit_reached')
+
     def test_offsite_detail_and_wechat_lookalike_are_not_followed(self):
         now = datetime(2026, 11, 6, tzinfo=d.CN)
         index = PublicArticleIndex('https://index.test', now, now.date(),

@@ -96,6 +96,24 @@ class CollectionWindowTests(unittest.TestCase):
                 self.assertFalse(failed['cursor_advanced'])
                 self.assertEqual((root/'state/collection_cursor.json').read_bytes(), previous)
 
+    def test_repeated_index_page_does_not_advance_cursor(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root/'prompt.md').write_text('测试', encoding='utf-8')
+            def discover(group, name, now, key, router):
+                self.assertEqual(router.article_index.max_pages, 40)
+                router.article_index.events.append({'stage': 'list', 'status': 'page_repeated'})
+                return '测试', []
+            with patch.dict(d.os.environ, {'DEEPSEEK_API_KEY': 'dummy', 'TAVILY_API_KEY': 'dummy',
+                                          'SEARCH_TEST_PROVIDER': 'auto', 'PUBLIC_WECHAT_INDEX_URL': 'https://index.test',
+                                          'PUBLIC_WECHAT_INDEX_MAX_PAGES': '40'}), \
+                    patch.object(d, 'discover', side_effect=discover):
+                result = d.main([], root)
+                self.assertTrue(result['discovery_incomplete'])
+                self.assertTrue(result['failed'])
+                self.assertFalse(result['cursor_advanced'])
+                self.assertFalse((root/'state/collection_cursor.json').exists())
+
     def test_full_run_has_no_global_article_cap(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)

@@ -57,6 +57,7 @@ jobs:
           ACCOUNT_LIMIT: ${{ inputs.account_limit || '28' }}
           PYTHONUTF8: '1'
           PUBLIC_WECHAT_INDEX_URL: 'https://yaoverse.top'
+          PUBLIC_WECHAT_INDEX_MAX_PAGES: ${{ vars.PUBLIC_WECHAT_INDEX_MAX_PAGES || '40' }}
         run: python scripts/run_digest.py --limit "$ACCOUNT_LIMIT"
       - name: Save reports and deduplication state
         run: |

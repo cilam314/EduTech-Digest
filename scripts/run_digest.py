@@ -20,7 +20,7 @@ import read_article
 from search_backends import SearchRouter
 from report_store import consolidate
 from collection_window import load_window, save_cursor
-from public_article_index import PublicArticleIndex
+from public_article_index import DEFAULT_MAX_PAGES, INCOMPLETE_STATUSES, MAX_PAGE_BUDGET, PublicArticleIndex
 
 ROOT = Path(__file__).resolve().parents[1]
 CN = timezone(timedelta(hours=8))
@@ -490,7 +490,6 @@ def main(argv=None, root=ROOT):
     window_start, _ = load_window(root, now)
     router.window_start = window_start
     index_url = os.getenv('PUBLIC_WECHAT_INDEX_URL', '').strip()
-    router.article_index = PublicArticleIndex(index_url, now, window_start) if index_url else None
     reports = root / "reports"
     state_path = root / "state" / "seen_articles.json"
     reports.mkdir(exist_ok=True)
@@ -498,6 +497,14 @@ def main(argv=None, root=ROOT):
     seen = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else {}
     if not isinstance(seen, dict):
         raise ServiceError("state/seen_articles.json 格式错误，必须是JSON对象")
+    router.article_index = None
+    if index_url:
+        try:
+            page_budget = int(os.getenv('PUBLIC_WECHAT_INDEX_MAX_PAGES') or DEFAULT_MAX_PAGES)
+            router.article_index = PublicArticleIndex(index_url, now, window_start, max_pages=page_budget,
+                                                      url_key=article_key, excluded_keys=seen)
+        except ValueError:
+            raise ServiceError(f'PUBLIC_WECHAT_INDEX_MAX_PAGES 必须是 1–{MAX_PAGE_BUDGET} 的整数') from None
     accounts = all_accounts
     # Trial covers different source types rather than only journals.
     if args.limit == 3:
@@ -599,9 +606,7 @@ def main(argv=None, root=ROOT):
     health['window_start'] = window_start.isoformat()
     health['window_end'] = now.isoformat()
     health['discovery_events'] = router.article_index.events if router.article_index else []
-    health['discovery_incomplete'] = any(e['status'] in {'fetch_failed', 'empty_or_structure_changed',
-                                                       'page_limit_reached', 'account_limit_reached'}
-                                         for e in health['discovery_events'])
+    health['discovery_incomplete'] = any(e['status'] in INCOMPLETE_STATUSES for e in health['discovery_events'])
     health['failed'] = health['failed'] or health['discovery_incomplete']
     all_accepted = {article_key(r['url']) for entries in by_account for r in entries}
     health['deferred_entries'] = len(all_accepted - run_keys)
