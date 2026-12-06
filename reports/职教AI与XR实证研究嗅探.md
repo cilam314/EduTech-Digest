@@ -2,6 +2,32 @@
 
 追踪中职及其他职业教育学生使用 AI 或内嵌 AI 的 XR 进行学习与实训的原始研究。优先记录实操表现、迁移和保持；其他能力、行为意向和满意度分开标注。日期标题为检索日期，不是论文发表日期。只收录可核验来源，按 DOI 或正式论文链接去重。
 
+## 2026-12-06｜补查 3 篇中职实证研究
+
+### 其他能力：内嵌 AI 的 XR 与电子工程专业知识
+
+- **论文：** Fajri, B. R., Kamaruzaman, F. M., Omar, M., Lofandri, W., & Samala, A. D.（2025）。*Smart Teaching Factory: Integrating Extended Reality, Artificial Intelligence, and Animated Simulations for Transformative Vocational Education*. *Salud, Ciencia y Tecnología*, 5, 1769。[原文与 DOI](https://doi.org/10.56294/saludcyt20251769)
+- **研究问题：** 将自适应 AI 辅导嵌入 XR 职教训练，学生能否学到更多电子工程专业知识？
+- **对象与设计：** 印尼三所公立职校的 62 名电子工程学生，三周非等组前后测，每组 31 人。实验组在头显或移动 AR 环境练习接线、仪表使用等任务，系统按表现调整提示、难度和学习顺序，另有动画及协作活动；对照组接受讲授与练习单教学。
+- **测量与结果：** 两组使用同一份 30 题选择题测试；表 3 显示实验组均分 62.9→83.4（+20.5），对照组 63.2→70.1（+6.9）。
+- **证据边界：** 模拟操作正确率仅有实验组日志，不构成组间实操证据。没有实物后测或延迟测验，也没有拆开检验 AI、XR 和其他教学组件。
+
+### 实操技能：中职编程作业，教师＋GenAI 反馈对照教师反馈
+
+- **论文：** 杨伟明、徐建东、王海燕（2026）。《人机协同反馈的协同样态及其对学习成效的影响》。《开放学习研究》，31(5)，26–35。[期刊摘要](https://bjdd.cbpt.cnki.net/portal/journal/portal/client/paper/3b6262e2c31fc38e875ad9323688e18f)｜DOI 10.19605/j.cnki.kfxxyj.2026.05.003
+- **研究问题：** 教师把 GenAI 用于反馈，和教师独立反馈相比，学生的编程作业表现如何变化？
+- **对象与设计：** 一所中职学校 76 名高一学生，准实验结合质性分析。对照为教师单独反馈；干预由教师处理和使用 GenAI 生成的反馈。
+- **测量与结果：** 期刊摘要报告两种反馈下编程作业成绩均显著提升；人机协同条件还报告了正向外在学习动机的改善。
+- **证据边界：** 摘要未给出组间作业增益或等效检验，不能说 AI 带来额外优势，也不能断言两种方式等效。分组、干预时长和独立编程考核细节待全文核对。
+
+### 其他能力：旅游中职，AI 虚拟带团与导游英语
+
+- **论文：** Ramendra, D. P., 等（2025）。*Artificial Intelligence-Based Virtual Tour for Vocational High Schools in Tourism Sector in Developing English Language Competence for Guides*. *International Journal of Language Education*, 9(1), 81–100。[全文](https://files.eric.ed.gov/fulltext/EJ1467547.pdf)｜DOI 10.26858/ijole.v1i1.71704
+- **研究问题：** AI 虚拟导览练习能否帮助学生练习景点介绍与导游词表达？
+- **对象与设计：** 40 名印尼旅游专业中职生，单组前后测。使用语音识别、聊天互动及自动反馈进行场景练习。
+- **测量与结果：** 包含口头介绍景点和撰写导游词的英语综合测验，均分从 62.45 升至 78.25。
+- **证据边界：** 无对照组、延迟测验或单独报告的口语结果，无法把改善归因于 AI；虚拟导览未核实使用 VR、AR 或 MR，归入 AI 职业沟通而非 AI-XR。
+
 ## 2026-12-05｜新增 4 篇实证研究
 
 ### 实操技能：职教数据分析，撤掉 LLM 三周后还能做吗？
