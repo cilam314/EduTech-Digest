@@ -2,9 +2,13 @@
 
 追踪中职及其他职业教育学生使用 AI 或内嵌 AI 的 XR 进行学习与实训的原始研究。优先记录实操表现、迁移和保持；其他能力、行为意向和满意度分开标注。日期标题为检索日期，不是论文发表日期。只收录可核验来源，按 DOI 或正式论文链接去重。
 
+> **怎么筛实践技能：** 每篇都有「实践技能结局」标签。**是**＝学生实际完成技能任务，表现有独立评分或任务分数（可为数字、仿真或现场任务，并注明场景）；**部分**＝只有课程作业分、混合分或单组操作日志，不能直接当作独立、可比较的技能测评；**待核**＝论文称测了技能，但可查资料不足以确认评分方式；**否**＝只测知识、书面判断、自评、意向或其他能力。标签说明测了什么，不代表 AI 的效果强弱或是否证明迁移。
+
 ## 2026-12-07｜补查 3 篇高职实证研究
 
 ### 其他能力：高职旅游，脱离 AI 后的独立职业判断
+
+**实践技能结局：** 否｜闭卷手写评估职业判断；不测带团操作。
 
 - **论文：** Liu, Z.（2026 年 8 月 14 日）。*Evaluating AI-generated curriculum designs in vocational education: Evidence from a No-AI diagnostic assessment*. *PLOS One*, 21(8), e0352555。[全文与附录 S1、S2](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0352555)
 - **研究问题：** 在用 GenAI 编写和修订研学旅行课程后，学生不借助 AI，能否判断并改进一份有缺陷的职业方案？
@@ -14,6 +18,8 @@
 
 ### 其他能力：高职英语，AI 辅助练习与评分员评定的口语表现
 
+**实践技能结局：** 是｜口语任务表现，由三名评分员评分；不是岗位现场操作。
+
 - **论文：** Zhang, Y., & Zhou, Y.（2026 年 10 月 12 日）。*Effects of AI-assisted speaking practice on spoken English performance in higher vocational education*. *Discover Education*, 5, 1158。[全文与 DOI](https://doi.org/10.1007/s44217-026-02260-9)
 - **研究问题：** 课堂之外增加语音识别与实时反馈的 AI 口语练习，是否伴随更好的口语表现？
 - **对象与设计：** 中国高职一年级学生 92 名、两个自然班，各 46 人。12 周内，实验班在常规教学外加用讯飞星火练习，对照班仅接受常规教学。
@@ -21,6 +27,8 @@
 - **证据边界：** 两个自然班，基线口语测量较粗。增加练习与 AI 反馈同时发生，不能分离各自作用。
 
 ### 间接证据：内嵌 AI 的 VR 与高职室内设计能力自评
+
+**实践技能结局：** 否｜设计、创造能力来自自评问卷，没有作品盲评或现场操作测评。
 
 - **论文：** Jin, S., Zhong, Z., Cao, X., & Zhang, W.（2026 年 9 月 8 日在线发表；2027 卷期）。*Cultivating design creativity of vocational students: A model of project-based learning in AI-enabled immersive virtual environments*. *Research and Practice in Technology Enhanced Learning*, 22, 029。[全文与 DOI](https://doi.org/10.58459/rptel.2027.22029)
 - **研究问题：** 在设计项目中加入带 AI 助教的沉浸式 VR，学生如何评价自己的设计与创造能力？
@@ -34,13 +42,17 @@
 
 ### 其他能力：内嵌 AI 的 XR 与电子工程专业知识
 
+**实践技能结局：** 部分｜有仿真操作日志，但仅实验组有记录；两组可比结局是知识选择题。
+
 - **论文：** Fajri, B. R., Kamaruzaman, F. M., Omar, M., Lofandri, W., & Samala, A. D.（2025）。*Smart Teaching Factory: Integrating Extended Reality, Artificial Intelligence, and Animated Simulations for Transformative Vocational Education*. *Salud, Ciencia y Tecnología*, 5, 1769。[原文与 DOI](https://doi.org/10.56294/saludcyt20251769)
 - **研究问题：** 将自适应 AI 辅导嵌入 XR 职教训练，学生能否学到更多电子工程专业知识？
 - **对象与设计：** 印尼三所公立职校的 62 名电子工程学生，三周非等组前后测，每组 31 人。实验组在头显或移动 AR 环境练习接线、仪表使用等任务，系统按表现调整提示、难度和学习顺序，另有动画及协作活动；对照组接受讲授与练习单教学。
 - **测量与结果：** 两组使用同一份 30 题选择题测试；表 3 显示实验组均分 62.9→83.4（+20.5），对照组 63.2→70.1（+6.9）。
 - **证据边界：** 模拟操作正确率仅有实验组日志，不构成组间实操证据。没有实物后测或延迟测验，也没有拆开检验 AI、XR 和其他教学组件。
 
-### 实操技能：中职编程作业，教师＋GenAI 反馈对照教师反馈
+### 其他能力：中职编程作业，教师＋GenAI 反馈对照教师反馈
+
+**实践技能结局：** 部分｜有编程作业成绩，未核实是否为独立技能测验或新任务迁移。
 
 - **论文：** 杨伟明、徐建东、王海燕（2026）。《人机协同反馈的协同样态及其对学习成效的影响》。《开放学习研究》，31(5)，26–35。[期刊摘要](https://bjdd.cbpt.cnki.net/portal/journal/portal/client/paper/3b6262e2c31fc38e875ad9323688e18f)｜DOI 10.19605/j.cnki.kfxxyj.2026.05.003
 - **研究问题：** 教师把 GenAI 用于反馈，和教师独立反馈相比，学生的编程作业表现如何变化？
@@ -49,6 +61,8 @@
 - **证据边界：** 摘要未给出组间作业增益或等效检验，不能说 AI 带来额外优势，也不能断言两种方式等效。分组、干预时长和独立编程考核细节待全文核对。
 
 ### 其他能力：旅游中职，AI 虚拟带团与导游英语
+
+**实践技能结局：** 部分｜职业情境测验包含口头任务，但只报告口头与书面合成分。
 
 - **论文：** Ramendra, D. P., 等（2025）。*Artificial Intelligence-Based Virtual Tour for Vocational High Schools in Tourism Sector in Developing English Language Competence for Guides*. *International Journal of Language Education*, 9(1), 81–100。[全文](https://files.eric.ed.gov/fulltext/EJ1467547.pdf)｜DOI 10.26858/ijole.v1i1.71704
 - **研究问题：** AI 虚拟导览练习能否帮助学生练习景点介绍与导游词表达？
@@ -60,6 +74,8 @@
 
 ### 实操技能：职教数据分析，撤掉 LLM 三周后还能做吗？
 
+**实践技能结局：** 是｜用实际数据集完成分析任务；分别标明即时测验的 AI 可用性和三周后无 AI 的保持／迁移。
+
 - **论文：** Li, S.（2026 年 11 月 13 日）。*Scaffold or Crutch? Immediate Benefits and an Unresolved Delayed Cost of LLM-Assisted Practice in Vocational Education*. *Computers*, 15(11), 827。[原文与数据](https://www.mdpi.com/2073-431X/15/11/827)｜DOI 10.3390/computers15110827
 - **研究问题：** LLM 带来的是当场辅助，还是脱离工具后能保留的数据分析能力？
 - **对象与设计：** 272 名职教学生、8 个自然班，按班随机分配；分别操纵练习与即时考试能否使用课程定制 LLM。236 人参加三周后的无辅助复测。
@@ -67,6 +83,8 @@
 - **证据边界：** 一个机构、一门课、仅 8 个班。不要把当场成绩增益解释为技能已经掌握，也不能断言 AI 损害保持。
 
 ### 其他能力：上海中职，教师指导下的 GenAI 创造力训练（补查）
+
+**实践技能结局：** 否｜评分对象是发散思维任务产出，不是职业操作。
 
 - **论文：** Cui, Y., & Li, M.（2026 年 6 月 8 日）。*Can Gen AI Improve Creativity in Students with Low Academic Performance? A Quasi-Experimental Study Based on Chinese Samples*. *SAGE Open*。[原文与 DOI](https://doi.org/10.1177/21582440261449529)
 - **研究问题：** 中职生独立使用 GenAI 与在教师指导下使用，创造力任务表现有何不同？
@@ -76,13 +94,17 @@
 
 ### 实操技能：高职学前教育，AI 辅助教学与量规评分（补查）
 
+**实践技能结局：** 是｜两名评估者用量规独立评定实践任务，属于次要结局；未验证真实岗位表现。
+
 - **论文：** Ou, X.（2026 年 7 月 13 日）。*AI-supported teaching and student engagement: the mediating role of perceived competence in vocational education*. *Frontiers in Psychology*。[原文](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1870826/full)｜DOI 10.3389/fpsyg.2026.1870826
 - **研究问题：** AI 辅助的学前教育专业课程是否伴随更好的实践任务表现？
 - **对象与设计：** 四川三所院校共 148 名高职学前教育专业二年级学生，四个自然班，10 周准实验。AI 辅助教学与常规教学各 74 人。
 - **测量与结果：** 两位评价者按量规评估实践技能；后测均分 80.30 对 70.06，AI 辅助组更高。
 - **证据边界：** 实践技能是次要结局，报告的组间比较在学生层面进行，但只有 4 个自然班；多种 AI 工具和教师指导一起引入，无法分离各自作用。
 
-### 实操技能：高职电子线路和 CAD 制板，COMET 职业能力测评（补查）
+### 其他能力：高职电子线路和 CAD 制板，COMET 职业任务方案测评（补查）
+
+**实践技能结局：** 否｜COMET 职业任务方案后测；没有单列实际制板或设备操作评分。
 
 - **论文：** Yu, Y., & Zhao, Z. *Development of vocational education and training chatbot supported by large language model-based multi-agent system*. *Vocational Technology & Education*, 3(2), e20。首版 2025 年 8 月 8 日，期刊现行版 2026 年 6 月 30 日。[原文与 DOI](https://doi.org/10.54844/vte.2025.0921)
 - **研究问题：** 工作过程导向的 AI 聊天机器人教学，能否改善电子线路和 CAD 制板的职业能力？
@@ -94,7 +116,9 @@
 
 ## 2026-12-04｜首批补查
 
-### 实操技能：AI 虚拟导师与木工训练
+### 实践技能测量待核：AI 虚拟导师与木工训练
+
+**实践技能结局：** 待核｜摘要确认使用木工技术能力量表，评估测量、安全、榫接等；未交代是现场操作评分、书面题还是其他评分方式。
 
 - **论文：** Okanya, A. V., & Attah, O. K. (2026). *Effectiveness of an AI-based virtual mentorship model on technical competency development in university-level woodwork technology education in Nigeria*. *Education + Training, 68*(5), 724–745。[出版商摘要与 DOI](https://doi.org/10.1108/ET-01-2026-0043)
 - **研究问题：** AI 虚拟导师能否提高木工专业学生的技术能力？
@@ -104,6 +128,8 @@
 
 ### 其他能力：中职 GenAI 项目教学与高阶思维
 
+**实践技能结局：** 否｜报告创造力、问题解决和批判性思维等指标，未报告岗位操作表现。
+
 - **论文：** 李梦、邵元君、周潜（2025）。《基于GenAI的项目教学对中职学生高阶思维能力的影响》。《现代教育技术》，2025(7)，64–72。[期刊摘要](https://coaa.istic.ac.cn/openjournal/periodicalArticle/0120250702665765)｜[DOI](https://doi.org/10.3969/j.issn.1009-8097.2025.07.007)
 - **研究问题：** 在项目教学中加入生成式 AI，能否促进中职学生的高阶思维？
 - **对象与设计：** 两个班共 58 名中职学生，8 周准实验，比较 GenAI 项目教学实验班与对照班。
@@ -111,6 +137,8 @@
 - **证据边界：** 摘要可核验；只有两个班，不能据此外推到其他专业或真实岗位实操。
 
 ### 间接证据：内嵌 AI 的沉浸式 VR 与沟通、协作意向
+
+**实践技能结局：** 否｜只测自报沟通和协作意向，没有观察实际协作或操作。
 
 - **论文：** Wei, C.-A., Hung, Z.-R., Chen, C.-H., & Wang, C.-H. (2026). *Conversational Scaffolding for AI-Tutor Interaction in Immersive Virtual Reality Design Learning: A Study of Vocational Students’ Communication and Teamwork Intentions*. ICCE 2026。[会议原文](https://icce2026.csse.canterbury.ac.nz/wp-content/uploads/proceedings/WS05_09.pdf)
 - **研究问题：** 在沉浸式 VR 设计课中，给学生一份指导他们与语音 AI 导师交谈的提示单，有没有帮助？
