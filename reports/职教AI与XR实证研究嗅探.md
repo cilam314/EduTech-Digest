@@ -18,9 +18,9 @@
 
 - **论文：** Hanna Brosch、Christina Langer、Philipp Lergetporer、Sandra Mueller、Harald Pfeifer、Nele Tschoepe（2026）。*Task Expansion with Generative AI: Experimental Evidence on Middle-Skilled, Early-Career Workers*. CESifo Working Paper 13045，未作为同行评审期刊论文处理。[出版机构与 DOI](https://doi.org/10.65864/euu6lxmt4t)；[全文](https://www.ifo.de/sites/default/files/docbase/docs/cesifo1_wp13045.pdf)。
 - **研究问题：** 有 AI 可用时，学徒能否完成课程内和超出正式训练范围的 IT 职业任务？
-- **对象与设计：** 德国 12 所职业学校的 673 名末年 IT 学徒。现场实验随机分配后续任务中能否使用生成式 AI；应用开发与系统集成方向使用各自的职业任务。
+- **对象与设计：** 德国 12 所职业学校的 673 名末年 IT 学徒。校内按个人随机分配：实验组可用 ChatGPT Pro 及互联网，对照组按设计离线；应用开发与系统集成方向使用各自的职业任务。
 - **测量与结果：** 以实际取得分值占满分的比例测量表现。全样本的课程内任务得分率上升 44 个百分点；两项课程外任务分别上升 26 和 31 个百分点。
-- **证据边界：** 估计的是做任务时可使用 AI 的作用，不是教学干预后的独立技能增益。没有延迟、无 AI 的迁移测试；不能把“课程外任务”直接等同于“撤除工具后迁移”。
+- **证据边界：** 这是 ChatGPT 加联网相对原定离线条件的即时表现差异，不是同等网页检索条件下 AI 单独带来的差异。职业教师审查了任务和量规；开放题由不知组别的模型逐项评分，并非教师独立评分。即时理解选择题要求不用 AI，但未关闭实验组浏览器，不是新职业任务或延迟保持测评。[全文附录 F／G／H](https://www.ifo.de/sites/default/files/docbase/docs/cesifo1_wp13045.pdf) 分别提供任务、量规和理解题。
 
 ### 实践技能：高职电商售后，混合检索与即时证据核验
 
