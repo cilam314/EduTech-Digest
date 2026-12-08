@@ -10,6 +10,28 @@
 
 参考：[Baartman 与 de Bruijn（2011）：职业胜任力中知识、技能与态度的整合](https://doi.org/10.1016/j.edurev.2011.03.001)；[Kneebone（2005）：程序技能的模拟练习、专家支撑及其逐步撤除、与真实专业情境衔接](https://doi.org/10.1097/00001888-200506000-00006)；[Chernikova 等（2025）：模拟学习中的复杂技能](https://doi.org/10.1016/j.edurev.2024.100662)。
 
+## 2026-12-08｜补查 2 篇：工具在场时的职业任务表现
+
+### 实践技能：德国 IT 学徒，生成式 AI 与超出课程范围的任务
+
+**实践技能结局：** 是｜按实际职业任务提交物得分；比较当场可用与不可用 AI，没有延迟无 AI 复测。
+
+- **论文：** Hanna Brosch、Christina Langer、Philipp Lergetporer、Sandra Mueller、Harald Pfeifer、Nele Tschoepe（2026）。*Task Expansion with Generative AI: Experimental Evidence on Middle-Skilled, Early-Career Workers*. CESifo Working Paper 13045，未作为同行评审期刊论文处理。[出版机构与 DOI](https://doi.org/10.65864/euu6lxmt4t)；[全文](https://www.ifo.de/sites/default/files/docbase/docs/cesifo1_wp13045.pdf)。
+- **研究问题：** 有 AI 可用时，学徒能否完成课程内和超出正式训练范围的 IT 职业任务？
+- **对象与设计：** 德国 12 所职业学校的 673 名末年 IT 学徒。现场实验随机分配后续任务中能否使用生成式 AI；应用开发与系统集成方向使用各自的职业任务。
+- **测量与结果：** 以实际取得分值占满分的比例测量表现。全样本的课程内任务得分率上升 44 个百分点；两项课程外任务分别上升 26 和 31 个百分点。
+- **证据边界：** 估计的是做任务时可使用 AI 的作用，不是教学干预后的独立技能增益。没有延迟、无 AI 的迁移测试；不能把“课程外任务”直接等同于“撤除工具后迁移”。
+
+### 实践技能：高职电商售后，混合检索与即时证据核验
+
+**实践技能结局：** 是｜学生在电商售后情境中核验来源、比较证据并提交书面解决方案；即时新任务仍使用各自所分配的工具。
+
+- **论文：** Ma, J., Yue, H., & Li, X.（2026）。*Responsible use of generative AI in Chinese vocational education: eye-tracking evidence on source verification and immediate near-transfer across three information-seeking conditions*. *Frontiers in Psychology*, 17。[全文与 DOI](https://doi.org/10.3389/fpsyg.2026.1946196)。
+- **研究问题：** 单用 GenAI、传统网页检索、两者结合，怎样影响职业情境中的核验行动和即时近迁移表现？
+- **对象与设计：** 96 名中国高职学生，分层随机进入三种检索条件，任务和限时一致。先处理有冲突或不完整信息的电商售后问题，再用同样的工具条件完成结构相似的新问题；评分者不知分组。
+- **测量与结果：** 结合眼动、屏幕记录和书面作答；混合检索组尝试交叉核验的比例最高（78.1%），新案例的即时近迁移得分最高（86.99 分）。眼动只反映对来源区域的注意，不单独当作技能。
+- **证据边界：** 新案例仍在原检索条件下完成；混合组拥有两类工具。结果支持工具条件下的即时职业任务表现，不能证明撤除工具后的独立迁移或技能保持。
+
 ## 2026-12-07｜补查 3 篇高职实证研究
 
 ### 实践技能：高职旅游，无 AI 的研学方案诊断
