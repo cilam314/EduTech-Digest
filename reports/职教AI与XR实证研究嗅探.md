@@ -19,6 +19,26 @@
 | 无 AI 保持与迁移 | [职教数据分析](https://doi.org/10.3390/computers15110827)：等值复测评保持；新业务情境和数据结构评迁移 | 三周后两项均无 AI | 同一设计可分开测保持与新任务迁移；延迟结果未获分配层级检验确认 |
 | 平时的作品与工程流程 | [高职 Web 前端](https://doi.org/10.3969/j.issn.2096-711X.2026.19.055)：代码首次通过率、Git 提交规范率 | 课堂过程指标；未核实统一的无 AI 后测 | 可借指标，不把过程记录当独立后测或单独 AI 效应 |
 
+## 2026-12-15｜两项高职英语研究：采购邮件与一般议论文
+
+### 实践技能：商务英语采购请求邮件，AI 反馈与七天后独立迁移（补查）
+
+**实践技能结局：** 是｜学生以采购人员身份向供应商写请求邮件，盲评职业场景中的实际书面产出。
+
+- **来源：** Yanhua Zhang（2026-11-24）。*Generative Artificial Intelligence Feedback and Revision Behavior in Business English Request Emails: A Randomized Study*. *JoVE*. DOI 10.3791/75967。[期刊原文](https://www.jove.com/t/75967/generative-artificial-intelligence-feedback-revision-behavior)；[PubMed 摘要](https://pubmed.ncbi.nlm.nih.gov/43116942/)。
+- **对象与对照：** 120 名高职学生在完成初稿后个体随机分组。两组都用同一份修改清单、最多 15 分钟修订；实验组额外收到一轮生成式 AI 个性化反馈。非 XR。
+- **测量与结果：** 评分者不知道学生分组。即时修订总体质量（0–4 分）调整后高 0.322 分（95% CI 0.117–0.528）；职业语用得分（0–20 分，次要结局）高 1.147 分（95% CI 0.691–1.603）。七天后学生不借助 AI 或修改清单写一封不同的供应商请求邮件，有效样本各 58 人；总体质量差 0.083 分（95% CI −0.138 至 0.304），语用差 0.407 分（95% CI −0.040 至 0.854）。
+- **边界与可借之处：** 同一清单让比较集中在额外的 AI 反馈。即时结果是有支持的同稿修订；七天后是换任务且撤去支持的近迁移，不能确认有迁移优势，也不能排除优势。没有单列同等任务的延迟保持测评，模拟邮件不等于企业现场表现。期刊说明补充文件包含任务、清单与评分量规，未核实附件可直接下载。
+
+### 其他能力：ChatGPT 辅助高职英语写作，三次测评均无 AI
+
+**实践技能结局：** 否｜盲评的是限时一般英语议论文，没有职业角色、工作要求或职业产出。
+
+- **来源：** Ting Yan & Xiaoyan Bao（2026-12-13 在线接受稿）。*Associations of ChatGPT-assisted writing instruction with English writing performance, motivation, and anxiety among Chinese vocational college students: a nonequivalent control group study*. *Scientific Reports*. DOI 10.1038/s41598-026-82313-z。[期刊页面](https://www.nature.com/articles/s41598-026-82313-z)；[出版商全文](https://www.nature.com/articles/s41598-026-82313-z.pdf)。
+- **对象与对照：** 80 名高职学生，两自然班各 40 人，同一教师，10 周。比较 ChatGPT 辅助写作教学与常规写作教学。非 XR。
+- **测量与结果：** 前测、即时后测和四周后测均为受监督的无 AI 议论文，两名评分者盲评。原文报告即时写作差异 d = 0.64，四周后 d = 0.34（p = .128），后者证据不确定；动机和焦虑另计。
+- **边界：** 每个条件只有一个班，班级与教学条件不能分离，且反馈方式和强度不同。不把写作差异归因于 AI，也不把四周不显著解释为无效。无 AI 与盲评能支持对独立作品的观察，但不能代替结局的职业任务锚定。
+
 ## 2026-12-14｜补查 1 篇：中职数字文创设计
 
 ### 实践技能：中职图形图像处理，生成式 AI 与非遗文创作品
