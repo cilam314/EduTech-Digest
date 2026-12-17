@@ -19,6 +19,26 @@
 | 无 AI 保持与迁移 | [职教数据分析](https://doi.org/10.3390/computers15110827)：等值复测评保持；新业务情境和数据结构评迁移 | 三周后两项均无 AI | 同一设计可分开测保持与新任务迁移；延迟结果未获分配层级检验确认 |
 | 平时的作品与工程流程 | [高职 Web 前端](https://doi.org/10.3969/j.issn.2096-711X.2026.19.055)：代码首次通过率、Git 提交规范率 | 课堂过程指标；未核实统一的无 AI 后测 | 可借指标，不把过程记录当独立后测或单独 AI 效应 |
 
+## 2026-12-17｜补查 2 篇：视觉模型实作与 AI-AR 电路知识测验
+
+### 实践技能：职业本科图像识别，模型训练与调试
+
+**实践技能结局：** 是｜检查学生提交的图像识别模型、数据集与标注，并记录首次调参成功；未确认离开 AI 支持后的独立表现。
+
+- **来源：** Yajie Liu、Jinbao Zhang、Mingyu Liu、Kebo Tang（2026-11-06）。*AI-Empowered Reconstruction of Classroom Teaching in Vocational Undergraduate Education*. *Advances in Vocational and Technical Education*, 8(2), 122–129。DOI 10.23977/avte.2026.080216。[出版社页面](https://www.clausiuspress.com/article/18232.html)；[全文 §2.2–3.1、表 1](https://www.clausiuspress.com/assets/default/article/2026/11/23/article_1795447721.pdf)。
+- **对象与对照：** 河南一所职业大学 186 名大二学生、4 个自然班、16 周，两组各 93 人，同一教师。实验组有知识图谱推荐、智能诊断、调参反馈及分层练习；对照组以常规讲授和标准脚本练习为主。这里的 AI 不只是课程内容，也用于教学支持；非 XR。
+- **测量与结果：** 原文报告学生作品的模型测试准确率为 88.6% 对 76.3%，首次通过 84/93 对 59/93。两个教师用共同量规检查实作与数据标注。原文另报迁移任务完成率 81/93 对 60/93，但未明确该任务撤去 AI 或有延迟测评。
+- **边界：** 自然班未随机，学生层面分析未考虑班级聚类；活动、反馈和课程评价同时改变，不能分离 AI 的作用。报告未充分说明两组最终任务、数据与工具权限的等值性，所列数值仅作描述。
+
+### 其他结局｜内嵌 AI 的 AR：德国技术学徒画电路图，比较的是知识测验
+
+**实践技能结局：** 否｜两组都画电路图，但组间学习结局是同一套 21 道选择题的前后测，没有比较电路图作品或独立实操得分。
+
+- **来源：** Miles Al Mehdawi、Tobias Dreesbach、Henning Gösling、Marcel Brinkmann。*Investigating the Use of Augmented Reality and Machine Learning in Electrical Engineering Courses*. [WI 2023 会议记录](https://aisel.aisnet.org/wi2023/16/)；[Springer 2025 版，101–116，DOI 10.1007/978-3-031-80119-8_7](https://link.springer.com/chapter/10.1007/978-3-031-80119-8_7)；[会议全文 §4–5](https://www.dfki.de/fileadmin/user_upload/import/13297_Al_Mehdawi_%282023%29_-_Investigating_the_Use_of_Augmented_Reality_and_Machine_Learning_in_Electrical_Engineering_Courses.pdf)。两版的样本、任务和检验值一致，合并为一项。
+- **对象与对照：** 企业必修基础电工课程中的 12 名技术学徒随机分组，各 6 人。AR 组用 HoloLens 2，内置机器学习识别手绘电气符号并显示检查提示；对照组用常规材料并可向教师提问。
+- **测量与结果：** 作者报告同一知识测验的组别与时间交互 p = .004，AR 组前后进步较大。未报告绘图表现的组间对照。
+- **边界：** 确认为内嵌 AI 的 AR，但比较的是整套原型与常规支持，不能分离识别模型或 AR 的效应。样本小、前后重用同题、没有延迟撤除支持的评量。仅作技术分类与知识结果的参照，不纳入实践技能证据。
+
 ## 2026-12-16｜补查 2 篇：实体电路装配与可编辑文档验收
 
 ### 实践技能：西班牙中等基础职教，实体电路装配与即时 AI 答疑
