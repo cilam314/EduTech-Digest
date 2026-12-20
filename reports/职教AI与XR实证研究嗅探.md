@@ -19,6 +19,17 @@
 | 无 AI 保持与迁移 | [职教数据分析](https://doi.org/10.3390/computers15110827)：等值复测评保持；新业务情境和数据结构评迁移 | 三周后两项均无 AI | 同一设计可分开测保持与新任务迁移；延迟结果未获分配层级检验确认 |
 | 平时的作品与工程流程 | [高职 Web 前端](https://doi.org/10.3969/j.issn.2096-711X.2026.19.055)：代码首次通过率、Git 提交规范率 | 课堂过程指标；未核实统一的无 AI 后测 | 可借指标，不把过程记录当独立后测或单独 AI 效应 |
 
+## 2026-12-20｜补查 1 篇：马来西亚职教发动机故障诊断
+
+### 其他能力：汽车专业诊断测验与 AI 建议核验（非 XR）
+
+**实践技能结局：** 待核｜学生在车间做了实际检查，但论文未公开诊断测验题型、学生提交物或评分细则；教师的实训观察是叙事记录，未独立评分。
+
+- **来源：** Mohd Sazali Abd Hamid 等（2026-09-18 在线）。*Penggunaan AI Chatbot sebagai Alat Sokongan Pembelajaran Diagnostik Kerosakan Enjin dalam Kalangan Pelajar Teknologi Automotif Kolej Vokasional: Satu Kajian Tindakan*. *ANP Journal of Social Sciences and Humanities*, 7(1), 69–82。DOI 10.53797/anp.jssh.v7i1.7.2026。[期刊页面](https://journalarsvot.com/index.php/anp-jssh/article/view/988)；[全文，§2.3、§2.5、§4.9](https://journalarsvot.com/index.php/anp-jssh/article/download/988/673)。
+- **研究问题、对象与方法：** 在车间实训中引入 AI 建议核验流程后，诊断测验成绩如何变化？马来西亚雪兰莪一所职业学院的 30 名汽车技术专业第一学期学生（SVM 职业证书项目），七周单组前后测行动研究。学生卡住时用手机聊天机器人提出诊断假设，再查维修手册、在发动机工位做实物检查，并请教师确认后才下结论。
+- **测量与结果：** 满分 100 分的诊断测验均分从 **39.10 升至 82.70**。此外有教师叙事观察和学生感知问卷，后者不计作技能证据。
+- **证据边界：** 测验随干预结束立即进行，前后卷未正式验证等值；无对照、无延迟测验，也没有单独的无聊天机器人实作考核。变化不能归因于 AI，亦不能解释为独立排障能力提升。可借鉴其多重核验流程，但应把学生的核验行动与诊断结论另外评分。
+
 ## 2026-12-19｜补查 1 篇：中职编程作品与调试
 
 ### 实践技能：印尼中职，AI 聊天机器人辅助翻转编程课（非 XR）
