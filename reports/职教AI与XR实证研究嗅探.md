@@ -19,6 +19,26 @@
 | 无 AI 保持与迁移 | [职教数据分析](https://doi.org/10.3390/computers15110827)：等值复测评保持；新业务情境和数据结构评迁移 | 三周后两项均无 AI | 同一设计可分开测保持与新任务迁移；延迟结果未获分配层级检验确认 |
 | 平时的作品与工程流程 | [高职 Web 前端](https://doi.org/10.3969/j.issn.2096-711X.2026.19.055)：代码首次通过率、Git 提交规范率 | 课堂过程指标；未核实统一的无 AI 后测 | 可借指标，不把过程记录当独立后测或单独 AI 效应 |
 
+## 2026-12-22｜补查 2 篇：中职汽修与机械安全的思维测评
+
+### 其他能力：汽修基础课，WhatsApp 内的 Meta AI 对话（非 XR）
+
+**实践技能结局：** 待核｜批判性思维总分合并选择题与简答；虽有汽修内容和简答量规，未核实具体的岗位任务，也没有单列简答表现。
+
+- **来源：** Sumardi 等（2026-03-14）。*The Effect of WhatsApp-Integrated Meta AI Chatbot on Vocational Students’ Critical Thinking Skills in the Automotive Engineering Basic Subjects*. *Al-Ishlah: Jurnal Pendidikan*, 18(1), 311–320。DOI 10.35445/alishlah.v18i1.9452。[期刊页面](https://www.journal.staihubbulwathan.id/alishlah/article/view/9452)；[全文，§2.4、§2.5、表 1](https://www.journal.staihubbulwathan.id/index.php/alishlah/article/download/9452/3423#page=4)。
+- **对象与方法：** 印尼一所中职学校汽修专业十年级 40 人，两个原有班各 20 人。四次、每次 90 分钟；实验班在 WhatsApp 中向 Meta AI 提问、讨论汽修案例，由教师引导；对照班常规教学。
+- **测量与结果：** 20 题批判性思维测验含选择题及简答，例如分析部件损坏原因和评估备选方案；简答指标按 0–5 分评分。表 1 原始均分为 AI 班 **62.25→77.75**、对照班 **61.25→73.50**。
+- **证据边界：** 每种条件只有一个班；两组原始均分不是校正后的 AI 效应。未核实后测能否使用 AI，无延迟测评结果，也未分别报告实际诊断行动或维修作品。
+
+### 其他能力：机械加工安全课，生成式 AI 反馈与教师反馈（非 XR）
+
+**实践技能结局：** 否｜据摘要，结局为高阶思维选择题与动机问卷，未报告机械安全任务中的实际行动或作品评分。
+
+- **来源：** Tri Juliantika 等（2026）。*Does generative-ai feedback in formative assessment improve higher-order thinking: motivational pathways in vocational safety education*. *JRTI (Jurnal Riset Tindakan Indonesia)*, 11(2), 375–386。DOI 10.29210/30037018000。[期刊摘要](https://jrti.eloracenter.org/jrti/article/view/7018)；全文未核实。
+- **对象与方法：** 印尼巴东一所中职学校机械加工专业十年级 60 人，两个原有班各 30 人，仅做后测。对比 ChatGPT、Gemini 支持的形成性评价与常规教师形成性评价。
+- **测量与结果：** 20 道要求推理的多项选择题测分析、评价与创造等高阶思维。AI 班与教师班分别为 **81.73 与 80.87**（p = .417）；动机也未检出差异。
+- **证据边界：** 无前测、每种条件一个班，摘要未核实后测工具条件。未检出差异不等于两种反馈等效，也不能推断学生现场识别或处理安全风险的表现。
+
 ## 2026-12-21｜补查 1 篇：高职商务英语，按测次区分职业口语与一般口语
 
 ### 实践技能：模拟客户投诉的口头应对（非 XR）
