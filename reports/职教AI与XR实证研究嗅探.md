@@ -19,6 +19,26 @@
 | 无 AI 保持与迁移 | [职教数据分析](https://doi.org/10.3390/computers15110827)：等值复测评保持；新业务情境和数据结构评迁移 | 三周后两项均无 AI | 同一设计可分开测保持与新任务迁移；延迟结果未获分配层级检验确认 |
 | 平时的作品与工程流程 | [高职 Web 前端](https://doi.org/10.3969/j.issn.2096-711X.2026.19.055)：代码首次通过率、Git 提交规范率 | 课堂过程指标；未核实统一的无 AI 后测 | 可借指标，不把过程记录当独立后测或单独 AI 效应 |
 
+## 2026-12-23｜补查 2 篇：中职商务函件实作与 AI-XR 零售对话设计
+
+### 实践技能：中职办公室管理，AI 辅助 PBL 商务函件撰写（非 XR）
+
+**实践技能结局：** 是｜学生分析函件情境并实际撰写商务信函，按结构、商务语言、内容完整性和信息传达准确性评作品。
+
+- **来源：** Winarsih Handayani Afifah & Teguh Hardi Raharjo（2026-06-20）。*Efektivitas Model Problem Based Learning Berbantuan Artificial Intelligence terhadap Keterampilan Menyusun Surat Bisnis pada Kelas X MPLB SMK Negeri 2 Semarang*. *Jurnal Manajemen Pendidikan*, 11(3), 3615–3625。DOI 10.34125/jmp.v11i3.2313。[期刊页面](https://ejurnal.stkip-pessel.ac.id/index.php/jmp/article/view/2313)；[全文：方法及表 5](https://ejurnal.stkip-pessel.ac.id/index.php/jmp/article/download/2313/1459#page=5)。
+- **对象与方法：** 印尼三宝垄一所职业高中办公管理与商业服务专业十年级 72 人，两班各 36 人。非等组、仅后测准实验；两组采用问题导向学习（PBL），实验组额外用 AI 生成思路、探索正式词汇并检查语言，而对照组不用 AI。
+- **测量与结果：** 实际撰写职业函件的主要结局采用四维作品评分；表 5 后测原始均分 **91.19 对 84.25**。可借其评分维度，但具体量规锚点、评分者一致性及后测是否允许 AI 未核实。
+- **证据边界：** 方法和主要数据只有后测，讨论里虽提到前后测，却没有报告可核的前测结果。每组一个班，不宜解释为已证实的个体技能增益，也无法据此确定独立表现或延迟迁移。
+
+### 间接证据（设计参考，不作为能力效果）：AI-XR 零售客户投诉练习
+
+**实践技能结局：** 否｜实际进行了职业口头对话练习，但研究数据是一次小组访谈，未给学生对话行为或任务表现评分。**AI 内嵌 XR：是。**
+
+- **来源：** Martin Berger & Stefan Greuter（2026-10-13）。*Embodied AI Customer Role-Play in XR for Retail Apprentices*. *VETNET Conference Series*, 9, 61–68。DOI 10.21240/vetcon/2026/ecer/62。[论文页面](https://vetnetconf.net/article/view/230)；[全文 §3–5](https://vetnetconf.net/article/download/230/186/594#page=3)。会议论文。
+- **对象与方法：** 瑞士职业学校零售专业二年级 EFZ 学徒 9 人，使用 Quest 3 彩色透视头显约 11 分钟。在真实教室中与生成式 AI 客户化身进行投诉对话，再由 AI 教练根据刚才的对话引导反思。
+- **测量与结果：** 训练之后一次半结构化小组访谈，反思性主题分析。学生描述面对真人大小的化身更便于练习口语和通过肢体语言表达同理心，但也指出客户回应僵化、重复，情境不够贴近真实协商。没有比较实际沟通成绩。
+- **证据边界：** 单一 XR 条件，无能力前后测、无非沉浸对照或独立迁移结局。AI 教练使用的训练标准并不是研究评分结果。只能作设计与体验参考，不算技能效果证据。若借鉴，可固定 AI 客户、场景和时长，比较头显与桌面，再无 AI 用标准化真人客户的新投诉情境评价学生表现；这比较的是呈现方式而不是 AI 本身的效果。
+
 ## 2026-12-22｜补查 2 篇：中职汽修与机械安全的思维测评
 
 ### 其他能力：汽修基础课，WhatsApp 内的 Meta AI 对话（非 XR）
