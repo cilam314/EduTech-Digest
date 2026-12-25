@@ -3,7 +3,7 @@
   "accounts": [
     {
       "account": "电化教育研究",
-      "query": "\"电化教育研究\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"e-EducationResearch\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "query": "\"电化教育研究\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"e-EducationResearch\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
@@ -148,12 +148,13 @@
         "候选9：账号标识不匹配或不可核实，未调用模型",
         "候选11：账号标识不匹配或不可核实，未调用模型",
         "日期未知或超出本期；且不是明确标有目标期刊名的期号/目录",
+        "日期未知或超出本期；且不是明确标有目标期刊名的期号/目录",
         "未通过相关性、正文或发布日期筛选；不等于账号无更新"
       ]
     },
     {
       "account": "开放教育研究",
-      "query": "\"开放教育研究\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"gh_4f7e73e58c41\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "query": "\"开放教育研究\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"gh_4f7e73e58c41\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
@@ -170,18 +171,42 @@
         },
         {
           "id": 13,
-          "url": "https://mp.weixin.qq.com/s/hdXsIigma1Wg26KYJU2bXQ?token=1306335611&lang=zh_CN",
-          "title": "2026年第三季度收入及成本公示",
+          "url": "https://mp.weixin.qq.com/s/Y9m6qRr4_arlUPrlKyYc-Q",
+          "title": "解锁2026，写下你的新年愿望",
           "search_estimated_date": null,
-          "publication_date": "2026-10-17T21:30:00+08:00",
-          "author": "绿贝牧羊人",
-          "publisher": "绿小贝",
-          "biz": "Mzk2NDAzNzMzOQ==",
+          "publication_date": "2025-12-08T10:03:27+08:00",
+          "author": "读者品牌部",
+          "publisher": "香港中文大学深圳图书馆",
+          "biz": "MzIwMjcwNzM0Nw==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
         {
           "id": 14,
+          "url": "https://mp.weixin.qq.com/s/XXcjl1gHXeGrR7myQx7Xdg",
+          "title": "你好，2026 | 暖冬烟火里，旧程新愿皆生光",
+          "search_estimated_date": null,
+          "publication_date": "2026-01-01T12:45:37+08:00",
+          "author": null,
+          "publisher": "杭州高级中学国际部",
+          "biz": "MzUzNjA2MjkzNg==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 15,
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU0NzY1MjgwNA%3D%3D&mid=2247486995&idx=1&sn=3ea7c66dae9fb3f09301c05eb02e99b3&chksm=faa49840c49f448a76b4818ec0b985b040d016870c20471e14ba8c2a4eb0c0c284b703fea6f8&mpshare=1&scene=2&srcid=1222Gg2JzTKjVO5JjsOG2SJT&sharer_shareinfo=48ca3a72faca6db556890ccb52ff34cd&sharer_shareinfo_first=48ca3a72faca6db556890ccb52ff34cd#rd",
+          "title": "@在杭大学生，你的双旦福利到账啦！双奖池解锁：iPad、拍立得、乐高、迪士尼挂件等...",
+          "search_estimated_date": null,
+          "publication_date": "2025-12-21T15:56:59+08:00",
+          "author": null,
+          "publisher": "小和山扛把子",
+          "biz": "MzU0NzY1MjgwNA==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 16,
           "url": "https://mp.weixin.qq.com/s?__biz=MzU2MTk2NDgxMw%3D%3D&mid=2247490525&idx=1&sn=0debfd5acd49cc3d73543922a2a6506a&chksm=fd76f2e5bb08b1a302c00bed92ff0d8833836e61a5b3c9389279d1e2387813d23683bf28a050&mpshare=1&scene=2&srcid=1218aGESoO51oCH0DqQDJagN&sharer_shareinfo=5e67756fbbe349848e0704320c82b0c4&sharer_shareinfo_first=a5af4a2b1bb8779391d8cc1996ff8dbb#rd",
           "title": "给ZJUer的岁末献礼｜圣诞+元旦双奖池解锁：iPad、拍立得、乐高、迪士尼挂件等……",
           "search_estimated_date": null,
@@ -193,19 +218,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 15,
-          "url": "https://mp.weixin.qq.com/s/x2n4e9V1CMNwD3Seasld1Q",
-          "title": "700 元的铁矿石期货贴水套利，现在进场?（上）",
-          "search_estimated_date": null,
-          "publication_date": "2026-10-04T18:38:04+08:00",
-          "author": "静听烟雨任平生",
-          "publisher": "静听烟雨任平生",
-          "biz": "MzkxMTQxNzY3OQ==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 16,
+          "id": 17,
           "url": "http://mp.weixin.qq.com/s?__biz=MzU3NTU3Mjg5Mg%3D%3D&mid=2247484329&idx=1&sn=f1ee0f00a27cc0937cad9d5c4da4e329&chksm=fc59a7489e80753525e16b4efc2534996f76e7c9100460fdb80f84713cdc9b31d7f7d5b32d5b",
           "title": "http://mp.weixin.qq.com/s?__biz=MzU3NTU3Mjg5Mg%3D%3D&mid=2247484329&idx=1&sn=f1ee0f00a27cc0937cad9d5c4da4e329&chksm=fc59a7489e80753525e16b4efc2534996f76e7c9100460fdb80f84713cdc9b31d7f7d5b32d5b",
           "search_estimated_date": null,
@@ -214,18 +227,6 @@
           "publisher": null,
           "biz": null,
           "read_status": "微信读取失败；使用Tavily正文",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 17,
-          "url": "https://mp.weixin.qq.com/s/JIB5HRLtpINZ91PgfPFY-A",
-          "title": "全球户储市场2026年总结，及2027年展望",
-          "search_estimated_date": null,
-          "publication_date": "2026-11-05T13:54:45+08:00",
-          "author": "王旭君15873965810大圆柱电芯",
-          "publisher": "动力和储能市场前瞻",
-          "biz": "MzYyNDUxMjEyMg==",
-          "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
         {
@@ -242,7 +243,7 @@
         },
         {
           "id": 19,
-          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3NDU5MzU5Ng%3D%3D&mid=2247493588&idx=1&sn=d573ce1de7ea713d7a5c0d0f5c029b61&chksm=cf1c6b39ff21933a306d5652876e9da9d73f4a47d524c3a8e5b2aceda3a4df188a1cf9f176ed&mpshare=1&scene=23&srcid=1211AjcINe8yYWXnBVKnE1SN&sharer_shareinfo=0068470ca06f1a167b03e0d850954bec&sharer_shareinfo_first=8e917d74b1aa4d2271f5fb98cd34bdc7#rd",
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg3NDU5MzU5Ng%3D%3D&mid=2247493588&idx=1&sn=d573ce1de7ea713d7a5c0d0f5c029b61&chksm=cf1c6b39ff21933a306d5652876e9da9d73f4a47d524c3a8e5b2aceda3a4df188a1cf9f176ed&mpshare=1&scene=23&srcid=1211AjcINe8yYWXnBVKnE1SN&sharer_shareinfo=0068470ca06f1a167b03e0d850954bec&sharer_shareinfo_first=8e917d74b1aa4f22717f5b3b#rd",
           "title": "生成式人工智能教育应用治理：案例与反思",
           "search_estimated_date": null,
           "publication_date": "2024-12-06T08:00:00+08:00",
@@ -299,12 +300,14 @@
         "候选21：账号标识不匹配或不可核实，未调用模型",
         "候选22：账号标识不匹配或不可核实，未调用模型",
         "日期未知或超出本期；且不是明确标有目标期刊名的期号/目录",
+        "日期未知或超出本期；且不是明确标有目标期刊名的期号/目录",
+        "日期未知或超出本期；且不是明确标有目标期刊名的期号/目录",
         "未通过相关性、正文或发布日期筛选；不等于账号无更新"
       ]
     },
     {
       "account": "现代远程教育研究",
-      "query": "\"现代远程教育研究\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"xdyjyj\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "query": "\"现代远程教育研究\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"xdyjyj\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
@@ -321,6 +324,18 @@
         },
         {
           "id": 24,
+          "url": "https://mp.weixin.qq.com/s/vsdX0klHRLjdxVNNzPRdhQ",
+          "title": "让AI帮你查机票，Fli开源了",
+          "search_estimated_date": null,
+          "publication_date": "2026-11-02T10:06:50+08:00",
+          "author": null,
+          "publisher": "蚂蚁发现",
+          "biz": "MzIxMjM2NTgzMQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 25,
           "url": "http://mp.weixin.qq.com/s?__biz=MzA5MDExNDMyMQ%3D%3D&mid=2649259648&idx=1&sn=a01ed1cb9018efe4a267ff501d84d4f4&chksm=880c4efebf7bc7e81d3f2ac8f81c22419b765f5970bd41329842af3607c4e3ebe0b2ca3f71cf&scene=21",
           "title": "http://mp.weixin.qq.com/s?__biz=MzA5MDExNDMyMQ%3D%3D&mid=2649259648&idx=1&sn=a01ed1cb9018efe4a267ff501d84d4f4&chksm=880c4efebf7bc7e81d3f2ac8f81c22419b765f5970bd41329842af3607c4e3ebe0b2ca3f71cf&scene=21",
           "search_estimated_date": null,
@@ -332,7 +347,19 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 25,
+          "id": 26,
+          "url": "https://mp.weixin.qq.com/s/s16DTeCT3maZCVSHF3OkKw",
+          "title": "跟自己说“明年见”：2026倒计时26天",
+          "search_estimated_date": null,
+          "publication_date": "2025-12-05T15:28:47+08:00",
+          "author": "研媒中心官微部",
+          "publisher": "山大研究生",
+          "biz": "MjM5MDk3NDY0OQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 27,
           "url": "https://mp.weixin.qq.com/s?__biz=MzU2MTk2NDgxMw%3D%3D&mid=2247490525&idx=1&sn=0debfd5acd49cc3d73543922a2a6506a&chksm=fd76f2e5bb08b1a302c00bed92ff0d8833836e61a5b3c9389279d1e2387813d23683bf28a050&mpshare=1&scene=2&srcid=1218aGESoO51oCH0DqQDJagN&sharer_shareinfo=5e67756fbbe349848e0704320c82b0c4&sharer_shareinfo_first=a5af4a2b1bb8779391d8cc1996ff8dbb#rd",
           "title": "给ZJUer的岁末献礼｜圣诞+元旦双奖池解锁：iPad、拍立得、乐高、迪士尼挂件等……",
           "search_estimated_date": null,
@@ -344,19 +371,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 26,
-          "url": "http://mp.weixin.qq.com/s?__biz=MzU3NTU3Mjg5Mg%3D%3D&mid=2247484329&idx=1&sn=f1ee0f00a27cc0937cad9d5c4da4e329&chksm=fc59a7489e80753525e16b4efc2534996f76e7c9100460fdb80f84713cdc9b31d7f7d5b32d5b",
-          "title": "http://mp.weixin.qq.com/s?__biz=MzU3NTU3Mjg5Mg%3D%3D&mid=2247484329&idx=1&sn=f1ee0f00a27cc0937cad9d5c4da4e329&chksm=fc59a7489e80753525e16b4efc2534996f76e7c9100460fdb80f84713cdc9b31d7f7d5b32d5b",
-          "search_estimated_date": null,
-          "publication_date": null,
-          "author": null,
-          "publisher": null,
-          "biz": null,
-          "read_status": "微信读取失败；使用Tavily正文",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 27,
+          "id": 28,
           "url": "https://mp.weixin.qq.com/s/h3vTQYtfBrZFn3aLv7bCvQ",
           "title": "元旦的N种打开方式",
           "search_estimated_date": null,
@@ -364,18 +379,6 @@
           "author": null,
           "publisher": "洛职院e路领航丨辅导员工作室",
           "biz": "Mzk0NzQwOTI5Nw==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 28,
-          "url": "https://mp.weixin.qq.com/s/hdXsIigma1Wg26KYJU2bXQ?token=1306335611&lang=zh_CN",
-          "title": "2026年第三季度收入及成本公示",
-          "search_estimated_date": null,
-          "publication_date": "2026-10-17T21:30:00+08:00",
-          "author": "绿贝牧羊人",
-          "publisher": "绿小贝",
-          "biz": "Mzk2NDAzNzMzOQ==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
@@ -393,18 +396,6 @@
         },
         {
           "id": 30,
-          "url": "https://mp.weixin.qq.com/s/o7w5nW-lLqmjpv_VYqruDw",
-          "title": "【教师·中国】​“互联网+教育”创新沙龙成功举办",
-          "search_estimated_date": null,
-          "publication_date": "2020-09-28T18:35:49+08:00",
-          "author": null,
-          "publisher": "北京师范大学教师教育研究中心",
-          "biz": "MzIzNzM2NzMyNA==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 31,
           "url": "https://mp.weixin.qq.com/s/qkB3tCsAvzLIsSrUXQUrvA",
           "title": "设备买了，效果没买：教育信息化30年，药方在制度——发改委、财政部、教育部、国家数据局的算力时代新考题",
           "search_estimated_date": null,
@@ -416,7 +407,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 32,
+          "id": 31,
           "url": "https://mp.weixin.qq.com/s?__biz=MzA5NzE0Njg4MA%3D%3D&mid=2247538847&idx=1&sn=912cfbd1029fa743a2d80c17a686149d&chksm=90a759f0a7d0d0e6dfe70cdf219ea31809331c4ffd19185676dcf69d4662dbd85ecadc361517&mpshare=1&scene=23&srcid=1203inUDGP9VddBA4BJcDw5w&sharer_sharetim=",
           "title": "重磅丨主体责任要落实、办学行为需规范、监督管理再强化——全面加强高校非学历教育规范管理",
           "search_estimated_date": null,
@@ -424,6 +415,18 @@
           "author": "何曼",
           "publisher": "中国远程教育杂志社",
           "biz": "MzA5NzE0Njg4MA==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 32,
+          "url": "https://mp.weixin.qq.com/s/3g0GCsyoaCDSAp4mnHdhww",
+          "title": "20种教育学期刊将参加GSE2025“学术发表与国际传播论坛”【主编讲堂】",
+          "search_estimated_date": null,
+          "publication_date": "2025-06-17T16:20:11+08:00",
+          "author": "GSE组委会",
+          "publisher": "互联网教育国家工程研究中心",
+          "biz": "MzIzNjU3MDY4NA==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
@@ -455,7 +458,7 @@
     },
     {
       "account": "远程教育杂志",
-      "query": "\"远程教育杂志\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"ycjyzz_zju\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "query": "\"远程教育杂志\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"ycjyzz_zju\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
@@ -496,18 +499,6 @@
         },
         {
           "id": 37,
-          "url": "https://mp.weixin.qq.com/s/MN6XKmMj2_svPlm7z9smNA",
-          "title": "Notice on Registration for New Intl. Exchange Students",
-          "search_estimated_date": null,
-          "publication_date": "2026-01-31T17:34:46+08:00",
-          "author": "留学浙大",
-          "publisher": "留学浙大",
-          "biz": "MzAxNjI2MjY2OA==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 38,
           "url": "https://mp.weixin.qq.com/s/hdXsIigma1Wg26KYJU2bXQ?token=1306335611&lang=zh_CN",
           "title": "2026年第三季度收入及成本公示",
           "search_estimated_date": null,
@@ -515,6 +506,18 @@
           "author": "绿贝牧羊人",
           "publisher": "绿小贝",
           "biz": "Mzk2NDAzNzMzOQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 38,
+          "url": "https://mp.weixin.qq.com/s?__biz=Mzg2Mjg3MTkzOQ%3D%3D&mid=2247487756&idx=1&sn=2a641bab32369b201b68bad306fbc528&chksm=cf9d1346f1f5a0524df9eef9be3a82c221096f9617d6ab0324618bb3b993567ee148dad65b5f&mpshare=1&scene=2&srcid=0101hNTbCd879SHxwdY0d5RF&sharer_shareinfo=e335ac4e2592dd5c818326fe224d878f&sharer_shareinfo_first=80af3be29744fbf5062ddc42a98eaa3f#rd",
+          "title": "新春特辑｜新春嘉平，长乐未央",
+          "search_estimated_date": null,
+          "publication_date": "2026-01-01T14:38:48+08:00",
+          "author": null,
+          "publisher": "部落格reunion",
+          "biz": "Mzg2Mjg3MTkzOQ==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
@@ -607,7 +610,7 @@
     },
     {
       "account": "现代教育论丛",
-      "query": "\"现代教育论丛\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"gh_e810783647a0\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "query": "\"现代教育论丛\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"gh_e810783647a0\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
@@ -624,20 +627,32 @@
         },
         {
           "id": 46,
-          "url": "https://mp.weixin.qq.com/s/hdXsIigma1Wg26KYJU2bXQ?token=1306335611&lang=zh_CN",
-          "title": "2026年第三季度收入及成本公示",
+          "url": "https://mp.weixin.qq.com/s/XXcjl1gHXeGrR7myQx7Xdg",
+          "title": "你好，2026 | 暖冬烟火里，旧程新愿皆生光",
           "search_estimated_date": null,
-          "publication_date": "2026-10-17T21:30:00+08:00",
-          "author": "绿贝牧羊人",
-          "publisher": "绿小贝",
-          "biz": "Mzk2NDAzNzMzOQ==",
+          "publication_date": "2026-01-01T12:45:37+08:00",
+          "author": null,
+          "publisher": "杭州高级中学国际部",
+          "biz": "MzUzNjA2MjkzNg==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
         {
           "id": 47,
-          "url": "https://mp.weixin.qq.com/s/XDJiTv2dmErGJw8bioG8xw",
-          "title": "https://mp.weixin.qq.com/s/XDJiTv2dmErGJw8bioG8xw",
+          "url": "https://mp.weixin.qq.com/s/uKHcbFC3k981QxvTUMZe9g",
+          "title": "杀青啦！",
+          "search_estimated_date": null,
+          "publication_date": "2026-01-02T18:03:41+08:00",
+          "author": "新媒体部",
+          "publisher": "贺州学院",
+          "biz": "MjM5MTI2MzU4OQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 48,
+          "url": "https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk2NDk0NjIxMQ%3D%3D&action=getalbum&album_id=3896530580061782018",
+          "title": "https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzk2NDk0NjIxMQ%3D%3D&action=getalbum&album_id=3896530580061782018",
           "search_estimated_date": null,
           "publication_date": null,
           "author": null,
@@ -647,7 +662,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 48,
+          "id": 49,
           "url": "https://mp.weixin.qq.com/s/SfcuWLzcGmyGPdsfogQZ9Q",
           "title": "杭州5条周末徒步路线推荐！可逛西湖、灵隐寺...",
           "search_estimated_date": null,
@@ -659,7 +674,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 49,
+          "id": 50,
           "url": "https://mp.weixin.qq.com/s/G3W7zCbth-tjoti2k7Im0A",
           "title": "https://mp.weixin.qq.com/s/G3W7zCbth-tjoti2k7Im0A",
           "search_estimated_date": null,
@@ -671,31 +686,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 50,
-          "url": "https://mp.weixin.qq.com/s/Vl8A_6rBQysMCNrPOjYOsA",
-          "title": "雪球Top30投资日报-20260129",
-          "search_estimated_date": null,
-          "publication_date": "2026-01-29T08:31:54+08:00",
-          "author": "SawerLoseY",
-          "publisher": "Sawyer的脑袋有热点",
-          "biz": "MzA4MzMwOTg0OA==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
           "id": 51,
-          "url": "https://mp.weixin.qq.com/s/UgznvWN8lgeoiJ_m1PTklg",
-          "title": "「刊界」C刊2026年重点选题指南汇编（二十）",
-          "search_estimated_date": null,
-          "publication_date": "2026-03-31T18:15:39+08:00",
-          "author": "EHISSC",
-          "publisher": "中国人文社会科学综合评价研究院",
-          "biz": "MzUwOTkwODA4Mg==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 52,
           "url": "https://mp.weixin.qq.com/s/3g0GCsyoaCDSAp4mnHdhww",
           "title": "20种教育学期刊将参加GSE2025“学术发表与国际传播论坛”【主编讲堂】",
           "search_estimated_date": null,
@@ -707,7 +698,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 53,
+          "id": 52,
           "url": "https://mp.weixin.qq.com/s/g42fkAQxHzZ5oGE3y6UjiQ",
           "title": "《中国教育信息化》2026年第8期目次及摘要",
           "search_estimated_date": null,
@@ -719,14 +710,26 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 54,
-          "url": "https://mp.weixin.qq.com/s/6r6BKZKdk438qkzycLBnKQ",
-          "title": "本期特稿｜吴遵民等 老年教育高质量发展背景下“老幼共学”的审思与路径",
+          "id": 53,
+          "url": "https://mp.weixin.qq.com/s/WaUl5jq82jSeJHb2wK2HPA",
+          "title": "教育部高等教育司司长周天华：全面提高人才自主培养质量  加快构建自强卓越的高等教育体系 | 本期聚焦",
           "search_estimated_date": null,
-          "publication_date": "2026-10-23T11:24:20+08:00",
-          "author": "编辑部",
-          "publisher": "中国教育信息化",
-          "biz": "MjM5MDExNTE2Nw==",
+          "publication_date": "2026-01-29T11:49:42+08:00",
+          "author": "周天华",
+          "publisher": "中国高等教育",
+          "biz": "MjM5ODc0OTg4Nw==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 54,
+          "url": "https://mp.weixin.qq.com/s/vNY27zopZTU_n_Zk3HCD_g",
+          "title": "何以学习者为中心：数智时代重新理解学习",
+          "search_estimated_date": null,
+          "publication_date": "2026-04-30T09:00:00+08:00",
+          "author": "顾小清，等",
+          "publisher": "电化教育研究",
+          "biz": "MzI5NjA1MzAyMA==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
@@ -759,11 +762,23 @@
     },
     {
       "account": "教育技术学",
-      "query": "\"教育技术学\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"JYJSX2014\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "query": "\"教育技术学\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"JYJSX2014\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
           "id": 56,
+          "url": "http://mp.weixin.qq.com/s?__biz=MzA5MDExNDMyMQ%3D%3D&mid=2649259648&idx=1&sn=a01ed1cb9018efe4a267ff501d84d4f4&chksm=880c4efebf7bc7e81d3f2ac8f81c22419b765f5970bd41329842af3607c4e3ebe0b2ca3f71cf&scene=21",
+          "title": "http://mp.weixin.qq.com/s?__biz=MzA5MDExNDMyMQ%3D%3D&mid=2649259648&idx=1&sn=a01ed1cb9018efe4a267ff501d84d4f4&chksm=880c4efebf7bc7e81d3f2ac8f81c22419b765f5970bd41329842af3607c4e3ebe0b2ca3f71cf&scene=21",
+          "search_estimated_date": null,
+          "publication_date": null,
+          "author": null,
+          "publisher": null,
+          "biz": null,
+          "read_status": "微信读取失败；使用Tavily正文",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 57,
           "url": "https://mp.weixin.qq.com/s?__biz=MzU2MTk2NDgxMw%3D%3D&mid=2247490525&idx=1&sn=0debfd5acd49cc3d73543922a2a6506a&chksm=fd76f2e5bb08b1a302c00bed92ff0d8833836e61a5b3c9389279d1e2387813d23683bf28a050&mpshare=1&scene=2&srcid=1218aGESoO51oCH0DqQDJagN&sharer_shareinfo=5e67756fbbe349848e0704320c82b0c4&sharer_shareinfo_first=a5af4a2b1bb8779391d8cc1996ff8dbb#rd",
           "title": "给ZJUer的岁末献礼｜圣诞+元旦双奖池解锁：iPad、拍立得、乐高、迪士尼挂件等……",
           "search_estimated_date": null,
@@ -775,7 +790,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 57,
+          "id": 58,
           "url": "https://mp.weixin.qq.com/s/Vl8A_6rBQysMCNrPOjYOsA",
           "title": "雪球Top30投资日报-20260129",
           "search_estimated_date": null,
@@ -787,27 +802,15 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 58,
-          "url": "https://mp.weixin.qq.com/s?__biz=MzI3MDMzMjg0MA%3D%3D&mid=2247835325&idx=1&sn=0adf871c69fb11b6972d0e2117140535&chksm=eb9d1b707247fde7f8aac66f7e5f5443ae9efb70303211638de3c48c6e55f679aeeb68f28fdd&mpshare=1&scene=23&srcid=0506cEpJowQWytiaUsbJfOzM&sharer_shareinfo=1b9b17409ac6442fab50e16768435b16&sharer_shareinfo_first=c514063ef6a245fca56f263e9b3faad5#rd",
-          "title": "中金：一文看懂五一假期数据",
-          "search_estimated_date": null,
-          "publication_date": "2026-05-06T07:35:48+08:00",
-          "author": "中金公司研究部",
-          "publisher": "中金点睛",
-          "biz": "MzI3MDMzMjg0MA==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
           "id": 59,
-          "url": "http://mp.weixin.qq.com/s?src=11&timestamp=1781043729&ver=6773&signature=dmJjVVQKRuVEONvv4WaixqaHehvIwg%2A4mXJ9Au5gXGS8U2g5n1YcmeJBEYWpBdAlz1vRzG9X2lX1O8Nd7PnnrsQqOW3dQFJJNoMfSQB4HJKggYgiwZasAyMNMn0GXY9N&new=1",
-          "title": "http://mp.weixin.qq.com/s?src=11&timestamp=1781043729&ver=6773&signature=dmJjVVQKRuVEONvv4WaixqaHehvIwg%2A4mXJ9Au5gXGS8U2g5n1YcmeJBEYWpBdAlz1vRzG9X2lX1O8Nd7PnnrsQqOW3dQFJJNoMfSQB4HJKggYgiwZasAyMNMn0GXY9N&new=1",
+          "url": "https://mp.weixin.qq.com/s/dCOdIDoO0qKFe9QHN3qvEw",
+          "title": "展商剧透｜「挪威JANUS」亮相2026嗨创周，等您来对接！",
           "search_estimated_date": null,
-          "publication_date": null,
-          "author": null,
-          "publisher": null,
-          "biz": null,
-          "read_status": "微信读取失败；使用Tavily正文",
+          "publication_date": "2025-12-02T18:00:00+08:00",
+          "author": "3.24-3.25｜杭州",
+          "publisher": "嗨创周",
+          "biz": "MzkzNTI3OTM2OQ==",
+          "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
         {
@@ -872,13 +875,13 @@
         },
         {
           "id": 65,
-          "url": "https://mp.weixin.qq.com/s/PcRJo5YNanWDTViusRyhAA",
-          "title": "专业解读丨延边大学2025年本科招生专业（四）—— 师范学院",
+          "url": "https://mp.weixin.qq.com/s/sP_v2BlOMsMBV0uJXuqxRg",
+          "title": "目录 · 超链接版《中国教育信息化》2026年第7期",
           "search_estimated_date": null,
-          "publication_date": "2025-05-28T17:13:39+08:00",
-          "author": null,
-          "publisher": "延边大学招生就业处",
-          "biz": "MzkwMjY2NTcyMA==",
+          "publication_date": "2026-08-17T10:41:48+08:00",
+          "author": "编辑部",
+          "publisher": "中国教育信息化",
+          "biz": "MjM5MDExNTE2Nw==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         }
@@ -900,7 +903,7 @@
     },
     {
       "account": "西大教技",
-      "query": "\"西大教技\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"xndxjyjs\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "query": "\"西大教技\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"xndxjyjs\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
@@ -917,6 +920,30 @@
         },
         {
           "id": 67,
+          "url": "https://mp.weixin.qq.com/s/vsdX0klHRLjdxVNNzPRdhQ",
+          "title": "让AI帮你查机票，Fli开源了",
+          "search_estimated_date": null,
+          "publication_date": "2026-11-02T10:06:50+08:00",
+          "author": null,
+          "publisher": "蚂蚁发现",
+          "biz": "MzIxMjM2NTgzMQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 68,
+          "url": "https://mp.weixin.qq.com/s/s16DTeCT3maZCVSHF3OkKw",
+          "title": "跟自己说“明年见”：2026倒计时26天",
+          "search_estimated_date": null,
+          "publication_date": "2025-12-05T15:28:47+08:00",
+          "author": "研媒中心官微部",
+          "publisher": "山大研究生",
+          "biz": "MjM5MDk3NDY0OQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 69,
           "url": "https://mp.weixin.qq.com/s?__biz=MzU2MTk2NDgxMw%3D%3D&mid=2247490525&idx=1&sn=0debfd5acd49cc3d73543922a2a6506a&chksm=fd76f2e5bb08b1a302c00bed92ff0d8833836e61a5b3c9389279d1e2387813d23683bf28a050&mpshare=1&scene=2&srcid=1218aGESoO51oCH0DqQDJagN&sharer_shareinfo=5e67756fbbe349848e0704320c82b0c4&sharer_shareinfo_first=a5af4a2b1bb8779391d8cc1996ff8dbb#rd",
           "title": "给ZJUer的岁末献礼｜圣诞+元旦双奖池解锁：iPad、拍立得、乐高、迪士尼挂件等……",
           "search_estimated_date": null,
@@ -928,7 +955,19 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 68,
+          "id": 70,
+          "url": "https://mp.weixin.qq.com/s/Y9m6qRr4_arlUPrlKyYc-Q",
+          "title": "解锁2026，写下你的新年愿望",
+          "search_estimated_date": null,
+          "publication_date": "2025-12-08T10:03:27+08:00",
+          "author": "读者品牌部",
+          "publisher": "香港中文大学深圳图书馆",
+          "biz": "MzIwMjcwNzM0Nw==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 71,
           "url": "https://mp.weixin.qq.com/s/h3vTQYtfBrZFn3aLv7bCvQ",
           "title": "元旦的N种打开方式",
           "search_estimated_date": null,
@@ -936,42 +975,6 @@
           "author": null,
           "publisher": "洛职院e路领航丨辅导员工作室",
           "biz": "Mzk0NzQwOTI5Nw==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 69,
-          "url": "https://mp.weixin.qq.com/s/hdXsIigma1Wg26KYJU2bXQ?token=1306335611&lang=zh_CN",
-          "title": "2026年第三季度收入及成本公示",
-          "search_estimated_date": null,
-          "publication_date": "2026-10-17T21:30:00+08:00",
-          "author": "绿贝牧羊人",
-          "publisher": "绿小贝",
-          "biz": "Mzk2NDAzNzMzOQ==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 70,
-          "url": "https://mp.weixin.qq.com/s?__biz=MzA5MTkxNDE2MQ%3D%3D&mid=2650251865&idx=1&sn=7b14e018640a1c7a6a310be391591a4a&chksm=8975c0d8d00aba7cd421c9a0bcb8806f46125947f8119e1e8dd250b222dc186f80b65e30e4af&mpshare=1&scene=24&srcid=0710lZwRkvOOxsRZl6kBZVue&sharer_shareinfo=c196f9a79431a5c15965105f643bcbf4&sharer_shareinfo_first=90a7a9051617386660f040254968c4dd#rd",
-          "title": "中国音乐学院2025-2026学年第一学期校历",
-          "search_estimated_date": null,
-          "publication_date": "2025-07-10T20:14:26+08:00",
-          "author": "中国音乐学院",
-          "publisher": "中国音乐学院",
-          "biz": "MzA5MTkxNDE2MQ==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 71,
-          "url": "https://mp.weixin.qq.com/s/KHZm3QaIklK4xGPQRA7ywQ",
-          "title": "你的质疑，明天就过期了-招投标工具链 第 11 件开源项目发布了",
-          "search_estimated_date": null,
-          "publication_date": "2026-09-30T09:30:00+08:00",
-          "author": "SenbsoAI",
-          "publisher": "AIGC服务中心",
-          "biz": "MzU0NTE5MjQ0Ng==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
@@ -1013,6 +1016,18 @@
         },
         {
           "id": 75,
+          "url": "https://mp.weixin.qq.com/s/BRWeA2c25Sj-Ai9HxH-aSg?scene=1",
+          "title": "未来设计师大赛2026年寒假师资培训计划--线上线下(景德镇）双模式，教学资源开发及非遗创新双主题",
+          "search_estimated_date": null,
+          "publication_date": "2025-12-17T11:58:00+08:00",
+          "author": "未来设计师大赛",
+          "publisher": "未来设计师NCDA大赛",
+          "biz": "MjM5NzkxODkwMw==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 76,
           "url": "https://mp.weixin.qq.com/s/k-JMtYgtiaNKRNe9ZEb6Tg",
           "title": "3位西工大人，全国表彰！",
           "search_estimated_date": null,
@@ -1020,18 +1035,6 @@
           "author": null,
           "publisher": "西北工业大学",
           "biz": "MzA4NDE1MjgwNw==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 76,
-          "url": "https://mp.weixin.qq.com/s/phaj6VZ9R9SmW6zkcrQUqg",
-          "title": "“智教慧研 慕课西行”土木工程专业虚拟教研共同体牵头单位动员会正式召开",
-          "search_estimated_date": null,
-          "publication_date": "2025-12-12T16:07:05+08:00",
-          "author": "超星泛雅",
-          "publisher": "超星泛雅",
-          "biz": "MzA4NzE2NzU4Mg==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         }
@@ -1053,7 +1056,7 @@
     },
     {
       "account": "国际与比较教育研究所",
-      "query": "\"国际与比较教育研究所\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"Edu-in\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "query": "\"国际与比较教育研究所\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"Edu-in\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
@@ -1082,6 +1085,18 @@
         },
         {
           "id": 79,
+          "url": "https://mp.weixin.qq.com/s/vsdX0klHRLjdxVNNzPRdhQ",
+          "title": "让AI帮你查机票，Fli开源了",
+          "search_estimated_date": null,
+          "publication_date": "2026-11-02T10:06:50+08:00",
+          "author": null,
+          "publisher": "蚂蚁发现",
+          "biz": "MzIxMjM2NTgzMQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 80,
           "url": "https://mp.weixin.qq.com/s/Y5Gs0KwO_ortrVQYwcjlzQ",
           "title": "关于举办“第六届互联网、教育与信息技术国际学术会议”的会议通知",
           "search_estimated_date": null,
@@ -1093,7 +1108,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 80,
+          "id": 81,
           "url": "https://mp.weixin.qq.com/s/tcgr6O3OiCpiATcAJQaN8Q",
           "title": "【教育EI | 往届会后4个月检索】第三届教育人工智能国际学术会议（ISAIE 2026）",
           "search_estimated_date": null,
@@ -1105,26 +1120,14 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 81,
-          "url": "https://mp.weixin.qq.com/s/57C-KXVW1uC7Qg5xB2hnBw",
-          "title": "重磅上线 ‖ 2026年度启程教育集团北京分中心线下EJU开讲啦",
-          "search_estimated_date": null,
-          "publication_date": "2026-03-20T17:51:59+08:00",
-          "author": "启程编辑部",
-          "publisher": "启程塾",
-          "biz": "MzA5NDgyNjQwOQ==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
           "id": 82,
-          "url": "https://mp.weixin.qq.com/s/jGy8WxmEMWzOvdIzdDiAmQ?lang=zh_CN",
-          "title": "AIED 2026 Doctoral Consortium 征稿",
+          "url": "https://mp.weixin.qq.com/s/cFHPbL0V6qZkcZtz5B7Ddw",
+          "title": "【汇总版】2026年各省 \"智慧课程\" 认定评选通知汇总（附官方文件下载）",
           "search_estimated_date": null,
-          "publication_date": "2026-02-01T11:10:00+08:00",
-          "author": null,
-          "publisher": "未来教育高精尖创新中心",
-          "biz": "MzIyNjUzODU3Ng==",
+          "publication_date": "2026-10-10T18:18:19+08:00",
+          "author": "超星教师发展中心",
+          "publisher": "超星教师发展中心",
+          "biz": "MzUxMzE3Mzk2MQ==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
@@ -1206,25 +1209,25 @@
     },
     {
       "account": "数字游戏学习研究",
-      "query": "\"数字游戏学习研究\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"ldmr0418\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "query": "\"数字游戏学习研究\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"ldmr0418\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
           "id": 88,
-          "url": "http://mp.weixin.qq.com/s?__biz=Mzk0MDI1NTgyOQ%3D%3D&mid=2247608495&idx=1&sn=9cf01e6a4aa077bfb96e8f0cd1b2da62&chksm=c306766d50d8e2a29c82a04d7f36ecbe892f0b918786b6c453c382bc8fec7a7e3be17177edd6&scene=0&xtrack=1#rd",
-          "title": "http://mp.weixin.qq.com/s?__biz=Mzk0MDI1NTgyOQ%3D%3D&mid=2247608495&idx=1&sn=9cf01e6a4aa077bfb96e8f0cd1b2da62&chksm=c306766d50d8e2a29c82a04d7f36ecbe892f0b918786b6c453c382bc8fec7a7e3be17177edd6&scene=0&xtrack=1#rd",
+          "url": "https://mp.weixin.qq.com/s/OuEZW7fXVj05fNg1jTQPRA?scene=1",
+          "title": "2款新蘸酱！裹粉麦辣脆鸡柳！￥11.9起！",
           "search_estimated_date": null,
-          "publication_date": null,
+          "publication_date": "2026-11-30T09:00:36+08:00",
           "author": null,
-          "publisher": null,
-          "biz": null,
-          "read_status": "微信读取失败；使用Tavily正文",
+          "publisher": "麦当劳",
+          "biz": "MjM5NDAwMDk4MA==",
+          "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
         {
           "id": 89,
-          "url": "https://mp.weixin.qq.com/s/-ECTXBY3WNlafAvp26Ud2w",
-          "title": "https://mp.weixin.qq.com/s/-ECTXBY3WNlafAvp26Ud2w",
+          "url": "http://mp.weixin.qq.com/s?src=11&timestamp=1791773143&ver=7021&signature=EshVSQgIo1RQ9GwpGvYLpGqFUYiqQbcQ57dPVZFUJvCFJL6BsJKnDhEXb9tPigwJkl8WAOSboWyAawn-Z79rMbysdqdK8B5RiyFLRXWvgoYkCO59mETQbxtXWT8m6IRn&new=1",
+          "title": "http://mp.weixin.qq.com/s?src=11&timestamp=1791773143&ver=7021&signature=EshVSQgIo1RQ9GwpGvYLpGqFUYiqQbcQ57dPVZFUJvCFJL6BsJKnDhEXb9tPigwJkl8WAOSboWyAawn-Z79rMbysdqdK8B5RiyFLRXWvgoYkCO59mETQbxtXWT8m6IRn&new=1",
           "search_estimated_date": null,
           "publication_date": null,
           "author": null,
@@ -1247,13 +1250,13 @@
         },
         {
           "id": 91,
-          "url": "https://mp.weixin.qq.com/s/-jnWloD2sifIZizYT2ctdA",
-          "title": "梦幻西游：2026年历史开区",
+          "url": "https://mp.weixin.qq.com/s/nrHBsQA8tIrUjYCvBqP5aQ",
+          "title": "招商宏观 | 非农弱化美联储Q3降息紧迫性",
           "search_estimated_date": null,
-          "publication_date": "2026-10-27T05:37:08+08:00",
-          "author": null,
-          "publisher": "梦幻无忧",
-          "biz": "Mzk0MTMyMzA2Ng==",
+          "publication_date": "2025-06-07T14:17:17+08:00",
+          "author": "招商宏观",
+          "publisher": "招商宏观静思录",
+          "biz": "MzA5MjQ3NzE0MA==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
@@ -1347,54 +1350,54 @@
     },
     {
       "account": "e2lab",
-      "query": "\"e2lab\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"gh_20d97d24cc32\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "query": "\"e2lab\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"gh_20d97d24cc32\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
           "id": 98,
-          "url": "https://mp.weixin.qq.com/s/hdXsIigma1Wg26KYJU2bXQ?token=1306335611&lang=zh_CN",
-          "title": "2026年第三季度收入及成本公示",
+          "url": "https://mp.weixin.qq.com/s/Y9m6qRr4_arlUPrlKyYc-Q",
+          "title": "解锁2026，写下你的新年愿望",
           "search_estimated_date": null,
-          "publication_date": "2026-10-17T21:30:00+08:00",
-          "author": "绿贝牧羊人",
-          "publisher": "绿小贝",
-          "biz": "Mzk2NDAzNzMzOQ==",
+          "publication_date": "2025-12-08T10:03:27+08:00",
+          "author": "读者品牌部",
+          "publisher": "香港中文大学深圳图书馆",
+          "biz": "MzIwMjcwNzM0Nw==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
         {
           "id": 99,
-          "url": "https://mp.weixin.qq.com/s/h3vTQYtfBrZFn3aLv7bCvQ",
-          "title": "元旦的N种打开方式",
+          "url": "https://mp.weixin.qq.com/s/XXcjl1gHXeGrR7myQx7Xdg",
+          "title": "你好，2026 | 暖冬烟火里，旧程新愿皆生光",
           "search_estimated_date": null,
-          "publication_date": "2025-12-31T23:07:21+08:00",
+          "publication_date": "2026-01-01T12:45:37+08:00",
           "author": null,
-          "publisher": "洛职院e路领航丨辅导员工作室",
-          "biz": "Mzk0NzQwOTI5Nw==",
+          "publisher": "杭州高级中学国际部",
+          "biz": "MzUzNjA2MjkzNg==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
         {
           "id": 100,
-          "url": "https://mp.weixin.qq.com/s/N9wYRS3xgedi_9tr831wxg",
-          "title": "第26届联合国气候变化大会指南",
+          "url": "https://mp.weixin.qq.com/s/uKHcbFC3k981QxvTUMZe9g",
+          "title": "杀青啦！",
           "search_estimated_date": null,
-          "publication_date": "2021-11-01T07:00:00+08:00",
-          "author": "快关注👉",
-          "publisher": "联合国",
-          "biz": "MjM5NzU4OTM0MQ==",
+          "publication_date": "2026-01-02T18:03:41+08:00",
+          "author": "新媒体部",
+          "publisher": "贺州学院",
+          "biz": "MjM5MTI2MzU4OQ==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
         {
           "id": 101,
-          "url": "https://mp.weixin.qq.com/s/Vl8A_6rBQysMCNrPOjYOsA",
-          "title": "雪球Top30投资日报-20260129",
+          "url": "https://mp.weixin.qq.com/s/x2n4e9V1CMNwD3Seasld1Q",
+          "title": "700 元的铁矿石期货贴水套利，现在进场?（上）",
           "search_estimated_date": null,
-          "publication_date": "2026-01-29T08:31:54+08:00",
-          "author": "SawerLoseY",
-          "publisher": "Sawyer的脑袋有热点",
-          "biz": "MzA4MzMwOTg0OA==",
+          "publication_date": "2026-10-04T18:38:04+08:00",
+          "author": "静听烟雨任平生",
+          "publisher": "静听烟雨任平生",
+          "biz": "MzkxMTQxNzY3OQ==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
@@ -1448,18 +1451,6 @@
         },
         {
           "id": 106,
-          "url": "https://mp.weixin.qq.com/s/zX5fowIjg3RjB0uDAlwpLw",
-          "title": "腾讯微信团队开源 WeKnora：RAG+ReAct+Wiki+技能沙箱，把论文全流程搬进一台私有知识库",
-          "search_estimated_date": null,
-          "publication_date": "2026-10-21T11:00:00+08:00",
-          "author": "知微图苑",
-          "publisher": "知微图苑",
-          "biz": "MzY5ODQzMTc0Mg==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 107,
           "url": "https://mp.weixin.qq.com/s?__biz=MzA4NDUyNzA0Ng%3D%3D&mid=2247510406&idx=1&sn=64f70152c3cba45c9eede36426f92aba&chksm=9e1a18113dfb3915f6dc1815029867323d3c2394a2f0b50bb5cca0e87c286f882964366a15b7&mpshare=1&scene=1&srcid=10157z2QturG0i5J2vCOIW3f&sharer_shareinfo=7897bf1a5b29a44df838227f48d162dc&sharer_shareinfo_first=7897bf1a5b29a44df838227f48d162dc#rd",
           "title": "爆火！新一代e2e AI测试框架，单日狂揽1500 star！",
           "search_estimated_date": null,
@@ -1467,6 +1458,18 @@
           "author": "狂师",
           "publisher": "测试开发技术",
           "biz": "MzA4NDUyNzA0Ng==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 107,
+          "url": "https://mp.weixin.qq.com/s/J-sKsPZcwMHfa2iDKXgZXw",
+          "title": "千里科技智驾方案解析",
+          "search_estimated_date": null,
+          "publication_date": "2026-04-17T19:59:15+08:00",
+          "author": null,
+          "publisher": "智猩猩EI",
+          "biz": "MjM5NDY4NjYwMA==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         }
@@ -1488,7 +1491,7 @@
     },
     {
       "account": "EDU开源行动计划",
-      "query": "\"EDU开源行动计划\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"THU-MAIC\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "query": "\"EDU开源行动计划\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"THU-MAIC\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
@@ -1541,18 +1544,6 @@
         },
         {
           "id": 112,
-          "url": "https://mp.weixin.qq.com/s/Au8svgG8jrf7FLlApLUgFQ",
-          "title": "GitHub狂揽17000星！清华OpenMAIC正在颠覆教育行业",
-          "search_estimated_date": null,
-          "publication_date": "2026-05-24T19:55:00+08:00",
-          "author": "蚁眼AI",
-          "publisher": "蚁眼AI",
-          "biz": "MzAxNjE0NDI4NA==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 113,
           "url": "https://mp.weixin.qq.com/s/7B1b9EI8UIfHX_QkZCuXXw",
           "title": "一键生成教学AI课堂！清华开源了多智能体互动课堂平台 OpenMAIC",
           "search_estimated_date": null,
@@ -1560,6 +1551,18 @@
           "author": "老悠",
           "publisher": "开源github甄选",
           "biz": "Mzk1NzcyNjUyMg==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 113,
+          "url": "https://mp.weixin.qq.com/s/Au8svgG8jrf7FLlApLUgFQ",
+          "title": "GitHub狂揽17000星！清华OpenMAIC正在颠覆教育行业",
+          "search_estimated_date": null,
+          "publication_date": "2026-05-24T19:55:00+08:00",
+          "author": "蚁眼AI",
+          "publisher": "蚁眼AI",
+          "biz": "MzAxNjE0NDI4NA==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
@@ -1642,18 +1645,18 @@
     },
     {
       "account": "中国教育技术协会",
-      "query": "\"中国教育技术协会\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"CAETbeijing\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "query": "\"中国教育技术协会\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"CAETbeijing\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
           "id": 119,
-          "url": "https://mp.weixin.qq.com/s/1lxOyBVX6FZxoHMUR6LrUg",
-          "title": "会议预告丨AERSS第三届年会将于2026年5月10至12日在罗马举行（一号通知）",
+          "url": "https://mp.weixin.qq.com/s/Zdxnq3xZG1NpHTRQvuFa0g",
+          "title": "4340万！蚂蚁拿下AI大单",
           "search_estimated_date": null,
-          "publication_date": "2025-11-14T14:20:14+08:00",
-          "author": null,
-          "publisher": "大气环境遥感",
-          "biz": "MzkzNDA2OTkzNg==",
+          "publication_date": "2026-12-09T21:10:43+08:00",
+          "author": "李水青",
+          "publisher": "智东西",
+          "biz": "MzA4MTQ4NjQzMw==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
@@ -1671,6 +1674,18 @@
         },
         {
           "id": 121,
+          "url": "https://mp.weixin.qq.com/s/vsdX0klHRLjdxVNNzPRdhQ",
+          "title": "让AI帮你查机票，Fli开源了",
+          "search_estimated_date": null,
+          "publication_date": "2026-11-02T10:06:50+08:00",
+          "author": null,
+          "publisher": "蚂蚁发现",
+          "biz": "MzIxMjM2NTgzMQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 122,
           "url": "https://mp.weixin.qq.com/s/_lkeS-SG6WcmQVER9pULHg",
           "title": "重庆市教育国际交流协会关于应邀组团参加2026中国国际教育年会的通知",
           "search_estimated_date": null,
@@ -1682,7 +1697,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 122,
+          "id": 123,
           "url": "https://mp.weixin.qq.com/s/hCsbd5dkfrGckueBdgjurg",
           "title": "2026年电子、集成电路与通信技术国际学术会议（EICCT 2026）在成都圆满落幕！",
           "search_estimated_date": null,
@@ -1694,31 +1709,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 123,
-          "url": "https://mp.weixin.qq.com/s/QFbYFuX8bUMtTXHa6l5ZZA",
-          "title": "周六开考，华师重要提醒！",
-          "search_estimated_date": null,
-          "publication_date": "2026-12-10T16:02:55+08:00",
-          "author": "华南师大新闻社",
-          "publisher": "晚安华师",
-          "biz": "MzA5NTYyNDgxMQ==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
           "id": 124,
-          "url": "https://mp.weixin.qq.com/s/DxpsWa9r7rIMU07PZgVCyg?lang=zh_CN",
-          "title": "喜报 | 中心员工荣获中国教育技术协会“2024年度优秀工作者”称号",
-          "search_estimated_date": null,
-          "publication_date": "2025-01-01T00:00:00+08:00",
-          "author": null,
-          "publisher": "上外ITC",
-          "biz": "MzA4OTAyNjA5OQ==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 125,
           "url": "https://mp.weixin.qq.com/s/sNe_0dg7g3r8XYTWbANOuQ",
           "title": "2026年中国教育技术学术大会征稿通知",
           "search_estimated_date": null,
@@ -1726,6 +1717,18 @@
           "author": null,
           "publisher": "中国教育技术协会",
           "biz": "MjM5MzMyOTgzNQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 125,
+          "url": "https://mp.weixin.qq.com/s/DxpsWa9r7rIMU07PZgVCyg?lang=zh_CN",
+          "title": "喜报 | 中心员工荣获中国教育技术协会“2024年度优秀工作者”称号",
+          "search_estimated_date": null,
+          "publication_date": "2025-01-01T00:00:00+08:00",
+          "author": null,
+          "publisher": "上外ITC",
+          "biz": "MzA4OTAyNjA5OQ==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
@@ -1773,8 +1776,8 @@
         "候选121：账号标识不匹配或不可核实，未调用模型",
         "候选122：账号标识不匹配或不可核实，未调用模型",
         "候选123：账号标识不匹配或不可核实，未调用模型",
-        "候选124：账号标识不匹配或不可核实，未调用模型",
-        "候选125：页面发布日期2026-03-12超出本期，未调用模型",
+        "候选124：页面发布日期2026-03-12超出本期，未调用模型",
+        "候选125：账号标识不匹配或不可核实，未调用模型",
         "候选126：账号标识不匹配或不可核实，未调用模型",
         "候选127：页面发布日期2026-01-08超出本期，未调用模型",
         "候选128：账号标识不匹配或不可核实，未调用模型",
@@ -1783,30 +1786,30 @@
     },
     {
       "account": "人文社科论文速览",
-      "query": "\"人文社科论文速览\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"gh_28787020eb96\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "query": "\"人文社科论文速览\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"gh_28787020eb96\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
           "id": 129,
-          "url": "https://mp.weixin.qq.com/s/hdXsIigma1Wg26KYJU2bXQ?token=1306335611&lang=zh_CN",
-          "title": "2026年第三季度收入及成本公示",
+          "url": "https://mp.weixin.qq.com/s/XXcjl1gHXeGrR7myQx7Xdg",
+          "title": "你好，2026 | 暖冬烟火里，旧程新愿皆生光",
           "search_estimated_date": null,
-          "publication_date": "2026-10-17T21:30:00+08:00",
-          "author": "绿贝牧羊人",
-          "publisher": "绿小贝",
-          "biz": "Mzk2NDAzNzMzOQ==",
+          "publication_date": "2026-01-01T12:45:37+08:00",
+          "author": null,
+          "publisher": "杭州高级中学国际部",
+          "biz": "MzUzNjA2MjkzNg==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
         {
           "id": 130,
-          "url": "https://mp.weixin.qq.com/s/vG3n84j9u6PqC80fRQ7HCA",
-          "title": "玄学出海的最强开源底座：1.7万星紫微斗数引擎与56GB可商用数据集",
+          "url": "https://mp.weixin.qq.com/s/uKHcbFC3k981QxvTUMZe9g",
+          "title": "杀青啦！",
           "search_estimated_date": null,
-          "publication_date": "2026-11-28T07:02:00+08:00",
-          "author": "wsleepybear",
-          "publisher": "Git Trend",
-          "biz": "MzkwMzY1Mjg5MQ==",
+          "publication_date": "2026-01-02T18:03:41+08:00",
+          "author": "新媒体部",
+          "publisher": "贺州学院",
+          "biz": "MjM5MTI2MzU4OQ==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
@@ -1824,18 +1827,6 @@
         },
         {
           "id": 132,
-          "url": "https://mp.weixin.qq.com/s/Vl8A_6rBQysMCNrPOjYOsA",
-          "title": "雪球Top30投资日报-20260129",
-          "search_estimated_date": null,
-          "publication_date": "2026-01-29T08:31:54+08:00",
-          "author": "SawerLoseY",
-          "publisher": "Sawyer的脑袋有热点",
-          "biz": "MzA4MzMwOTg0OA==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 133,
           "url": "https://mp.weixin.qq.com/s/SfcuWLzcGmyGPdsfogQZ9Q",
           "title": "杭州5条周末徒步路线推荐！可逛西湖、灵隐寺...",
           "search_estimated_date": null,
@@ -1844,6 +1835,18 @@
           "publisher": "杭州本地宝",
           "biz": "MzAwOTY1NTI5Ng==",
           "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 133,
+          "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1778014523&ver=6702&signature=jUMBm5Nr7iN3WIAua7C1PaR6eq7VNa-ZWwiyGNbGso-JltJfIFdDCdzJ071xoyOU08ob2vGp1jhdfu2fW3bqiFYdUfWjdxj7duLqdMyQCWjLM3a24GoBvoh0SXSmuVYt&new=1",
+          "title": "https://mp.weixin.qq.com/s?src=11&timestamp=1778014523&ver=6702&signature=jUMBm5Nr7iN3WIAua7C1PaR6eq7VNa-ZWwiyGNbGso-JltJfIFdDCdzJ071xoyOU08ob2vGp1jhdfu2fW3bqiFYdUfWjdxj7duLqdMyQCWjLM3a24GoBvoh0SXSmuVYt&new=1",
+          "search_estimated_date": null,
+          "publication_date": null,
+          "author": null,
+          "publisher": null,
+          "biz": null,
+          "read_status": "微信读取失败；使用Tavily正文",
           "search_provider": "Tavily"
         },
         {
@@ -1924,7 +1927,7 @@
     },
     {
       "account": "学士讲科研",
-      "query": "\"学士讲科研\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"XZSY20230426\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "query": "\"学士讲科研\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"XZSY20230426\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
@@ -1941,30 +1944,42 @@
         },
         {
           "id": 140,
-          "url": "https://mp.weixin.qq.com/s/hdXsIigma1Wg26KYJU2bXQ?token=1306335611&lang=zh_CN",
-          "title": "2026年第三季度收入及成本公示",
+          "url": "https://mp.weixin.qq.com/s/vsdX0klHRLjdxVNNzPRdhQ",
+          "title": "让AI帮你查机票，Fli开源了",
           "search_estimated_date": null,
-          "publication_date": "2026-10-17T21:30:00+08:00",
-          "author": "绿贝牧羊人",
-          "publisher": "绿小贝",
-          "biz": "Mzk2NDAzNzMzOQ==",
+          "publication_date": "2026-11-02T10:06:50+08:00",
+          "author": null,
+          "publisher": "蚂蚁发现",
+          "biz": "MzIxMjM2NTgzMQ==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
         {
           "id": 141,
-          "url": "https://mp.weixin.qq.com/s/Vl8A_6rBQysMCNrPOjYOsA",
-          "title": "雪球Top30投资日报-20260129",
+          "url": "https://mp.weixin.qq.com/s/o1dGKThvC64LvJDnKLybOw",
+          "title": "软件测试的道与术",
           "search_estimated_date": null,
-          "publication_date": "2026-01-29T08:31:54+08:00",
-          "author": "SawerLoseY",
-          "publisher": "Sawyer的脑袋有热点",
-          "biz": "MzA4MzMwOTg0OA==",
+          "publication_date": "2026-05-03T23:57:50+08:00",
+          "author": "八音弦",
+          "publisher": "FunTester",
+          "biz": "MzU4MTE2NDEyMQ==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
         {
           "id": 142,
+          "url": "https://mp.weixin.qq.com/s/-jnWloD2sifIZizYT2ctdA",
+          "title": "梦幻西游：2026年历史开区",
+          "search_estimated_date": null,
+          "publication_date": "2026-10-27T05:37:08+08:00",
+          "author": null,
+          "publisher": "梦幻无忧",
+          "biz": "Mzk0MTMyMzA2Ng==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 143,
           "url": "https://mp.weixin.qq.com/s/nhUaGJWjE-aUQvad-bxuDQ",
           "title": "拆解报告：绿联200W 4C1A智充魔盒Ultra+",
           "search_estimated_date": null,
@@ -1976,38 +1991,26 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 143,
-          "url": "http://mp.weixin.qq.com/s?src=11&timestamp=1779258321&ver=6731&signature=dBLUtpJ-pYIhH-BY-MEvLxLwLu-Xkq2BgQhh0WtjUbnFRTcuiQXRGFZzsedzhRrK8-MruQUAZQ9fobS3vCyVZt100yNw0QHHT1juMz0WB9w8IIcd8exj5E9Q7z1wcjxt&new=1",
-          "title": "http://mp.weixin.qq.com/s?src=11&timestamp=1779258321&ver=6731&signature=dBLUtpJ-pYIhH-BY-MEvLxLwLu-Xkq2BgQhh0WtjUbnFRTcuiQXRGFZzsedzhRrK8-MruQUAZQ9fobS3vCyVZt100yNw0QHHT1juMz0WB9w8IIcd8exj5E9Q7z1wcjxt&new=1",
-          "search_estimated_date": null,
-          "publication_date": null,
-          "author": null,
-          "publisher": null,
-          "biz": null,
-          "read_status": "微信读取失败；使用Tavily正文",
-          "search_provider": "Tavily"
-        },
-        {
           "id": 144,
-          "url": "https://mp.weixin.qq.com/s/L2SUTMPjYqoRtFhE4Ipghw",
-          "title": "马跃新程 冬旅探趣∣西南大学实验幼儿园 2026 年寒假放假通知",
+          "url": "https://mp.weixin.qq.com/s/hdXsIigma1Wg26KYJU2bXQ?token=1306335611&lang=zh_CN",
+          "title": "2026年第三季度收入及成本公示",
           "search_estimated_date": null,
-          "publication_date": "2026-01-16T09:11:25+08:00",
-          "author": "科学家精神启蒙",
-          "publisher": "西南大学实验幼儿园",
-          "biz": "MzI0MDA3NTkwNA==",
+          "publication_date": "2026-10-17T21:30:00+08:00",
+          "author": "绿贝牧羊人",
+          "publisher": "绿小贝",
+          "biz": "Mzk2NDAzNzMzOQ==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
         {
           "id": 145,
-          "url": "https://mp.weixin.qq.com/s/T5yjW6MH75Se4jnNkgMhLw",
-          "title": "理学部举办第三届研究生学术节暨学术成果交流报告会",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzNzM2MzA4Ng%3D%3D&mid=2247609528&idx=2&sn=22d667304647d8075fb755837bf6e4a8&chksm=e95b5cb7235e57584860a2946eac9b10fa43ad263a06a951f58c5598f32b459596658df05e30&mpshare=1&scene=2&srcid=0201VHdai7DE47WRUDJkdFel&sharer_shareinfo=6aad50c17d8b01ed07f52388f2fb55ea&sharer_shareinfo_first=3746a705a3350f0e71a4bf73bfa458ad#rd",
+          "title": "本科生，一堆人拿SCI去保研，合理吗？！",
           "search_estimated_date": null,
-          "publication_date": "2026-06-08T19:59:28+08:00",
-          "author": null,
-          "publisher": "中山大学发展规划",
-          "biz": "MzkyNDYyNzQxNA==",
+          "publication_date": "2026-02-01T13:30:00+08:00",
+          "author": "保研人",
+          "publisher": "保研人",
+          "biz": "MzIzNzM2MzA4Ng==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
@@ -2049,13 +2052,13 @@
         },
         {
           "id": 149,
-          "url": "https://mp.weixin.qq.com/s?__biz=MzU2NTA3NzY0OQ%3D%3D&mid=2247502334&idx=1&sn=8269df81f51730e7c830e9e75b33d975&scene=27&scene=27&chksm=57b370515ed7d9acfe71374a3cf374415ff1c976f5db043ba950d7f00d79b335dc56d107e127",
-          "title": "刘科院士荣获第二届“广东省友谊奖”",
+          "url": "https://mp.weixin.qq.com/s/BmK4--2AK46QK8_9w2vKcg",
+          "title": "你好，国科大2026级本科新生！",
           "search_estimated_date": null,
-          "publication_date": "2026-09-30T15:07:23+08:00",
-          "author": "创新创业学院",
-          "publisher": "南方科技大学创新创业学院",
-          "biz": "MzU2NTA3NzY0OQ==",
+          "publication_date": "2026-08-21T19:25:00+08:00",
+          "author": "关注",
+          "publisher": "中国科学院大学",
+          "biz": "MzA4MjAzMDY4Mw==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         }
@@ -2077,7 +2080,7 @@
     },
     {
       "account": "简小杰做科研",
-      "query": "\"简小杰做科研\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"gh_0c8780a29b7b\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "query": "\"简小杰做科研\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"gh_0c8780a29b7b\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
@@ -2094,6 +2097,30 @@
         },
         {
           "id": 151,
+          "url": "https://mp.weixin.qq.com/s/Y9m6qRr4_arlUPrlKyYc-Q",
+          "title": "解锁2026，写下你的新年愿望",
+          "search_estimated_date": null,
+          "publication_date": "2025-12-08T10:03:27+08:00",
+          "author": "读者品牌部",
+          "publisher": "香港中文大学深圳图书馆",
+          "biz": "MzIwMjcwNzM0Nw==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 152,
+          "url": "https://mp.weixin.qq.com/s/XXcjl1gHXeGrR7myQx7Xdg",
+          "title": "你好，2026 | 暖冬烟火里，旧程新愿皆生光",
+          "search_estimated_date": null,
+          "publication_date": "2026-01-01T12:45:37+08:00",
+          "author": null,
+          "publisher": "杭州高级中学国际部",
+          "biz": "MzUzNjA2MjkzNg==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 153,
           "url": "https://mp.weixin.qq.com/s/uKHcbFC3k981QxvTUMZe9g",
           "title": "杀青啦！",
           "search_estimated_date": null,
@@ -2105,19 +2132,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 152,
-          "url": "https://mp.weixin.qq.com/s/JIB5HRLtpINZ91PgfPFY-A",
-          "title": "全球户储市场2026年总结，及2027年展望",
-          "search_estimated_date": null,
-          "publication_date": "2026-11-05T13:54:45+08:00",
-          "author": "王旭君15873965810大圆柱电芯",
-          "publisher": "动力和储能市场前瞻",
-          "biz": "MzYyNDUxMjEyMg==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 153,
+          "id": 154,
           "url": "https://mp.weixin.qq.com/s/SfcuWLzcGmyGPdsfogQZ9Q",
           "title": "杭州5条周末徒步路线推荐！可逛西湖、灵隐寺...",
           "search_estimated_date": null,
@@ -2129,27 +2144,15 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 154,
-          "url": "https://mp.weixin.qq.com/s/N9wYRS3xgedi_9tr831wxg",
-          "title": "第26届联合国气候变化大会指南",
-          "search_estimated_date": null,
-          "publication_date": "2021-11-01T07:00:00+08:00",
-          "author": "快关注👉",
-          "publisher": "联合国",
-          "biz": "MjM5NzU4OTM0MQ==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
           "id": 155,
-          "url": "https://mp.weixin.qq.com/s/NUVHIiSbNu2lvLJtUiQ93g",
-          "title": "感谢2025一路同行，2026携手共赴新程  ！敬请关注GMAC 1月29日开启新年首场活动！",
+          "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1778014523&ver=6702&signature=jUMBm5Nr7iN3WIAua7C1PaR6eq7VNa-ZWwiyGNbGso-JltJfIFdDCdzJ071xoyOU08ob2vGp1jhdfu2fW3bqiFYdUfWjdxj7duLqdMyQCWjLM3a24GoBvoh0SXSmuVYt&new=1",
+          "title": "https://mp.weixin.qq.com/s?src=11&timestamp=1778014523&ver=6702&signature=jUMBm5Nr7iN3WIAua7C1PaR6eq7VNa-ZWwiyGNbGso-JltJfIFdDCdzJ071xoyOU08ob2vGp1jhdfu2fW3bqiFYdUfWjdxj7duLqdMyQCWjLM3a24GoBvoh0SXSmuVYt&new=1",
           "search_estimated_date": null,
-          "publication_date": "2026-01-01T10:15:00+08:00",
-          "author": "Event",
-          "publisher": "GMAC",
-          "biz": "MzkzODE4NTAyMA==",
-          "read_status": "微信正文读取成功",
+          "publication_date": null,
+          "author": null,
+          "publisher": null,
+          "biz": null,
+          "read_status": "微信读取失败；使用Tavily正文",
           "search_provider": "Tavily"
         },
         {
@@ -2202,13 +2205,13 @@
         },
         {
           "id": 160,
-          "url": "https://mp.weixin.qq.com/s/GQvp7_iyy3TEduu663Fujw",
-          "title": "科研进展 | 张俊文团队完成首个200G双向实时相干接入现网试验，成果入选OFC 2026 PDP论文",
+          "url": "https://mp.weixin.qq.com/s/RH1zV5I77ggvQw2Tn1cIRA",
+          "title": "樊杰：做解决“真问题”的卓越工程师",
           "search_estimated_date": null,
-          "publication_date": "2026-03-25T19:12:22+08:00",
-          "author": "共创未来的",
-          "publisher": "复旦大学未来信息创新学院",
-          "biz": "MzUxODc1ODU5Ng==",
+          "publication_date": "2026-03-26T08:03:00+08:00",
+          "author": "砥砺奋进的",
+          "publisher": "北京理工大学",
+          "biz": "MzUyMzYxNjE0Mg==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         }
@@ -2230,7 +2233,7 @@
     },
     {
       "account": "ET学术小站",
-      "query": "\"ET学术小站\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"SuperResearchStudio\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "query": "\"ET学术小站\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"SuperResearchStudio\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
@@ -2259,37 +2262,37 @@
         },
         {
           "id": 163,
-          "url": "https://mp.weixin.qq.com/s/-52GMTzF365MJeBKRcq3Kg",
-          "title": "10480名科研人员如何使用AI？ChatGPT仍全球居首，DeepSeek在中国达到48.8%",
+          "url": "https://mp.weixin.qq.com/s/xXr4yrACcTZKxGPeMPHKtg",
+          "title": "新增多轮可执行Agent测评！SuperCLUE基准2024年度报告将于12月26日发布",
           "search_estimated_date": null,
-          "publication_date": "2026-08-17T10:55:00+08:00",
-          "author": "全息学术",
-          "publisher": "学术AI大模型",
-          "biz": "Mzk0Mzc2MDQzOA==",
+          "publication_date": "2024-11-29T17:05:44+08:00",
+          "author": "SuperCLUE",
+          "publisher": "CLUE中文语言理解测评基准",
+          "biz": "MzA5NzAxNTA0MQ==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
         {
           "id": 164,
-          "url": "http://mp.weixin.qq.com/s?__biz=MzY0MDYwMDA2NQ%3D%3D&mid=2247484464&idx=1&sn=869bca1d3295398bfa0f5365116c80d8&chksm=f139661cc7764dce925d828c829eb921d72c9d39062291e43a4a518cba86785627f5109c1011&scene=0&xtrack=1#rd",
-          "title": "http://mp.weixin.qq.com/s?__biz=MzY0MDYwMDA2NQ%3D%3D&mid=2247484464&idx=1&sn=869bca1d3295398bfa0f5365116c80d8&chksm=f139661cc7764dce925d828c829eb921d72c9d39062291e43a4a518cba86785627f5109c1011&scene=0&xtrack=1#rd",
+          "url": "https://mp.weixin.qq.com/s/yt5iMEFCa2R0ydLTExHhYg",
+          "title": "打造“科学智能生态中枢”，驱动科学发现群体涌现，科学智能上下文协议（SCP）2.0发布 | AGI4S进行时",
           "search_estimated_date": null,
-          "publication_date": null,
+          "publication_date": "2026-02-27T19:30:00+08:00",
           "author": null,
-          "publisher": null,
-          "biz": null,
-          "read_status": "微信读取失败；使用Tavily正文",
+          "publisher": "上海人工智能实验室",
+          "biz": "MzkzNzIyNDg4MQ==",
+          "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
         {
           "id": 165,
-          "url": "https://mp.weixin.qq.com/s/u6gaZd8TXMX0PrgPCXXtpQ",
-          "title": "Andrej Karpathy 的 AutoResearch 尝试",
+          "url": "https://mp.weixin.qq.com/s/D70-fABCfUcTL6TxY6Aqww",
+          "title": "Anthropic关于RSI的博客",
           "search_estimated_date": null,
-          "publication_date": "2026-03-10T10:32:16+08:00",
-          "author": "孔某人",
-          "publisher": "孔某人的低维认知",
-          "biz": "Mzk0MDU2OTk1Ng==",
+          "publication_date": "2026-07-30T22:27:04+08:00",
+          "author": "镜子的掌纹",
+          "publisher": "镜子的掌纹",
+          "biz": "MzI3NjUwMzQwNQ==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
@@ -2319,18 +2322,6 @@
         },
         {
           "id": 168,
-          "url": "https://mp.weixin.qq.com/s/QUx94IlPaXBYhGZgwBz4Ug",
-          "title": "【教育技术论文】仅剩23天！教育部直属活动「教育技术论文」倒计时——拿评分表当写作大纲，这篇3000字帮你少走两个月弯路",
-          "search_estimated_date": null,
-          "publication_date": "2026-07-08T11:45:00+08:00",
-          "author": "教赛领航员",
-          "publisher": "教赛领航员",
-          "biz": "MzYzMzk2MTkxMA==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 169,
           "url": "https://mp.weixin.qq.com/s?__biz=MzAxNTY1NzA5Mg%3D%3D&amp=&amp=&amp=&amp=&amp=&mid=2649590142&idx=1&sn=c0620118c37b6ea6ff3c2203a30164a7&chksm=83999895b4ee1183848d4f9e9b7d377d6abdba456360899bbd295c9dcb614877dd68739298a5&scene=21",
           "title": "物理课程思政教育的核心是科学认知能力培养",
           "search_estimated_date": null,
@@ -2342,7 +2333,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 170,
+          "id": 169,
           "url": "http://mp.weixin.qq.com/s?__biz=MzAxNTY1NzA5Mg%3D%3D&mid=2649629950&idx=1&sn=ef2c2687a7dfc51c33be3c1f77118e39&chksm=839a3515b4edbc03dac5e4a3c1c728b5d0f21e94deb823cb462d943f96cf6601a8847f9dc25e&scene=21",
           "title": "http://mp.weixin.qq.com/s?__biz=MzAxNTY1NzA5Mg%3D%3D&mid=2649629950&idx=1&sn=ef2c2687a7dfc51c33be3c1f77118e39&chksm=839a3515b4edbc03dac5e4a3c1c728b5d0f21e94deb823cb462d943f96cf6601a8847f9dc25e&scene=21",
           "search_estimated_date": null,
@@ -2354,7 +2345,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 171,
+          "id": 170,
           "url": "http://mp.weixin.qq.com/s?__biz=MzAxNTY1NzA5Mg%3D%3D&mid=2649624711&idx=1&sn=fe5b56a27aad0132d5a66e844fae77e4&chksm=839a016cb4ed887a55fd3a5438af06dafd500241e7b012308ae91e622e6c3a477d75ec546e99&scene=21",
           "title": "http://mp.weixin.qq.com/s?__biz=MzAxNTY1NzA5Mg%3D%3D&mid=2649624711&idx=1&sn=fe5b56a27aad0132d5a66e844fae77e4&chksm=839a016cb4ed887a55fd3a5438af06dafd500241e7b012308ae91e622e6c3a477d75ec546e99&scene=21",
           "search_estimated_date": null,
@@ -2363,6 +2354,18 @@
           "publisher": null,
           "biz": null,
           "read_status": "微信读取失败；使用Tavily正文",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 171,
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI2NTQ5MzQ1Mg%3D%3D&mid=2247518395&idx=1&sn=0dc9f08c80506943799eb7e680a984db&chksm=eb6a65b525dbfb85e7e0ce05a029c9425872c002728d1650041f642c793f91b3918282fb3b3f&mpshare=1&scene=2&srcid=0914uDiu9z819ovkLJfHZ0kP&sharer_shareinfo=a719f25ce4ced216ac9b92bd119d7d65&sharer_shareinfo_first=4674e95687928cb7e3e40f2e76ae1699#rd",
+          "title": "第九届中国计量经济学者论坛征文启事（第二轮）",
+          "search_estimated_date": null,
+          "publication_date": "2026-09-14T19:03:54+08:00",
+          "author": null,
+          "publisher": "中南财经政法大学统计与数学学院",
+          "biz": "MzI2NTQ5MzQ1Mg==",
+          "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         }
       ],
@@ -2383,7 +2386,7 @@
     },
     {
       "account": "教育数字化100人",
-      "query": "\"教育数字化100人\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"wuxianclassroom\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "query": "\"教育数字化100人\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"wuxianclassroom\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
@@ -2448,10 +2451,10 @@
         },
         {
           "id": 177,
-          "url": "https://mp.weixin.qq.com/s/Thaub5hRh2l9Ns7mPyM15Q",
-          "title": "7th Week Calendar | Cross-Cultural Events for INT'L Students",
+          "url": "https://mp.weixin.qq.com/s/PrOq29uACtCe4W6Di3Wr0Q",
+          "title": "3rd Week Calendar | Cross-Cultural Events for INT'L Students",
           "search_estimated_date": null,
-          "publication_date": "2026-04-08T19:21:48+08:00",
+          "publication_date": "2026-03-13T08:58:01+08:00",
           "author": null,
           "publisher": "清华大学国际学生学者中心",
           "biz": "MzI0MjYxMzE1Mg==",
@@ -2505,21 +2508,10 @@
           "biz": "MzA4MDM0NTczNw==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
-        },
-        {
-          "id": 182,
-          "url": "https://mp.weixin.qq.com/s/e57ae1jnSn8NbAHqs5E1sw",
-          "title": "全国人工智能教育前沿动态｜2026年第5期",
-          "search_estimated_date": null,
-          "publication_date": "2026-06-05T14:51:41+08:00",
-          "author": "杂志社",
-          "publisher": "中国教育信息化",
-          "biz": "MjM5MDExNTE2Nw==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
         }
       ],
       "rejections": [
+        "跳过已收录或重复链接",
         "候选172：页面发布日期2026-09-21超出本期，未调用模型",
         "候选173：账号标识不匹配或不可核实，未调用模型",
         "候选174：账号标识不匹配或不可核实，未调用模型",
@@ -2530,29 +2522,28 @@
         "候选179：账号标识不匹配或不可核实，未调用模型",
         "候选180：账号标识不匹配或不可核实，未调用模型",
         "候选181：账号标识不匹配或不可核实，未调用模型",
-        "候选182：账号标识不匹配或不可核实，未调用模型",
         "未通过相关性、正文或发布日期筛选；不等于账号无更新"
       ]
     },
     {
       "account": "Citedu全媒",
-      "query": "\"Citedu全媒\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"chinaitedu\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 1 条（逐篇核验账号及日期）",
+      "query": "\"Citedu全媒\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"chinaitedu\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 1 条（逐篇核验账号及日期）",
       "status": "确认目标账号来源 1 条；期刊线索/领域补充 0 条",
       "sources": [
         {
-          "id": 183,
-          "url": "https://mp.weixin.qq.com/s/KKwIFpjpcmdp_TMaTGqRbw",
-          "title": "义教信息科技教学实施 | “身边的算法”模块-算法的效率（2）",
+          "id": 182,
+          "url": "https://mp.weixin.qq.com/s/2anK5_VIu2XOmy1qVvxOYQ",
+          "title": "高中课标解读·课程目标④ | 课程目标要求的内涵与达成",
           "search_estimated_date": null,
-          "publication_date": "2026-12-22T12:00:00+08:00",
-          "author": "李维明等",
+          "publication_date": "2026-12-23T11:30:00+08:00",
+          "author": "李维明",
           "publisher": "Citedu全媒",
           "biz": "MzIzNDE2NzQwOA==",
           "read_status": "微信正文读取成功",
           "search_provider": "公开文章索引（原文待核验）"
         },
         {
-          "id": 184,
+          "id": 183,
           "url": "https://mp.weixin.qq.com/s/0FVJA8z0QGzve-VNXg6fGg",
           "title": "2026年“读懂中国”国际会议在广州举办  李书磊宣读习近平主席复信并发表主旨演讲",
           "search_estimated_date": null,
@@ -2561,6 +2552,18 @@
           "publisher": "中国文明网",
           "biz": "MzA5ODA0NDIzOA==",
           "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 184,
+          "url": "http://mp.weixin.qq.com/s?__biz=MzI5NzYxODk0Mw%3D%3D&mid=2247483853&idx=1&sn=d3ba08572be46f1acf671debb3a1d5cc&chksm=ed74905c6125910b0ca4c5b2a33fc7a1de18d30dcff8d8979b1d5fd8e2decefe8c34d53345d6&scene=27",
+          "title": "http://mp.weixin.qq.com/s?__biz=MzI5NzYxODk0Mw%3D%3D&mid=2247483853&idx=1&sn=d3ba08572be46f1acf671debb3a1d5cc&chksm=ed74905c6125910b0ca4c5b2a33fc7a1de18d30dcff8d8979b1d5fd8e2decefe8c34d53345d6&scene=27",
+          "search_estimated_date": null,
+          "publication_date": null,
+          "author": null,
+          "publisher": null,
+          "biz": null,
+          "read_status": "微信读取失败；使用Tavily正文",
           "search_provider": "Tavily"
         },
         {
@@ -2589,30 +2592,18 @@
         },
         {
           "id": 187,
-          "url": "https://mp.weixin.qq.com/s/Hz5vbDubUe6UpUN1J_2DUw",
-          "title": "一周学习参考 ｜ 2026.2.14—2.20",
+          "url": "https://mp.weixin.qq.com/s/Dp69xt2154zx86k_PR0D9g",
+          "title": "明州2026第5届“双子城饺子宴”马到成功！",
           "search_estimated_date": null,
-          "publication_date": "2026-02-20T11:38:51+08:00",
-          "author": null,
-          "publisher": "学理明道",
-          "biz": "MzI5NjY5ODAzMw==",
+          "publication_date": "2026-03-27T05:28:55+08:00",
+          "author": "晓雪",
+          "publisher": "明州华人世界",
+          "biz": "MzI3MjA1NTE1Mg==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
         {
           "id": 188,
-          "url": "https://mp.weixin.qq.com/s?src=11&timestamp=1780751848&ver=6766&signature=UGdXgFnssgZUsLaSUoEAtwl1noSl40XdS7xSfs0e1vn-HnqXUQ6B9%2AAflBytOHIQLODAhSAwvm3Bpaswv2OFkS0m-JfSPAcdSkF9qrTx-FxVN70MMIMABYG6eIAD-qs7&new=1",
-          "title": "https://mp.weixin.qq.com/s?src=11&timestamp=1780751848&ver=6766&signature=UGdXgFnssgZUsLaSUoEAtwl1noSl40XdS7xSfs0e1vn-HnqXUQ6B9%2AAflBytOHIQLODAhSAwvm3Bpaswv2OFkS0m-JfSPAcdSkF9qrTx-FxVN70MMIMABYG6eIAD-qs7&new=1",
-          "search_estimated_date": null,
-          "publication_date": null,
-          "author": null,
-          "publisher": null,
-          "biz": null,
-          "read_status": "微信读取失败；使用Tavily正文",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 189,
           "url": "https://mp.weixin.qq.com/s/FMLOfAZlw9gxyJ-lUk_BLw",
           "title": "什么是“NPC经济”",
           "search_estimated_date": null,
@@ -2624,7 +2615,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 190,
+          "id": 189,
           "url": "https://mp.weixin.qq.com/s?__biz=MjM5NjY5NTY1Mg%3D%3D&chksm=bc9e7b02aab39610bcd7ea4ee189db151be74d40ae5c4db6a08fc13490c02e1a7ecbf2060033&idx=1&mid=2651940559&scene=27&sn=e2499250a5b4556f7a4e1c99431d308b",
           "title": "微信看电视丨2026年12月16日《嘉定新闻》",
           "search_estimated_date": null,
@@ -2636,31 +2627,19 @@
           "search_provider": "Tavily"
         },
         {
+          "id": 190,
+          "url": "https://mp.weixin.qq.com/s/uKp-l2KJVLfuVld4PpvikQ",
+          "title": "新华社评论员：开辟马克思主义中国化时代化新境界—— 二论学习贯彻党的二十大精神",
+          "search_estimated_date": null,
+          "publication_date": "2022-11-08T22:37:27+08:00",
+          "author": "党委宣传部",
+          "publisher": "内蒙古建筑职业技术大学",
+          "biz": "MjM5MDk2NzQ3OA==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
           "id": 191,
-          "url": "https://mp.weixin.qq.com/s/kVFyuU9z1IIIlCMQzuzuoQ",
-          "title": "一文透视深圳法院AI辅助审判系统",
-          "search_estimated_date": null,
-          "publication_date": "2026-05-19T13:10:21+08:00",
-          "author": "CSLawyer 海泰所",
-          "publisher": "法律AGI之路",
-          "biz": "MzA4ODUyMjczMw==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 192,
-          "url": "https://mp.weixin.qq.com/s?__biz=MjM5NDI4ODk2MA%3D%3D&mid=2247484865&idx=1&sn=89ba0c48dbe31880819ea63c8b2dd5a1&chksm=a68b41ee91fcc8f8528fc918f98f9e1df7d819111bc1e2d048c930b5ba4301158cb0e8b5fee2&scene=27",
-          "title": "涂料·油墨·胶粘剂行业资讯简报（2026-11-17）",
-          "search_estimated_date": null,
-          "publication_date": "2026-11-17T07:14:25+08:00",
-          "author": null,
-          "publisher": "水漆工业",
-          "biz": "MjM5NDI4ODk2MA==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 193,
           "url": "https://mp.weixin.qq.com/s/HlZ7_gAIWBJ14W5crMWfuw",
           "title": "汪文斌 | 全球共创语境下新大众文艺的跨文化传播研究",
           "search_estimated_date": null,
@@ -2670,10 +2649,23 @@
           "biz": "MzA5NDk4MjUxMA==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
+        },
+        {
+          "id": 192,
+          "url": "https://mp.weixin.qq.com/s/4RnY5XP4247QcVNXw3fVJA",
+          "title": "棠映中德 2026校园海棠节圆满收官啦！",
+          "search_estimated_date": null,
+          "publication_date": "2026-04-22T22:53:08+08:00",
+          "author": null,
+          "publisher": "天津中德应用技术大学",
+          "biz": "MzAwNjA5NjQ0MA==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
         }
       ],
       "rejections": [
         "跳过已收录或重复链接",
+        "候选183：账号标识不匹配或不可核实，未调用模型",
         "候选184：账号标识不匹配或不可核实，未调用模型",
         "候选185：账号标识不匹配或不可核实，未调用模型",
         "候选186：账号标识不匹配或不可核实，未调用模型",
@@ -2682,17 +2674,16 @@
         "候选189：账号标识不匹配或不可核实，未调用模型",
         "候选190：账号标识不匹配或不可核实，未调用模型",
         "候选191：账号标识不匹配或不可核实，未调用模型",
-        "候选192：账号标识不匹配或不可核实，未调用模型",
-        "候选193：账号标识不匹配或不可核实，未调用模型"
+        "候选192：账号标识不匹配或不可核实，未调用模型"
       ]
     },
     {
       "account": "智慧教育 Smart Education",
-      "query": "\"智慧教育 Smart Education\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"ZHJY_20260328\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "query": "\"智慧教育 Smart Education\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"ZHJY_20260328\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
-          "id": 194,
+          "id": 193,
           "url": "https://mp.weixin.qq.com/s/mTJ2GSbsvf7D7YYksemZiw",
           "title": "AI+STEM：中小学科学教育可持续生态体系建构",
           "search_estimated_date": null,
@@ -2702,6 +2693,18 @@
           "biz": "MzcwODI0Nzc1Ng==",
           "read_status": "微信正文读取成功",
           "search_provider": "用户样例/未记录"
+        },
+        {
+          "id": 194,
+          "url": "https://mp.weixin.qq.com/s/Y9m6qRr4_arlUPrlKyYc-Q",
+          "title": "解锁2026，写下你的新年愿望",
+          "search_estimated_date": null,
+          "publication_date": "2025-12-08T10:03:27+08:00",
+          "author": "读者品牌部",
+          "publisher": "香港中文大学深圳图书馆",
+          "biz": "MzIwMjcwNzM0Nw==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
         },
         {
           "id": 195,
@@ -2729,18 +2732,6 @@
         },
         {
           "id": 197,
-          "url": "https://mp.weixin.qq.com/s/Vl8A_6rBQysMCNrPOjYOsA",
-          "title": "雪球Top30投资日报-20260129",
-          "search_estimated_date": null,
-          "publication_date": "2026-01-29T08:31:54+08:00",
-          "author": "SawerLoseY",
-          "publisher": "Sawyer的脑袋有热点",
-          "biz": "MzA4MzMwOTg0OA==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 198,
           "url": "https://mp.weixin.qq.com/s?__biz=MzU2MTk2NDgxMw%3D%3D&mid=2247490525&idx=1&sn=0debfd5acd49cc3d73543922a2a6506a&chksm=fd76f2e5bb08b1a302c00bed92ff0d8833836e61a5b3c9389279d1e2387813d23683bf28a050&mpshare=1&scene=2&srcid=1218aGESoO51oCH0DqQDJagN&sharer_shareinfo=5e67756fbbe349848e0704320c82b0c4&sharer_shareinfo_first=a5af4a2b1bb8779391d8cc1996ff8dbb#rd",
           "title": "给ZJUer的岁末献礼｜圣诞+元旦双奖池解锁：iPad、拍立得、乐高、迪士尼挂件等……",
           "search_estimated_date": null,
@@ -2752,19 +2743,19 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 199,
-          "url": "https://mp.weixin.qq.com/s/O2-lmpJOArMc_8I-ZzLYwg",
-          "title": "https://mp.weixin.qq.com/s/O2-lmpJOArMc_8I-ZzLYwg",
+          "id": 198,
+          "url": "https://mp.weixin.qq.com/s/XXcjl1gHXeGrR7myQx7Xdg",
+          "title": "你好，2026 | 暖冬烟火里，旧程新愿皆生光",
           "search_estimated_date": null,
-          "publication_date": null,
+          "publication_date": "2026-01-01T12:45:37+08:00",
           "author": null,
-          "publisher": null,
-          "biz": null,
-          "read_status": "微信读取失败；使用Tavily正文",
+          "publisher": "杭州高级中学国际部",
+          "biz": "MzUzNjA2MjkzNg==",
+          "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
         {
-          "id": 200,
+          "id": 199,
           "url": "https://mp.weixin.qq.com/s/dTT7rXk7s97h1ypMBmcTSw",
           "title": "【新书速递】智慧教育：迈向教育2050的路径",
           "search_estimated_date": null,
@@ -2776,7 +2767,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 201,
+          "id": 200,
           "url": "https://mp.weixin.qq.com/s/RGg9cu_30BXkdl91ysX-rg",
           "title": "黄荣怀｜智慧教育前沿发展：概念演化、现实挑战与未来图景",
           "search_estimated_date": null,
@@ -2788,7 +2779,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 202,
+          "id": 201,
           "url": "https://mp.weixin.qq.com/s/e57ae1jnSn8NbAHqs5E1sw",
           "title": "全国人工智能教育前沿动态｜2026年第5期",
           "search_estimated_date": null,
@@ -2800,19 +2791,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 203,
-          "url": "http://mp.weixin.qq.com/s?__biz=MzIyOTcyODA2Ng%3D%3D&mid=2247551800&idx=1&sn=b6825a9a9264380ed1b844405dfacb31&chksm=e8bc0115dfcb8803bc2dc0115cac77ab6a677e0fca45933c43de48f12fac5b559735ceb84e3a&scene=21",
-          "title": "http://mp.weixin.qq.com/s?__biz=MzIyOTcyODA2Ng%3D%3D&mid=2247551800&idx=1&sn=b6825a9a9264380ed1b844405dfacb31&chksm=e8bc0115dfcb8803bc2dc0115cac77ab6a677e0fca45933c43de48f12fac5b559735ceb84e3a&scene=21",
-          "search_estimated_date": null,
-          "publication_date": null,
-          "author": null,
-          "publisher": null,
-          "biz": null,
-          "read_status": "微信读取失败；使用Tavily正文",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 204,
+          "id": 202,
           "url": "https://mp.weixin.qq.com/s/6hzoVvUSZNBhiEnbR1tc3A",
           "title": "智慧教育优秀案例征集方案（2026年度）",
           "search_estimated_date": null,
@@ -2822,10 +2801,23 @@
           "biz": "MzIzNjU3MDY4NA==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
+        },
+        {
+          "id": 203,
+          "url": "https://mp.weixin.qq.com/s/HeQUoPz2axDIB8n6w2STkw",
+          "title": "开幕在即！教育部发布会聚焦2026世界数字教育大会",
+          "search_estimated_date": null,
+          "publication_date": "2026-05-08T11:33:55+08:00",
+          "author": "微言教育",
+          "publisher": "中国教育信息化",
+          "biz": "MjM5MDExNTE2Nw==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
         }
       ],
       "rejections": [
-        "候选194：页面发布日期2026-10-28超出本期，未调用模型",
+        "候选193：页面发布日期2026-10-28超出本期，未调用模型",
+        "候选194：账号标识不匹配或不可核实，未调用模型",
         "候选195：账号标识不匹配或不可核实，未调用模型",
         "候选196：账号标识不匹配或不可核实，未调用模型",
         "候选197：账号标识不匹配或不可核实，未调用模型",
@@ -2835,48 +2827,59 @@
         "候选201：账号标识不匹配或不可核实，未调用模型",
         "候选202：账号标识不匹配或不可核实，未调用模型",
         "候选203：账号标识不匹配或不可核实，未调用模型",
-        "候选204：账号标识不匹配或不可核实，未调用模型",
         "未通过相关性、正文或发布日期筛选；不等于账号无更新"
       ]
     },
     {
       "account": "数教新知",
-      "query": "\"数教新知\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"gh_ab0c709da6c5\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "query": "\"数教新知\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"gh_ab0c709da6c5\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
-          "id": 205,
-          "url": "https://mp.weixin.qq.com/s/YA4myCXmmBGGqyoSCaUH2Q",
-          "title": "公文里最常被忽略的12个时间表述规范",
+          "id": 204,
+          "url": "https://mp.weixin.qq.com/s/Y9m6qRr4_arlUPrlKyYc-Q",
+          "title": "解锁2026，写下你的新年愿望",
           "search_estimated_date": null,
-          "publication_date": "2026-08-17T07:44:10+08:00",
-          "author": "齐佳",
-          "publisher": "工位朝南",
-          "biz": "MzcwMzM5NzU1Mg==",
+          "publication_date": "2025-12-08T10:03:27+08:00",
+          "author": "读者品牌部",
+          "publisher": "香港中文大学深圳图书馆",
+          "biz": "MzIwMjcwNzM0Nw==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 205,
+          "url": "https://mp.weixin.qq.com/s/XXcjl1gHXeGrR7myQx7Xdg",
+          "title": "你好，2026 | 暖冬烟火里，旧程新愿皆生光",
+          "search_estimated_date": null,
+          "publication_date": "2026-01-01T12:45:37+08:00",
+          "author": null,
+          "publisher": "杭州高级中学国际部",
+          "biz": "MzUzNjA2MjkzNg==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
         {
           "id": 206,
-          "url": "https://mp.weixin.qq.com/s/hdXsIigma1Wg26KYJU2bXQ?token=1306335611&lang=zh_CN",
-          "title": "2026年第三季度收入及成本公示",
+          "url": "https://mp.weixin.qq.com/s/x2n4e9V1CMNwD3Seasld1Q",
+          "title": "700 元的铁矿石期货贴水套利，现在进场?（上）",
           "search_estimated_date": null,
-          "publication_date": "2026-10-17T21:30:00+08:00",
-          "author": "绿贝牧羊人",
-          "publisher": "绿小贝",
-          "biz": "Mzk2NDAzNzMzOQ==",
+          "publication_date": "2026-10-04T18:38:04+08:00",
+          "author": "静听烟雨任平生",
+          "publisher": "静听烟雨任平生",
+          "biz": "MzkxMTQxNzY3OQ==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
         {
           "id": 207,
-          "url": "https://mp.weixin.qq.com/s/vG3n84j9u6PqC80fRQ7HCA",
-          "title": "玄学出海的最强开源底座：1.7万星紫微斗数引擎与56GB可商用数据集",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzNDYxNTcxOA%3D%3D&mid=2247826641&idx=1&sn=0d834de2577a42cdcf31ca555417e264&chksm=e9834fbc275b9aed855f349fd40f2a392dc7cb928a02fe1f985329e806db4d99991584c46514&scene=27",
+          "title": "新闻早班车（10月26日）",
           "search_estimated_date": null,
-          "publication_date": "2026-11-28T07:02:00+08:00",
-          "author": "wsleepybear",
-          "publisher": "Git Trend",
-          "biz": "MzkwMzY1Mjg5MQ==",
+          "publication_date": "2026-10-26T07:02:46+08:00",
+          "author": null,
+          "publisher": "贵州改革",
+          "biz": "MzIzNDYxNTcxOA==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
@@ -2894,18 +2897,6 @@
         },
         {
           "id": 209,
-          "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2NDU0OQ%3D%3D&tempkey=MTM2N194d1NJZ0t2eXJYaGxlKzIrUldoMlE1QnpiQTZJOVp1eERobDJjM0E3VU5OLV84ejZVMXJ5c0ZOdlUxU0lEWi16MmtmWU1JREdxSjZHMEVOOUlNczBVMGI1WFhpNnJRTjRSZG1aUVFUYkpoUFhmYWZ2blh4ZUxkRXFCRUdEd0sxNWltV0gwaXphZGVIVmhtZElmQlhYVWctYTBJajM0YXBtdnprMVlRfn4%3D&chksm=4fe7ae9678902780a0c3c00e59d50027db9e2911f36c12a5ccb0d80d797ce847a5e1cf55d173#rd",
-          "title": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2NDU0OQ%3D%3D&tempkey=MTM2N194d1NJZ0t2eXJYaGxlKzIrUldoMlE1QnpiQTZJOVp1eERobDJjM0E3VU5OLV84ejZVMXJ5c0ZOdlUxU0lEWi16MmtmWU1JREdxSjZHMEVOOUlNczBVMGI1WFhpNnJRTjRSZG1aUVFUYkpoUFhmYWZ2blh4ZUxkRXFCRUdEd0sxNWltV0gwaXphZGVIVmhtZElmQlhYVWctYTBJajM0YXBtdnprMVlRfn4%3D&chksm=4fe7ae9678902780a0c3c00e59d50027db9e2911f36c12a5ccb0d80d797ce847a5e1cf55d173#rd",
-          "search_estimated_date": null,
-          "publication_date": null,
-          "author": null,
-          "publisher": null,
-          "biz": null,
-          "read_status": "微信读取失败；使用Tavily正文",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 210,
           "url": "http://mp.weixin.qq.com/s?__biz=MzU5NjA2OTM2OA%3D%3D&mid=2247691820&idx=4&sn=6179030d06f35de0f269464b9f753f71&chksm=fe65f0bbc91279ad29eedde52e9761c432940d4e529c15967f089e95649e5e25178784c8c3e6&scene=21",
           "title": "http://mp.weixin.qq.com/s?__biz=MzU5NjA2OTM2OA%3D%3D&mid=2247691820&idx=4&sn=6179030d06f35de0f269464b9f753f71&chksm=fe65f0bbc91279ad29eedde52e9761c432940d4e529c15967f089e95649e5e25178784c8c3e6&scene=21",
           "search_estimated_date": null,
@@ -2917,7 +2908,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 211,
+          "id": 210,
           "url": "https://mp.weixin.qq.com/s/EvML2EVapYsRCKJmRvlqEQ",
           "title": "逐数启航，新序开篇｜数学与统计学院2026级新生开学典礼暨入学教育举行",
           "search_estimated_date": null,
@@ -2925,6 +2916,18 @@
           "author": null,
           "publisher": "华中科技大学数学与统计学院",
           "biz": "Mzg3NTY4ODg1MA==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 211,
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkwMjIyOTc1Nw%3D%3D&mid=2247522934&idx=1&sn=203c41c080b99c7ea35edf32b222df25&chksm=c13dda41a869e7c8f076c064b5230513c9392a36d2934437dff09d5333f1a6cf09b936fd5b5f&mpshare=1&scene=2&srcid=0302XJBY0HEta7lQbGDdqDKy&sharer_shareinfo=6398c5ab14c005b535a7cc634b55f369&sharer_shareinfo_first=6398c5ab14c005b535a7cc634b55f369#rd",
+          "title": "超2亿“灵活就业者”的未来",
+          "search_estimated_date": null,
+          "publication_date": "2026-03-01T22:59:17+08:00",
+          "author": "北海",
+          "publisher": "数学建模BOOM",
+          "biz": "MzkwMjIyOTc1Nw==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
@@ -2942,18 +2945,6 @@
         },
         {
           "id": 213,
-          "url": "https://mp.weixin.qq.com/s?__biz=MzkwMjIyOTc1Nw%3D%3D&mid=2247522934&idx=1&sn=203c41c080b99c7ea35edf32b222df25&chksm=c13dda41a869e7c8f076c064b5230513c9392a36d2934437dff09d5333f1a6cf09b936fd5b5f&mpshare=1&scene=2&srcid=0302XJBY0HEta7lQbGDdqDKy&sharer_shareinfo=6398c5ab14c005b535a7cc634b55f369&sharer_shareinfo_first=6398c5ab14c005b535a7cc634b55f369#rd",
-          "title": "超2亿“灵活就业者”的未来",
-          "search_estimated_date": null,
-          "publication_date": "2026-03-01T22:59:17+08:00",
-          "author": "北海",
-          "publisher": "数学建模BOOM",
-          "biz": "MzkwMjIyOTc1Nw==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 214,
           "url": "https://mp.weixin.qq.com/s/Mmwock9n2bP50Ou7qRP2hQ",
           "title": "书写如何改变数学思维——译自量子杂志Quanta Magazine",
           "search_estimated_date": null,
@@ -2967,6 +2958,7 @@
       ],
       "rejections": [
         "跳过已收录或重复链接",
+        "候选204：账号标识不匹配或不可核实，未调用模型",
         "候选205：账号标识不匹配或不可核实，未调用模型",
         "候选206：账号标识不匹配或不可核实，未调用模型",
         "候选207：账号标识不匹配或不可核实，未调用模型",
@@ -2976,53 +2968,40 @@
         "候选211：账号标识不匹配或不可核实，未调用模型",
         "候选212：账号标识不匹配或不可核实，未调用模型",
         "候选213：账号标识不匹配或不可核实，未调用模型",
-        "候选214：账号标识不匹配或不可核实，未调用模型",
         "未通过相关性、正文或发布日期筛选；不等于账号无更新"
       ]
     },
     {
       "account": "教育技术学自留地",
-      "query": "\"教育技术学自留地\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"ET2018A\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 2 条（逐篇核验账号及日期）",
-      "status": "确认目标账号来源 2 条；期刊线索/领域补充 0 条",
+      "query": "\"教育技术学自留地\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"ET2018A\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 1 条（逐篇核验账号及日期）",
+      "status": "确认目标账号来源 1 条；期刊线索/领域补充 0 条",
       "sources": [
         {
+          "id": 214,
+          "url": "https://mp.weixin.qq.com/s/LmyHBqiIAmf5oqAaSwRJIQ",
+          "title": "学术论文全流程25个 AI Skill，把繁琐的重复性劳动交给人工智能，",
+          "search_estimated_date": null,
+          "publication_date": "2026-12-24T08:06:00+08:00",
+          "author": "自留地君",
+          "publisher": "教育技术学自留地",
+          "biz": "MzUxMjA0NTU4Mw==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "公开文章索引（原文待核验）"
+        },
+        {
           "id": 215,
-          "url": "https://mp.weixin.qq.com/s/jHTJkF0yUAT4MKK30PApvw",
-          "title": "88% 的自信是真实的，44% 的把握也是真实的。两者之间的 44 个百分点，是 2027 年教师真正要面对的最大的挑战",
+          "url": "https://mp.weixin.qq.com/s/hCsbd5dkfrGckueBdgjurg",
+          "title": "2026年电子、集成电路与通信技术国际学术会议（EICCT 2026）在成都圆满落幕！",
           "search_estimated_date": null,
-          "publication_date": "2026-12-23T08:05:00+08:00",
-          "author": "自留地君",
-          "publisher": "教育技术学自留地",
-          "biz": "MzUxMjA0NTU4Mw==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "公开文章索引（原文待核验）"
-        },
-        {
-          "id": 216,
-          "url": "https://mp.weixin.qq.com/s/IzkMh5KeEe64MFG0mQ8P3w",
-          "title": "博士硕士研究生、学术研究人员，文章成稿后先用这个Skill做模拟同行评审，再按AI修改意见改完投稿，命中率绝对大幅提升",
-          "search_estimated_date": null,
-          "publication_date": "2026-12-21T07:59:00+08:00",
-          "author": "自留地君",
-          "publisher": "教育技术学自留地",
-          "biz": "MzUxMjA0NTU4Mw==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "公开文章索引（原文待核验）"
-        },
-        {
-          "id": 217,
-          "url": "https://mp.weixin.qq.com/s/aO_-WCjPnPZv22dLaXioEA",
-          "title": "学术会议 | 2027年7月26-30日. 第六届翻译、口译与认知国际研讨会 (巴西)",
-          "search_estimated_date": null,
-          "publication_date": "2026-10-06T21:27:57+08:00",
+          "publication_date": "2026-04-27T17:00:00+08:00",
           "author": null,
-          "publisher": "翻译学通讯",
-          "biz": "MzU3NDg4MTQzMw==",
+          "publisher": "GSRA学术会议",
+          "biz": "MzI3ODU4ODA3OQ==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
         {
-          "id": 218,
+          "id": 216,
           "url": "https://mp.weixin.qq.com/s/PPuZte3LGcRAqUK7D7MK4g",
           "title": "PPWR可回收性 A/B/C 分级到底怎么判？从 EN 18120 三道关卡讲起",
           "search_estimated_date": null,
@@ -3034,7 +3013,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 219,
+          "id": 217,
           "url": "https://mp.weixin.qq.com/s?__biz=MzcwNzQyOTg0Nw%3D%3D&mid=2247483796&idx=1&sn=c0b2966881f66fac46582d4bcd20fb13&chksm=f4c4552cc3b3dc3acc120cc2145040bde8be32f8ec86f117471990aec7ac63b7118a828d66b3#rd",
           "title": "CBAM第3课：算清证书成本——价格机制、抵扣项与2026测算实例",
           "search_estimated_date": null,
@@ -3046,31 +3025,31 @@
           "search_provider": "Tavily"
         },
         {
+          "id": 218,
+          "url": "https://mp.weixin.qq.com/s/OtWb8PXKX1yibYLlxq8_ow?scene=1",
+          "title": "国泰海通金工|构建全周期ETF指数：基于风险预期因子动量的资产配置策略——ETF配置系列（十一）",
+          "search_estimated_date": null,
+          "publication_date": "2026-11-30T17:25:00+08:00",
+          "author": "国泰海通金工研究",
+          "publisher": "量化方程式",
+          "biz": "MzkzMzk3NjU1OQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 219,
+          "url": "https://mp.weixin.qq.com/s/-d_Zi9mlnSAGUK6_pi0aeQ",
+          "title": "IEC TC82 WG2 2025秋季会议纪要",
+          "search_estimated_date": null,
+          "publication_date": "2025-09-18T20:51:10+08:00",
+          "author": "TÜV莱茵",
+          "publisher": "TUV莱茵太阳能与商用产品服务",
+          "biz": "MzI3MjAxNDI4Ng==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
           "id": 220,
-          "url": "https://mp.weixin.qq.com/s/pl6miVTujwfT8Y-ICmwWhw",
-          "title": "报名开启丨绿色出海及供应链专题工作坊",
-          "search_estimated_date": null,
-          "publication_date": "2026-09-07T19:02:27+08:00",
-          "author": "产品出海合规就找",
-          "publisher": "一米一绿色智造平台",
-          "biz": "MzA4NzgzMzcwNg==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 221,
-          "url": "https://mp.weixin.qq.com/s/UuSpIsWkAjUepF2IcJlC-A",
-          "title": "基于真实数据的中国区域三维电离层环境",
-          "search_estimated_date": null,
-          "publication_date": "2026-10-07T20:17:34+08:00",
-          "author": "GNSS-电离层",
-          "publisher": "电离层研究 GNSS电离层",
-          "biz": "MzkwNzY1MDUxNQ==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 222,
           "url": "https://mp.weixin.qq.com/s/H2N4C8s9iCoyQGt6hPDoiw",
           "title": "本期特稿｜吴遵民等 教育与技术何以深度融合：问题与路径",
           "search_estimated_date": null,
@@ -3078,6 +3057,30 @@
           "author": "编辑部",
           "publisher": "中国教育信息化",
           "biz": "MjM5MDExNTE2Nw==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 221,
+          "url": "https://mp.weixin.qq.com/s/m0HINSVcJh23vTUDYo2gtA",
+          "title": "教育部等七部门关于加强中小学科技教育的意见",
+          "search_estimated_date": null,
+          "publication_date": "2025-11-28T07:30:00+08:00",
+          "author": "不止于优质培训的",
+          "publisher": "华东师范大学终身教育",
+          "biz": "Mzk2NDU4NDk3OA==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 222,
+          "url": "https://mp.weixin.qq.com/s/VkSqSCYarEHBmRMFvMWN9g",
+          "title": "王小飞：国际比较视野中的中小学科技教育与中国特色路径",
+          "search_estimated_date": null,
+          "publication_date": "2026-06-16T16:35:31+08:00",
+          "author": "王小飞 卢秋红",
+          "publisher": "中小学信息技术教育",
+          "biz": "MjM5NDgxMzY2MQ==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
@@ -3095,43 +3098,21 @@
         },
         {
           "id": 224,
-          "url": "https://mp.weixin.qq.com/s/VkSqSCYarEHBmRMFvMWN9g",
-          "title": "王小飞：国际比较视野中的中小学科技教育与中国特色路径",
+          "url": "https://mp.weixin.qq.com/s?__biz=MjM5NTkwNzM0Mw%3D%3D&mid=2651344462&idx=2&sn=b3484b68ca72ec6329d09fa02f947957&chksm=bd0dbc2e8a7a35385cd952f76877b4eb01a4f970d4870ff477769a98dad3a002e619e9ee8af7&scene=126&key=940115bc2ac3211333e585ce0d600610aaeb70108ea1c54e53c8c32e1c37dae76e1af07de2d68a0936272ece36a45a13609f6991dee0f005e05de0a85978325ca37032a8d5e6fb1a860fe31e5983812ecef5eb0f5a5466e023788d13c89535f83b16848c627ca2fba8145ed8e3384529608e54f6cc9778cb98e5437950b93948&ascene=1&uin=NjM2Nzg5OTAx&devicetype=Windows+10+x64&version=6304052d&lang=zh_CN&exportkey=A0LpYR0xzEc%2BqTOZ0BvaDe0%3D&pass_ticket=Pf1DAqnuZ8QtWA%2BZInEpSsKQSsbzbKHjLHWRjoXbMBRxJzw3%2FUOT69BkVtQaMZ5y&wx_header=0&fontgear=2",
+          "title": "教育数字化转型的实践逻辑与发展机遇",
           "search_estimated_date": null,
-          "publication_date": "2026-06-16T16:35:31+08:00",
-          "author": "王小飞 卢秋红",
-          "publisher": "中小学信息技术教育",
-          "biz": "MjM5NDgxMzY2MQ==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 225,
-          "url": "https://mp.weixin.qq.com/s/vNY27zopZTU_n_Zk3HCD_g",
-          "title": "何以学习者为中心：数智时代重新理解学习",
-          "search_estimated_date": null,
-          "publication_date": "2026-04-30T09:00:00+08:00",
-          "author": "顾小清，等",
-          "publisher": "电化教育研究",
-          "biz": "MzI5NjA1MzAyMA==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 226,
-          "url": "https://mp.weixin.qq.com/s/RGg9cu_30BXkdl91ysX-rg",
-          "title": "黄荣怀｜智慧教育前沿发展：概念演化、现实挑战与未来图景",
-          "search_estimated_date": null,
-          "publication_date": "2026-01-20T14:59:56+08:00",
-          "author": "黄荣怀",
-          "publisher": "学术前沿杂志",
-          "biz": "MzkzMDczMTA2NA==",
+          "publication_date": "2022-01-02T06:00:00+08:00",
+          "author": "祝智庭， 胡 姣",
+          "publisher": "MOOC",
+          "biz": "MjM5NTkwNzM0Mw==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         }
       ],
       "rejections": [
         "跳过已收录或重复链接",
+        "候选215：账号标识不匹配或不可核实，未调用模型",
+        "候选216：账号标识不匹配或不可核实，未调用模型",
         "候选217：账号标识不匹配或不可核实，未调用模型",
         "候选218：账号标识不匹配或不可核实，未调用模型",
         "候选219：账号标识不匹配或不可核实，未调用模型",
@@ -3139,18 +3120,16 @@
         "候选221：账号标识不匹配或不可核实，未调用模型",
         "候选222：账号标识不匹配或不可核实，未调用模型",
         "候选223：账号标识不匹配或不可核实，未调用模型",
-        "候选224：账号标识不匹配或不可核实，未调用模型",
-        "候选225：账号标识不匹配或不可核实，未调用模型",
-        "候选226：账号标识不匹配或不可核实，未调用模型"
+        "候选224：账号标识不匹配或不可核实，未调用模型"
       ]
     },
     {
       "account": "智慧教与学小能手",
-      "query": "\"智慧教与学小能手\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"HSCKST\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "query": "\"智慧教与学小能手\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"HSCKST\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
-          "id": 227,
+          "id": 225,
           "url": "https://mp.weixin.qq.com/s/d-o-gcKv_-x_7R2zoUaO1A",
           "title": "学生把AI当伙伴，还是答案机器？",
           "search_estimated_date": null,
@@ -3162,7 +3141,7 @@
           "search_provider": "用户样例/未记录"
         },
         {
-          "id": 228,
+          "id": 226,
           "url": "https://mp.weixin.qq.com/s/pREU2UQi7jOuC_DUsPxlqA",
           "title": "3.0版HSK将于12月13日正式开考！",
           "search_estimated_date": null,
@@ -3174,7 +3153,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 229,
+          "id": 227,
           "url": "https://mp.weixin.qq.com/s/JmWirdtSOMK4GenuVQLx7w",
           "title": "依据《国际中文教育中文水平等级标准》调整“汉语水平考试HSK”的说明",
           "search_estimated_date": null,
@@ -3186,7 +3165,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 230,
+          "id": 228,
           "url": "https://mp.weixin.qq.com/s/KGYyOJ7mtEIa5Pu9LRoLiA",
           "title": "2026年6月HSK考试安排",
           "search_estimated_date": null,
@@ -3198,7 +3177,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 231,
+          "id": 229,
           "url": "https://mp.weixin.qq.com/s/C2ycqbH0CdbvoWTay6AmcQ",
           "title": "现行的HSK1-6级考试近期不会调整",
           "search_estimated_date": null,
@@ -3210,7 +3189,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 232,
+          "id": 230,
           "url": "https://mp.weixin.qq.com/s/irNMXtyXCXCeGAR8xpT3eg",
           "title": "HSK3.0第二轮全球试行考试通知",
           "search_estimated_date": null,
@@ -3222,7 +3201,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 233,
+          "id": 231,
           "url": "https://mp.weixin.qq.com/s/IXp7WOevvMLf1_dbqx9Y2g?qq_aio_chat_type=2&clicktag=bar_share&scene=294&clickpos=0&from_safari=1",
           "title": "第三届教研共同体促进育人新范式专题研讨活动在北师大实验中学成功举办",
           "search_estimated_date": null,
@@ -3234,7 +3213,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 234,
+          "id": 232,
           "url": "https://mp.weixin.qq.com/s/-QhmIH4vDFFoqDncxWXJZA",
           "title": "从教育部AI新规，看小学阶段 AI 启蒙如何落地",
           "search_estimated_date": null,
@@ -3246,7 +3225,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 235,
+          "id": 233,
           "url": "https://mp.weixin.qq.com/s/-Wk3erZ8qnV1sdufq5wdQw",
           "title": "发现孩子天赋，我们只做一件事！",
           "search_estimated_date": null,
@@ -3258,19 +3237,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 236,
-          "url": "https://mp.weixin.qq.com/s/AfZ-odrTB-Rdou_VTFO05Q",
-          "title": "https://mp.weixin.qq.com/s/AfZ-odrTB-Rdou_VTFO05Q",
-          "search_estimated_date": null,
-          "publication_date": null,
-          "author": null,
-          "publisher": null,
-          "biz": null,
-          "read_status": "微信读取失败；使用Tavily正文",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 237,
+          "id": 234,
           "url": "https://mp.weixin.qq.com/s/DzvEKwOYuMW1QdBlOr-hMg",
           "title": "第九周教师例会，校长讲话：教育因小而美",
           "search_estimated_date": null,
@@ -3280,10 +3247,24 @@
           "biz": "MzI1NTQyMzc0Mw==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
+        },
+        {
+          "id": 235,
+          "url": "https://mp.weixin.qq.com/s/WQPefD5utYzNJTOr0X1L1w",
+          "title": "大家观察 || 褚宏启：中小学开展科技教育要抓住本质",
+          "search_estimated_date": null,
+          "publication_date": "2026-07-17T12:03:59+08:00",
+          "author": "褚宏启",
+          "publisher": "中国基础教育",
+          "biz": "Mzk0ODM3MjM1MQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
         }
       ],
       "rejections": [
-        "候选227：页面发布日期2026-10-16超出本期，未调用模型",
+        "候选225：页面发布日期2026-10-16超出本期，未调用模型",
+        "候选226：账号标识不匹配或不可核实，未调用模型",
+        "候选227：账号标识不匹配或不可核实，未调用模型",
         "候选228：账号标识不匹配或不可核实，未调用模型",
         "候选229：账号标识不匹配或不可核实，未调用模型",
         "候选230：账号标识不匹配或不可核实，未调用模型",
@@ -3292,18 +3273,16 @@
         "候选233：账号标识不匹配或不可核实，未调用模型",
         "候选234：账号标识不匹配或不可核实，未调用模型",
         "候选235：账号标识不匹配或不可核实，未调用模型",
-        "候选236：账号标识不匹配或不可核实，未调用模型",
-        "候选237：账号标识不匹配或不可核实，未调用模型",
         "未通过相关性、正文或发布日期筛选；不等于账号无更新"
       ]
     },
     {
       "account": "视频课程与教师发展",
-      "query": "\"视频课程与教师发展\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"ccnuvideolecture\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "query": "\"视频课程与教师发展\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"ccnuvideolecture\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
-          "id": 238,
+          "id": 236,
           "url": "https://mp.weixin.qq.com/s/s8S7CY8EGANT6Xdv67IDPg",
           "title": "实时热点 ｜ 《2026智能教育发展蓝皮书——人工智能助力打造未来课堂》精华报告",
           "search_estimated_date": null,
@@ -3315,7 +3294,7 @@
           "search_provider": "用户样例/未记录"
         },
         {
-          "id": 239,
+          "id": 237,
           "url": "https://mp.weixin.qq.com/s/Q0C8UZffR9VujNnjvy7NMA",
           "title": "关于发布CNCC2026 Tutorial的公告",
           "search_estimated_date": null,
@@ -3327,9 +3306,21 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 240,
-          "url": "http://mp.weixin.qq.com/s?src=11&timestamp=1776673463&ver=6671&signature=KApAJeQm0acUxkAkQUmS43Q%2A6s7kGGG9PuUNkk0HPNH5odPSAFAlUV6x-Mnbc8i%2AD62UGtCIuLX6HQlYGTrMRkrrpYAeNwCkVusPpMpsMGcR8Idl445JhDewxW0caF8R&new=1",
-          "title": "http://mp.weixin.qq.com/s?src=11&timestamp=1776673463&ver=6671&signature=KApAJeQm0acUxkAkQUmS43Q%2A6s7kGGG9PuUNkk0HPNH5odPSAFAlUV6x-Mnbc8i%2AD62UGtCIuLX6HQlYGTrMRkrrpYAeNwCkVusPpMpsMGcR8Idl445JhDewxW0caF8R&new=1",
+          "id": 238,
+          "url": "https://mp.weixin.qq.com/s/mRZEq1QYtxBBbPetg0Sx_w",
+          "title": "CNCC2026 Tutorial征集延期，抓紧最后一周时间提报",
+          "search_estimated_date": null,
+          "publication_date": "2026-06-29T17:09:00+08:00",
+          "author": "中国计算机学会",
+          "publisher": "中国计算机学会",
+          "biz": "MjM5MTY5ODE4OQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 239,
+          "url": "http://mp.weixin.qq.com/s?src=11&timestamp=1776671891&ver=6671&signature=KApAJeQm0acUxkAkQUmS43Q%2A6s7kGGG9PuUNkk0HPNH5odPSAFAlUV6x-Mnbc8i%2ADX5r2t3X1c9vkb6APM8ajbU346rc-6oENZgKios97y1e1F2Pyf4l2e9zKa86WIs0&new=1",
+          "title": "http://mp.weixin.qq.com/s?src=11&timestamp=1776671891&ver=6671&signature=KApAJeQm0acUxkAkQUmS43Q%2A6s7kGGG9PuUNkk0HPNH5odPSAFAlUV6x-Mnbc8i%2ADX5r2t3X1c9vkb6APM8ajbU346rc-6oENZgKios97y1e1F2Pyf4l2e9zKa86WIs0&new=1",
           "search_estimated_date": null,
           "publication_date": null,
           "author": null,
@@ -3339,7 +3330,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 241,
+          "id": 240,
           "url": "https://mp.weixin.qq.com/s/HpzdxagWi1V_fWrme6ZHVA",
           "title": "“人工智能+教师发展”行动：线上学习、线下培训以及教师互助",
           "search_estimated_date": null,
@@ -3351,7 +3342,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 242,
+          "id": 241,
           "url": "https://mp.weixin.qq.com/s/Nc7wrDq07-hP9v2FIulKnQ",
           "title": "我校首期AI赋能教育教学技能培训圆满收官！",
           "search_estimated_date": null,
@@ -3363,7 +3354,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 243,
+          "id": 242,
           "url": "https://mp.weixin.qq.com/s/IYigVSnut8YvwUHQ6l3BZA",
           "title": "【文章】石伟平：从问题攻坚到面向未来：深化职业教育教师培养改革",
           "search_estimated_date": null,
@@ -3375,7 +3366,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 244,
+          "id": 243,
           "url": "https://mp.weixin.qq.com/s/N6nVTTADv4VERzem_rfv1Q",
           "title": "智领未来 · 超级教师 | 2026教师数字化能力跃升研修班报名开启！",
           "search_estimated_date": null,
@@ -3387,7 +3378,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 245,
+          "id": 244,
           "url": "https://mp.weixin.qq.com/s/lCaqkI165X-T2mmto2iQ9A",
           "title": "SAI成果 | TeachMaster：打造生成式课堂，共话Vibe Teaching新范式",
           "search_estimated_date": null,
@@ -3400,24 +3391,25 @@
         }
       ],
       "rejections": [
-        "候选238：页面发布日期2026-11-02超出本期，未调用模型",
+        "候选236：页面发布日期2026-11-02超出本期，未调用模型",
+        "候选237：账号标识不匹配或不可核实，未调用模型",
+        "候选238：账号标识不匹配或不可核实，未调用模型",
         "候选239：账号标识不匹配或不可核实，未调用模型",
         "候选240：账号标识不匹配或不可核实，未调用模型",
         "候选241：账号标识不匹配或不可核实，未调用模型",
         "候选242：账号标识不匹配或不可核实，未调用模型",
         "候选243：账号标识不匹配或不可核实，未调用模型",
         "候选244：账号标识不匹配或不可核实，未调用模型",
-        "候选245：账号标识不匹配或不可核实，未调用模型",
         "未通过相关性、正文或发布日期筛选；不等于账号无更新"
       ]
     },
     {
       "account": "关于设计的",
-      "query": "\"关于设计的\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"AboutDesign-TJ\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "query": "\"关于设计的\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"AboutDesign-TJ\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
-          "id": 246,
+          "id": 245,
           "url": "https://mp.weixin.qq.com/s/dBfgPWa9OnMGP-EOs5ckFA",
           "title": "CHI'26交互设计顶会论文 | Best Paper Award | AI 当健身搭子，有用吗？",
           "search_estimated_date": null,
@@ -3429,7 +3421,7 @@
           "search_provider": "用户样例/未记录"
         },
         {
-          "id": 247,
+          "id": 246,
           "url": "https://mp.weixin.qq.com/s/PlfqkL1vEAd3Gr7rt0GuMA",
           "title": "春招开启｜在TJAD，与城市共同生长",
           "search_estimated_date": null,
@@ -3441,19 +3433,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 248,
-          "url": "https://mp.weixin.qq.com/s?__biz=MzI1MjE2NzAzMA%3D%3D&mid=2650411567&idx=1&sn=8bec4f1556c7a1c4214613a6a208be76&chksm=f094b2643901d928df7305942202ad830b4c2f8016c9a862aa229b2ffcf7915d8030f8314a35&mpshare=1&scene=24&srcid=0316vRXYWAJytTid0ZDNn3wJ&sharer_shareinfo=3833d0203efc563b683817b3227d1993&sharer_shareinfo_first=3833d0203efc563b683817b3227d1993#rd",
-          "title": "2026 UI设计全景：12 家顶级科技公司的 UI 风格，正在重绘数字产品竞争力",
-          "search_estimated_date": null,
-          "publication_date": "2026-02-13T19:00:19+08:00",
-          "author": "AI潮局",
-          "publisher": "AI潮局",
-          "biz": "MzI1MjE2NzAzMA==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 249,
+          "id": 247,
           "url": "https://mp.weixin.qq.com/s/dhwEHxDX-3JlB1Z4iTj3vw",
           "title": "2026年，UI设计师的“基本功”变了",
           "search_estimated_date": null,
@@ -3465,7 +3445,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 250,
+          "id": 248,
           "url": "https://mp.weixin.qq.com/s/QB8_OJwX7lG8so6NbiigeQ",
           "title": "AI 编程 迎来苹果级审美，63k星，",
           "search_estimated_date": null,
@@ -3477,7 +3457,19 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 251,
+          "id": 249,
+          "url": "https://mp.weixin.qq.com/s/vsdX0klHRLjdxVNNzPRdhQ",
+          "title": "让AI帮你查机票，Fli开源了",
+          "search_estimated_date": null,
+          "publication_date": "2026-11-02T10:06:50+08:00",
+          "author": null,
+          "publisher": "蚂蚁发现",
+          "biz": "MzIxMjM2NTgzMQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 250,
           "url": "https://mp.weixin.qq.com/s/F-Our-7DwmiFvkE92zIZJg",
           "title": "中设圆桌2026｜AI共创时代：时尚设计的思与行，解锁人机协同的时尚新玩法",
           "search_estimated_date": null,
@@ -3489,7 +3481,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 252,
+          "id": 251,
           "url": "https://mp.weixin.qq.com/s/fhnp0YP69iCHZRpF0LC4gA",
           "title": "告别“风格交付”！2026年设计圈最狠的觉醒：把人当人，而不是流量",
           "search_estimated_date": null,
@@ -3501,7 +3493,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 253,
+          "id": 252,
           "url": "https://mp.weixin.qq.com/s/X49bfedvX1XpaEeYgaJj2w",
           "title": "2026 年 AI 设计趋势",
           "search_estimated_date": null,
@@ -3509,6 +3501,18 @@
           "author": "黑马青年",
           "publisher": "黑马青年",
           "biz": "Mzk0NjUwNjc4NA==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 253,
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI1MjE2NzAzMA%3D%3D&mid=2650411567&idx=1&sn=8bec4f1556c7a1c4214613a6a208be76&chksm=f094b2643901d928df7305942202ad830b4c2f8016c9a862aa229b2ffcf7915d8030f8314a35&mpshare=1&scene=24&srcid=0316vRXYWAJytTid0ZDNn3wJ&sharer_shareinfo=3833d0203efc563b683817b3227d1993&sharer_shareinfo_first=3833d0203efc563b683817b3227d1993#rd",
+          "title": "2026 UI设计全景：12 家顶级科技公司的 UI 风格，正在重绘数字产品竞争力",
+          "search_estimated_date": null,
+          "publication_date": "2026-02-13T19:00:19+08:00",
+          "author": "AI潮局",
+          "publisher": "AI潮局",
+          "biz": "MzI1MjE2NzAzMA==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
@@ -3523,23 +3527,12 @@
           "biz": "MzAxMjkzODkzMA==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
-        },
-        {
-          "id": 255,
-          "url": "https://mp.weixin.qq.com/s/zoBxHjv9reBi1t9qwIPtqg",
-          "title": "改变设计师认知的 56 句话",
-          "search_estimated_date": null,
-          "publication_date": "2026-04-27T08:45:00+08:00",
-          "author": "纯氧编辑部",
-          "publisher": "纯氧设计馆",
-          "biz": "MzA4OTQzMzk0MQ==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
         }
       ],
       "rejections": [
         "跳过已收录或重复链接",
-        "候选246：页面发布日期2026-11-02超出本期，未调用模型",
+        "候选245：页面发布日期2026-11-02超出本期，未调用模型",
+        "候选246：账号标识不匹配或不可核实，未调用模型",
         "候选247：账号标识不匹配或不可核实，未调用模型",
         "候选248：账号标识不匹配或不可核实，未调用模型",
         "候选249：账号标识不匹配或不可核实，未调用模型",
@@ -3548,17 +3541,16 @@
         "候选252：账号标识不匹配或不可核实，未调用模型",
         "候选253：账号标识不匹配或不可核实，未调用模型",
         "候选254：账号标识不匹配或不可核实，未调用模型",
-        "候选255：账号标识不匹配或不可核实，未调用模型",
         "未通过相关性、正文或发布日期筛选；不等于账号无更新"
       ]
     },
     {
       "account": "温州信息技术教研",
-      "query": "\"温州信息技术教研\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"gh_cb2503511d73\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "query": "\"温州信息技术教研\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"gh_cb2503511d73\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
-          "id": 256,
+          "id": 255,
           "url": "https://mp.weixin.qq.com/s/uFV3wYiCjAF9r7AaPwggTA",
           "title": "一个网页，替老师干完了点名、积分、排座和成绩分析",
           "search_estimated_date": null,
@@ -3570,31 +3562,7 @@
           "search_provider": "用户样例/未记录"
         },
         {
-          "id": 257,
-          "url": "https://mp.weixin.qq.com/s/YA4myCXmmBGGqyoSCaUH2Q",
-          "title": "公文里最常被忽略的12个时间表述规范",
-          "search_estimated_date": null,
-          "publication_date": "2026-08-17T07:44:10+08:00",
-          "author": "齐佳",
-          "publisher": "工位朝南",
-          "biz": "MzcwMzM5NzU1Mg==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 258,
-          "url": "https://mp.weixin.qq.com/s/Xm3t3HhgP5-c-6c5wgmdYg",
-          "title": "2026年中国工业互联网安全大赛全国线上预选赛WP",
-          "search_estimated_date": null,
-          "publication_date": "2026-10-17T18:00:00+08:00",
-          "author": "Thanatos",
-          "publisher": "星宇Sec",
-          "biz": "MzI2MTY3MzI2NQ==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 259,
+          "id": 256,
           "url": "https://mp.weixin.qq.com/s?__biz=MzIzNDYxNTcxOA%3D%3D&mid=2247826641&idx=1&sn=0d834de2577a42cdcf31ca555417e264&chksm=e9834fbc275b9aed855f349fd40f2a392dc7cb928a02fe1f985329e806db4d99991584c46514&scene=27",
           "title": "新闻早班车（10月26日）",
           "search_estimated_date": null,
@@ -3606,7 +3574,31 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 260,
+          "id": 257,
+          "url": "https://mp.weixin.qq.com/s/XXcjl1gHXeGrR7myQx7Xdg",
+          "title": "你好，2026 | 暖冬烟火里，旧程新愿皆生光",
+          "search_estimated_date": null,
+          "publication_date": "2026-01-01T12:45:37+08:00",
+          "author": null,
+          "publisher": "杭州高级中学国际部",
+          "biz": "MzUzNjA2MjkzNg==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 258,
+          "url": "https://mp.weixin.qq.com/s/R2U9UJK5sQBRie5Qjtefjw",
+          "title": "250302 顺向火车轨公式3.0和运用心得",
+          "search_estimated_date": null,
+          "publication_date": "2025-03-02T05:27:00+08:00",
+          "author": "陶博士2006",
+          "publisher": "陶博士2006",
+          "biz": "MzI1NjYzMjU1Ng==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 259,
           "url": "https://mp.weixin.qq.com/s?__biz=Mzg5ODE0MDgyNQ%3D%3D&mid=2247532852&idx=1&sn=0266f2b477f531ff78596c06fbd4ca0c&chksm=c1a98538dd46a4ec64a4be956758c77d7fdd64c59b43f136b45347ec9c74b370dbe1334dc847&mpshare=1&scene=2&srcid=0722cMLd8Vy9vcx5eMEzbXu7&sharer_shareinfo=24161520b02d0ce83de6c0058e21ee79&sharer_shareinfo_first=24161520b02d0ce83de6c0058e21ee79#rd",
           "title": "2000～2016 年海关数据 HS 编码（税号编码）统一对照表及统一结果",
           "search_estimated_date": null,
@@ -3618,19 +3610,19 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 261,
-          "url": "https://mp.weixin.qq.com/s/6u_MnoE9OjNVN2fQEqZOHw",
-          "title": "Hermes v0.23.2发布了，正经功能全藏在彩蛋段",
+          "id": 260,
+          "url": "https://mp.weixin.qq.com/s/G3W7zCbth-tjoti2k7Im0A",
+          "title": "https://mp.weixin.qq.com/s/G3W7zCbth-tjoti2k7Im0A",
           "search_estimated_date": null,
-          "publication_date": "2026-11-17T10:23:39+08:00",
-          "author": "潇然 001",
-          "publisher": "AI前沿技术仓",
-          "biz": "MzIxNjM4ODU4NA==",
-          "read_status": "微信正文读取成功",
+          "publication_date": null,
+          "author": null,
+          "publisher": null,
+          "biz": null,
+          "read_status": "微信读取失败；使用Tavily正文",
           "search_provider": "Tavily"
         },
         {
-          "id": 262,
+          "id": 261,
           "url": "https://mp.weixin.qq.com/s/a_76_D-RcZGj3VvuDe8zvQ",
           "title": "温医大眼视光课程虚拟教研室入选教育部“三个典型”",
           "search_estimated_date": null,
@@ -3642,7 +3634,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 263,
+          "id": 262,
           "url": "https://mp.weixin.qq.com/s/KDeVvjbQnLQ3hLnEjEQmJw",
           "title": "聚焦审核评估|本科教育教学审核评估应知应会（十三）",
           "search_estimated_date": null,
@@ -3654,7 +3646,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 264,
+          "id": 263,
           "url": "https://mp.weixin.qq.com/s/Y5Gs0KwO_ortrVQYwcjlzQ",
           "title": "关于举办“第六届互联网、教育与信息技术国际学术会议”的会议通知",
           "search_estimated_date": null,
@@ -3666,7 +3658,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 265,
+          "id": 264,
           "url": "https://mp.weixin.qq.com/s/XWcsxcE_XxFADYvlsOUjZA",
           "title": "2026年第三届教育信息技术应用创新大赛来啦",
           "search_estimated_date": null,
@@ -3678,7 +3670,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 266,
+          "id": 265,
           "url": "https://mp.weixin.qq.com/s/2BZcAcDCwOJSbw2040ZwWw",
           "title": "首届“计算+智能”教学研讨会 | 分论坛3 人工智能通识教育实践教学研讨",
           "search_estimated_date": null,
@@ -3691,7 +3683,8 @@
         }
       ],
       "rejections": [
-        "候选256：页面发布日期2026-10-14超出本期，未调用模型",
+        "候选255：页面发布日期2026-10-14超出本期，未调用模型",
+        "候选256：账号标识不匹配或不可核实，未调用模型",
         "候选257：账号标识不匹配或不可核实，未调用模型",
         "候选258：账号标识不匹配或不可核实，未调用模型",
         "候选259：账号标识不匹配或不可核实，未调用模型",
@@ -3701,65 +3694,64 @@
         "候选263：账号标识不匹配或不可核实，未调用模型",
         "候选264：账号标识不匹配或不可核实，未调用模型",
         "候选265：账号标识不匹配或不可核实，未调用模型",
-        "候选266：账号标识不匹配或不可核实，未调用模型",
         "未通过相关性、正文或发布日期筛选；不等于账号无更新"
       ]
     },
     {
       "account": "欢喜莳",
-      "query": "\"欢喜莳\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"gh_1a330a62ffc7\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "query": "\"欢喜莳\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"gh_1a330a62ffc7\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
-          "id": 267,
-          "url": "https://mp.weixin.qq.com/s/YA4myCXmmBGGqyoSCaUH2Q",
-          "title": "公文里最常被忽略的12个时间表述规范",
+          "id": 266,
+          "url": "https://mp.weixin.qq.com/s/Y9m6qRr4_arlUPrlKyYc-Q",
+          "title": "解锁2026，写下你的新年愿望",
           "search_estimated_date": null,
-          "publication_date": "2026-08-17T07:44:10+08:00",
-          "author": "齐佳",
-          "publisher": "工位朝南",
-          "biz": "MzcwMzM5NzU1Mg==",
+          "publication_date": "2025-12-08T10:03:27+08:00",
+          "author": "读者品牌部",
+          "publisher": "香港中文大学深圳图书馆",
+          "biz": "MzIwMjcwNzM0Nw==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 267,
+          "url": "https://mp.weixin.qq.com/s/XXcjl1gHXeGrR7myQx7Xdg",
+          "title": "你好，2026 | 暖冬烟火里，旧程新愿皆生光",
+          "search_estimated_date": null,
+          "publication_date": "2026-01-01T12:45:37+08:00",
+          "author": null,
+          "publisher": "杭州高级中学国际部",
+          "biz": "MzUzNjA2MjkzNg==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
         {
           "id": 268,
-          "url": "https://mp.weixin.qq.com/s/hdXsIigma1Wg26KYJU2bXQ?token=1306335611&lang=zh_CN",
-          "title": "2026年第三季度收入及成本公示",
+          "url": "https://mp.weixin.qq.com/s/uKHcbFC3k981QxvTUMZe9g",
+          "title": "杀青啦！",
           "search_estimated_date": null,
-          "publication_date": "2026-10-17T21:30:00+08:00",
-          "author": "绿贝牧羊人",
-          "publisher": "绿小贝",
-          "biz": "Mzk2NDAzNzMzOQ==",
+          "publication_date": "2026-01-02T18:03:41+08:00",
+          "author": "新媒体部",
+          "publisher": "贺州学院",
+          "biz": "MjM5MTI2MzU4OQ==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
         {
           "id": 269,
-          "url": "https://mp.weixin.qq.com/s/zTMrqVUHasBze6V_JuPCZw",
-          "title": "12月17日，把2027年的电签完：这份合同，今年有三个不一样",
+          "url": "https://mp.weixin.qq.com/s/x2n4e9V1CMNwD3Seasld1Q",
+          "title": "700 元的铁矿石期货贴水套利，现在进场?（上）",
           "search_estimated_date": null,
-          "publication_date": "2026-11-24T21:11:53+08:00",
-          "author": "小明说电",
-          "publisher": "小明说电",
-          "biz": "MzY5ODM4MzQ0OQ==",
+          "publication_date": "2026-10-04T18:38:04+08:00",
+          "author": "静听烟雨任平生",
+          "publisher": "静听烟雨任平生",
+          "biz": "MzkxMTQxNzY3OQ==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
         {
           "id": 270,
-          "url": "https://mp.weixin.qq.com/s/JIB5HRLtpINZ91PgfPFY-A",
-          "title": "全球户储市场2026年总结，及2027年展望",
-          "search_estimated_date": null,
-          "publication_date": "2026-11-05T13:54:45+08:00",
-          "author": "王旭君15873965810大圆柱电芯",
-          "publisher": "动力和储能市场前瞻",
-          "biz": "MzYyNDUxMjEyMg==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 271,
           "url": "https://mp.weixin.qq.com/s/SfcuWLzcGmyGPdsfogQZ9Q",
           "title": "杭州5条周末徒步路线推荐！可逛西湖、灵隐寺...",
           "search_estimated_date": null,
@@ -3771,19 +3763,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 272,
-          "url": "https://mp.weixin.qq.com/s/xm-uxmNdgD78Byt_X97llg",
-          "title": "提供情绪价值的100句万能话术",
-          "search_estimated_date": null,
-          "publication_date": "2026-05-15T22:35:38+08:00",
-          "author": "三木子的成长笔记",
-          "publisher": "三木子的成长笔记",
-          "biz": "MzY0MDIwODg4OQ==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 273,
+          "id": 271,
           "url": "https://mp.weixin.qq.com/s/fRYpdyzD4DkR1dwGEWT5CQ",
           "title": "【夜读】倒计时31天！2025年“告别清单”来了",
           "search_estimated_date": null,
@@ -3795,7 +3775,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 274,
+          "id": 272,
           "url": "https://mp.weixin.qq.com/s?__biz=Mzg2Mjg3MTkzOQ%3D%3D&mid=2247487756&idx=1&sn=2a641bab32369b201b68bad306fbc528&chksm=cf9d1346f1f5a0524df9eef9be3a82c221096f9617d6ab0324618bb3b993567ee148dad65b5f&mpshare=1&scene=2&srcid=0101hNTbCd879SHxwdY0d5RF&sharer_shareinfo=e335ac4e2592dd5c818326fe224d878f&sharer_shareinfo_first=80af3be29744fbf5062ddc42a98eaa3f#rd",
           "title": "新春特辑｜新春嘉平，长乐未央",
           "search_estimated_date": null,
@@ -3807,7 +3787,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 275,
+          "id": 273,
           "url": "https://mp.weixin.qq.com/s/HVXnbhoyTrE8ONOaeOmIGg?scene=2",
           "title": "2025年度总结",
           "search_estimated_date": null,
@@ -3819,7 +3799,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 276,
+          "id": 274,
           "url": "https://mp.weixin.qq.com/s?__biz=Mzk2NDAyMTE4Ng%3D%3D&mid=2247484717&idx=1&sn=7d0be9300b7e2d214bf2bb5497df2b0c&chksm=c51227f384367a8656329deeecaf327618873b8365ef82d25ac28f309100def8cf739f8fbb09&mpshare=1&scene=2&srcid=1231AtpZnz6gTnoWCgXM2ggJ&sharer_shareinfo=316bdc59aa90b90c34dae5226d99379a&sharer_shareinfo_first=316bdc59aa90b90c34dae5226d99379a#rd",
           "title": "2025的年终总结",
           "search_estimated_date": null,
@@ -3829,10 +3809,23 @@
           "biz": "Mzk2NDAyMTE4Ng==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
+        },
+        {
+          "id": 275,
+          "url": "https://mp.weixin.qq.com/s?__biz=MzYzNDcyMTc3OQ%3D%3D&mid=2247483674&idx=1&sn=6eb5c4fb57b1fd27c02eb7292f3b3def&chksm=f19e957fab042ce90afe753146f967d80d2d0b45905cb88a06e3ec5a81e2a3ee845bc0798faf",
+          "title": "两个清北发小，从 gap 保研到AI创业的这三年",
+          "search_estimated_date": null,
+          "publication_date": "2026-02-16T12:00:00+08:00",
+          "author": "冬阳",
+          "publisher": "冬阳科技 WinterBeam",
+          "biz": "MzYzNDcyMTc3OQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
         }
       ],
       "rejections": [
         "跳过已收录或重复链接",
+        "候选266：账号标识不匹配或不可核实，未调用模型",
         "候选267：账号标识不匹配或不可核实，未调用模型",
         "候选268：账号标识不匹配或不可核实，未调用模型",
         "候选269：账号标识不匹配或不可核实，未调用模型",
@@ -3842,17 +3835,16 @@
         "候选273：账号标识不匹配或不可核实，未调用模型",
         "候选274：账号标识不匹配或不可核实，未调用模型",
         "候选275：账号标识不匹配或不可核实，未调用模型",
-        "候选276：账号标识不匹配或不可核实，未调用模型",
         "未通过相关性、正文或发布日期筛选；不等于账号无更新"
       ]
     },
     {
       "account": "PsyEcho 芯声",
-      "query": "\"PsyEcho 芯声\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"gh_e4dff37b258f\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "query": "\"PsyEcho 芯声\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"gh_e4dff37b258f\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
-          "id": 277,
+          "id": 276,
           "url": "https://mp.weixin.qq.com/s/qy79cKSfB3U2gsgjcVxDlA",
           "title": "Computers in Human Behavior | 批判性思维如何帮助学生识别AI生成的错误信息？两项实验给出答案",
           "search_estimated_date": null,
@@ -3864,19 +3856,43 @@
           "search_provider": "用户样例/未记录"
         },
         {
-          "id": 278,
-          "url": "https://mp.weixin.qq.com/s/hdXsIigma1Wg26KYJU2bXQ?token=1306335611&lang=zh_CN",
-          "title": "2026年第三季度收入及成本公示",
+          "id": 277,
+          "url": "https://mp.weixin.qq.com/s/Y9m6qRr4_arlUPrlKyYc-Q",
+          "title": "解锁2026，写下你的新年愿望",
           "search_estimated_date": null,
-          "publication_date": "2026-10-17T21:30:00+08:00",
-          "author": "绿贝牧羊人",
-          "publisher": "绿小贝",
-          "biz": "Mzk2NDAzNzMzOQ==",
+          "publication_date": "2025-12-08T10:03:27+08:00",
+          "author": "读者品牌部",
+          "publisher": "香港中文大学深圳图书馆",
+          "biz": "MzIwMjcwNzM0Nw==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 278,
+          "url": "https://mp.weixin.qq.com/s/XXcjl1gHXeGrR7myQx7Xdg",
+          "title": "你好，2026 | 暖冬烟火里，旧程新愿皆生光",
+          "search_estimated_date": null,
+          "publication_date": "2026-01-01T12:45:37+08:00",
+          "author": null,
+          "publisher": "杭州高级中学国际部",
+          "biz": "MzUzNjA2MjkzNg==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
         {
           "id": 279,
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU0NzY1MjgwNA%3D%3D&mid=2247486995&idx=1&sn=3ea7c66dae9fb3f09301c05eb02e99b3&chksm=faa49840c49f448a76b4818ec0b985b040d016870c20471e14ba8c2a4eb0c0c284b703fea6f8&mpshare=1&scene=2&srcid=1222Gg2JzTKjVO5JjsOG2SJT&sharer_shareinfo=48ca3a72faca6db556890ccb52ff34cd&sharer_shareinfo_first=48ca3a72faca6db556890ccb52ff34cd#rd",
+          "title": "@在杭大学生，你的双旦福利到账啦！双奖池解锁：iPad、拍立得、乐高、迪士尼挂件等...",
+          "search_estimated_date": null,
+          "publication_date": "2025-12-21T15:56:59+08:00",
+          "author": null,
+          "publisher": "小和山扛把子",
+          "biz": "MzU0NzY1MjgwNA==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 280,
           "url": "https://mp.weixin.qq.com/s?__biz=MzU2MTk2NDgxMw%3D%3D&mid=2247490525&idx=1&sn=0debfd5acd49cc3d73543922a2a6506a&chksm=fd76f2e5bb08b1a302c00bed92ff0d8833836e61a5b3c9389279d1e2387813d23683bf28a050&mpshare=1&scene=2&srcid=1218aGESoO51oCH0DqQDJagN&sharer_shareinfo=5e67756fbbe349848e0704320c82b0c4&sharer_shareinfo_first=a5af4a2b1bb8779391d8cc1996ff8dbb#rd",
           "title": "给ZJUer的岁末献礼｜圣诞+元旦双奖池解锁：iPad、拍立得、乐高、迪士尼挂件等……",
           "search_estimated_date": null,
@@ -3884,18 +3900,6 @@
           "author": null,
           "publisher": "假装在剑桥",
           "biz": "MzU2MTk2NDgxMw==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 280,
-          "url": "https://mp.weixin.qq.com/s?__biz=Mzg2NjY2NTcyNg%3D%3D&mid=2247511319&idx=1&sn=716b5e3c868802d3156b5980b65d0fdf&chksm=cfcf501b0f6fee7fd4dc7e6036ebd3713d1e9ddb81868eff03152341044ac345fd45248575a2&mpshare=1&scene=23&srcid=0724xmcG9dvK1lXWcy0VSW26&sharer_shareinfo=9d876de6a11da588fcec372fb4bf6b64&sharer_shareinfo_first=9d876de6a11da588fcec372fb4bf6b64#rd",
-          "title": "ES 2026 正式敲定！8 大实用新特性！",
-          "search_estimated_date": null,
-          "publication_date": "2026-07-24T08:35:00+08:00",
-          "author": "林三心不学挖掘机",
-          "publisher": "前端之神",
-          "biz": "Mzg2NjY2NTcyNg==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
@@ -3913,18 +3917,6 @@
         },
         {
           "id": 282,
-          "url": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2NDU0OQ%3D%3D&tempkey=MTM2N194d1NJZ0t2eXJYaGxlKzIrUldoMlE1QnpiQTZJOVp1eERobDJjM0E3VU5OLV84ejZVMXJ5c0ZOdlUxU0lEWi16MmtmWU1JREdxSjZHMEVOOUlNczBVMGI1WFhpNnJRTjRSZG1aUVFUYkpoUFhmYWZ2blh4ZUxkRXFCRUdEd0sxNWltV0gwaXphZGVIVmhtZElmQlhYVWctYTBJajM0YXBtdnprMVlRfn4%3D&chksm=4fe7ae9678902780a0c3c00e59d50027db9e2911f36c12a5ccb0d80d797ce847a5e1cf55d173#rd",
-          "title": "https://mp.weixin.qq.com/s?__biz=Mzg4OTc2NDU0OQ%3D%3D&tempkey=MTM2N194d1NJZ0t2eXJYaGxlKzIrUldoMlE1QnpiQTZJOVp1eERobDJjM0E3VU5OLV84ejZVMXJ5c0ZOdlUxU0lEWi16MmtmWU1JREdxSjZHMEVOOUlNczBVMGI1WFhpNnJRTjRSZG1aUVFUYkpoUFhmYWZ2blh4ZUxkRXFCRUdEd0sxNWltV0gwaXphZGVIVmhtZElmQlhYVWctYTBJajM0YXBtdnprMVlRfn4%3D&chksm=4fe7ae9678902780a0c3c00e59d50027db9e2911f36c12a5ccb0d80d797ce847a5e1cf55d173#rd",
-          "search_estimated_date": null,
-          "publication_date": null,
-          "author": null,
-          "publisher": null,
-          "biz": null,
-          "read_status": "微信读取失败；使用Tavily正文",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 283,
           "url": "https://mp.weixin.qq.com/s/zOTEbTOUVVB1C-hg7umwlg",
           "title": "手绘一个流程图，AI 秒变专业 UML 还附带可编辑源码，这个开源项目神了！",
           "search_estimated_date": null,
@@ -3932,6 +3924,18 @@
           "author": "蜗牛也是牛",
           "publisher": "AI技术前哨",
           "biz": "MzIyNDU2ODA4OQ==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "Tavily"
+        },
+        {
+          "id": 283,
+          "url": "https://mp.weixin.qq.com/s/kkN53WBschVg8gtH8TBAsQ",
+          "title": "语音增强2.0_当降噪遇上大模型",
+          "search_estimated_date": null,
+          "publication_date": "2026-10-15T13:13:17+08:00",
+          "author": "实时语音AI",
+          "publisher": "实时语音AI观察",
+          "biz": "MzU2NzgzMTU0Ng==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
@@ -3970,22 +3974,11 @@
           "biz": "MzY5NjI5NzkzOA==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
-        },
-        {
-          "id": 287,
-          "url": "https://mp.weixin.qq.com/s/6XZSR-TEIzKfDDtNBcfxEw",
-          "title": "世界精神卫生日丨心理卡牌＆练习册免费领~",
-          "search_estimated_date": null,
-          "publication_date": "2026-09-23T12:03:36+08:00",
-          "author": null,
-          "publisher": "情绪红书",
-          "biz": "Mzk0NjUxMDY4MA==",
-          "read_status": "微信正文读取成功",
-          "search_provider": "Tavily"
         }
       ],
       "rejections": [
-        "候选277：页面发布日期2026-11-02超出本期，未调用模型",
+        "候选276：页面发布日期2026-11-02超出本期，未调用模型",
+        "候选277：账号标识不匹配或不可核实，未调用模型",
         "候选278：账号标识不匹配或不可核实，未调用模型",
         "候选279：账号标识不匹配或不可核实，未调用模型",
         "候选280：账号标识不匹配或不可核实，未调用模型",
@@ -3995,17 +3988,16 @@
         "候选284：账号标识不匹配或不可核实，未调用模型",
         "候选285：账号标识不匹配或不可核实，未调用模型",
         "候选286：账号标识不匹配或不可核实，未调用模型",
-        "候选287：账号标识不匹配或不可核实，未调用模型",
         "未通过相关性、正文或发布日期筛选；不等于账号无更新"
       ]
     },
     {
       "account": "极客开源",
-      "query": "\"极客开源\" 微信公众号 最新文章 2026-12-20 至 2026-12-23；补充微信号/原始ID：\"geekreading\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
+      "query": "\"极客开源\" 微信公众号 最新文章 2026-12-22 至 2026-12-25；补充微信号/原始ID：\"geekreading\"；已知样例入口（不代表发现了后续文章）；公开索引原文入口 0 条（逐篇核验账号及日期）",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
-          "id": 288,
+          "id": 287,
           "url": "https://mp.weixin.qq.com/s/tpGx0WmF_0Q5XoBHNJaeEg",
           "title": "AI大模型把Arduino、ESP32变成可交互的在线实验室",
           "search_estimated_date": null,
@@ -4017,7 +4009,7 @@
           "search_provider": "用户样例/未记录"
         },
         {
-          "id": 289,
+          "id": 288,
           "url": "https://mp.weixin.qq.com/s/xlEhqAYkpvGWpJfA6iNXgg",
           "title": "GEEKCON 2026 赛程议题公布",
           "search_estimated_date": null,
@@ -4029,7 +4021,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 290,
+          "id": 289,
           "url": "https://mp.weixin.qq.com/s/3WUdhsnfyHB4mo3-UcMXKg",
           "title": "2026年最火的书单：这一年，我们在读什么？｜The Hottest Books of 2026: What Are We Reading This Year？",
           "search_estimated_date": null,
@@ -4041,7 +4033,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 291,
+          "id": 290,
           "url": "https://mp.weixin.qq.com/s/yURuZmbyqYoqGFueIk8Oqg",
           "title": "智启新程 · 深读润心——2026读书文化节系列活动预告",
           "search_estimated_date": null,
@@ -4053,7 +4045,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 292,
+          "id": 291,
           "url": "https://mp.weixin.qq.com/s/54_9vLUwxaBePK8-H5QP6w",
           "title": "https://mp.weixin.qq.com/s/54_9vLUwxaBePK8-H5QP6w",
           "search_estimated_date": null,
@@ -4065,19 +4057,19 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 293,
-          "url": "https://mp.weixin.qq.com/s/EofqQSWLEPePYU9R5GFRaw",
-          "title": "微信读书官方 Skill + Obsidian：AI 帮你读、帮你写，打造私人阅读创作引擎",
+          "id": 292,
+          "url": "https://mp.weixin.qq.com/s/ANF-wnrbQ-N3McG5GLM1Qw",
+          "title": "预告 | 2026春季学期第一期“求是”读书会 邀您通过电子游戏看世界",
           "search_estimated_date": null,
-          "publication_date": "2026-06-17T19:20:00+08:00",
-          "author": "obsidian黑曜石",
-          "publisher": "obsidian黑曜石",
-          "biz": "MzkyODM0MzI3MA==",
+          "publication_date": "2026-03-13T15:15:42+08:00",
+          "author": null,
+          "publisher": "中央民族大学新闻与传播学院",
+          "biz": "MzI0MDA5NjQ5NA==",
           "read_status": "微信正文读取成功",
           "search_provider": "Tavily"
         },
         {
-          "id": 294,
+          "id": 293,
           "url": "https://mp.weixin.qq.com/s/yVDzx3G5UBvn1Rq-uF8scg",
           "title": "不用SSH，浏览器直接管理Linux：一款28年不老的开源面板",
           "search_estimated_date": null,
@@ -4089,7 +4081,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 295,
+          "id": 294,
           "url": "https://mp.weixin.qq.com/s/UMQPSLyn5ht_94TePs-H7g",
           "title": "开年！5 款令人惊艳的开源项目「GitHub 热点速览」",
           "search_estimated_date": null,
@@ -4101,7 +4093,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 296,
+          "id": 295,
           "url": "https://mp.weixin.qq.com/s/TCX4OWCR9wPBlxE1hcD1Hg",
           "title": "这一周，GitHub 上最猛的开源项目 AI Agent 依旧是热度最高的话题，‘在 Claude Code 中调用 Codex.....’",
           "search_estimated_date": null,
@@ -4113,7 +4105,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 297,
+          "id": 296,
           "url": "http://mp.weixin.qq.com/s?__biz=MzU1NjYxNDc2OQ%3D%3D&mid=2247486726&idx=1&sn=e50e01f0c417709c52c5ce1f27d3c02b&chksm=fbc31818ccb4910eb413d819f6b7319a18c88da633a3582844bab9dc13de6b019bfae19b55fc&scene=21",
           "title": "http://mp.weixin.qq.com/s?__biz=MzU1NjYxNDc2OQ%3D%3D&mid=2247486726&idx=1&sn=e50e01f0c417709c52c5ce1f27d3c02b&chksm=fbc31818ccb4910eb413d819f6b7319a18c88da633a3582844bab9dc13de6b019bfae19b55fc&scene=21",
           "search_estimated_date": null,
@@ -4125,7 +4117,7 @@
           "search_provider": "Tavily"
         },
         {
-          "id": 298,
+          "id": 297,
           "url": "https://mp.weixin.qq.com/s/O09_L6mrMVul2U4h5CQ-PA",
           "title": "7 个最近很火的开源项目「GitHub 热点速览」",
           "search_estimated_date": null,
@@ -4138,7 +4130,8 @@
         }
       ],
       "rejections": [
-        "候选288：页面发布日期2026-10-26超出本期，未调用模型",
+        "候选287：页面发布日期2026-10-26超出本期，未调用模型",
+        "候选288：账号标识不匹配或不可核实，未调用模型",
         "候选289：账号标识不匹配或不可核实，未调用模型",
         "候选290：账号标识不匹配或不可核实，未调用模型",
         "候选291：账号标识不匹配或不可核实，未调用模型",
@@ -4148,20 +4141,31 @@
         "候选295：账号标识不匹配或不可核实，未调用模型",
         "候选296：账号标识不匹配或不可核实，未调用模型",
         "候选297：账号标识不匹配或不可核实，未调用模型",
-        "候选298：账号标识不匹配或不可核实，未调用模型",
         "未通过相关性、正文或发布日期筛选；不等于账号无更新"
       ]
     },
     {
       "account": "数字教育",
-      "query": "\"数字教育\" 微信公众号 最新文章 2026-12-20 至 2026-12-23（优先限定mp.weixin.qq.com）；无结果后补充：\"数字教育\" 教育技术 教育数字化",
+      "query": "\"数字教育\" 微信公众号 最新文章 2026-12-22 至 2026-12-25（优先限定mp.weixin.qq.com）；无结果后补充：\"数字教育\" 教育技术 教育数字化",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
+          "id": 298,
+          "url": "https://neuronindonesia.com/artikel/primagama-ganesha-operation-vs-bimbel-online-2026",
+          "title": "Primagama & Ganesha Operation vs Bimbel Online 2026: Mana Lebih Efektif untuk UTBK? | Neuron Indonesia",
+          "search_estimated_date": "Tue, 22 Dec 2026 00:00:00 GMT",
+          "publication_date": null,
+          "author": null,
+          "publisher": null,
+          "biz": null,
+          "read_status": "Tavily正文",
+          "search_provider": "Tavily"
+        },
+        {
           "id": 299,
-          "url": "https://zc.51shebao.com/detail/822971",
-          "title": "发展改革委关于发展数字经济稳定并扩大就业的指导意见",
-          "search_estimated_date": "Sun, 20 Dec 2026 00:00:00 GMT",
+          "url": "https://www.conferenceineurope.org/event-iccce-san-diego-usa-dec-2026-2771574",
+          "title": "International Conference on Computer Cybernetics and Education (ICCCE) 2026 | San Diego",
+          "search_estimated_date": "Wed, 23 Dec 2026 00:00:00 GMT",
           "publication_date": null,
           "author": null,
           "publisher": null,
@@ -4171,9 +4175,9 @@
         },
         {
           "id": 300,
-          "url": "https://www.kemendikdasmen.go.id/siaran-pers/16701-jejak-canting-cara-guru-smk-hidupkan-warisan-batik-pekalongan-melalui-laboratorium-virtual",
-          "title": "Press Release: Jejak Canting, Cara Guru SMK Hidupkan Warisan Batik Pekalongan melalui Laboratorium Virtual",
-          "search_estimated_date": "Sun, 20 Dec 2026 00:59:08 GMT",
+          "url": "https://www.conferenceineurope.org/event-gsbcdar-new-york-usa-dec-2026-2972673",
+          "title": "Global Summit on Blockchain Credentials & Digital Academic Records (GSBCDAR) 2026 | New York",
+          "search_estimated_date": "Fri, 25 Dec 2026 00:00:00 GMT",
           "publication_date": null,
           "author": null,
           "publisher": null,
@@ -4183,9 +4187,9 @@
         },
         {
           "id": 301,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34748412",
-          "title": "专家学者谈素质教育3.0：应重视价值判断力、跨文化对话能力培养_教育家_澎湃新闻-The Paper",
-          "search_estimated_date": "Sun, 20 Dec 2026 11:04:32 GMT",
+          "url": "http://www.bsptc.ac.th/files/10000001_26121116162947.pdf",
+          "title": "ประกาศวิทยาลัยเทคนิคบางสะพาน",
+          "search_estimated_date": "Wed, 23 Dec 2026 00:00:00 GMT",
           "publication_date": null,
           "author": null,
           "publisher": null,
@@ -4195,21 +4199,9 @@
         },
         {
           "id": 302,
-          "url": "https://www.163.com/dy/article/LEJGUH0O0514D3UH.html?clickfrom=w_tech",
-          "title": "AI时代教育向何处去？“AI全学段教育新生态论坛”蓉城论道|教学|智能体|人工智能|ai时代教育_网易订阅",
-          "search_estimated_date": "Sun, 20 Dec 2026 04:50:03 GMT",
-          "publication_date": null,
-          "author": null,
-          "publisher": null,
-          "biz": null,
-          "read_status": "Tavily正文",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 303,
-          "url": "https://www.163.com/dy/article/LELULHP205568W0A.html",
-          "title": "国子软件2026年12月21日涨停分析：行政事业数字化+AI智能体+教育数字化_网易订阅",
-          "search_estimated_date": "Mon, 21 Dec 2026 03:28:18 GMT",
+          "url": "https://conferenceinusa.com/event-icdlll-new-york-us-202612-102124240",
+          "title": "International Conference on Digital Literacy and Lifelong Learning (ICDLLL 2026) — New York, United States | Conference in USA",
+          "search_estimated_date": "Wed, 23 Dec 2026 00:00:00 GMT",
           "publication_date": null,
           "author": null,
           "publisher": null,
@@ -4219,22 +4211,31 @@
         }
       ],
       "rejections": [
-        "主题扩展缺少与教育技术直接相关的正文证据",
-        "主题扩展缺少与教育技术直接相关的正文证据",
-        "主题扩展缺少与教育技术直接相关的正文证据",
         "未通过相关性、正文或发布日期筛选；不等于账号无更新"
       ]
     },
     {
       "account": "数智教育",
-      "query": "\"数智教育\" 微信公众号 最新文章 2026-12-20 至 2026-12-23（优先限定mp.weixin.qq.com）；无结果后补充：\"数智教育\" 教育技术 教育数字化",
+      "query": "\"数智教育\" 微信公众号 最新文章 2026-12-22 至 2026-12-25（优先限定mp.weixin.qq.com）；无结果后补充：\"数智教育\" 教育技术 教育数字化",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
+          "id": 303,
+          "url": "https://www5.zzu.edu.cn/jwc/index/xwkd/19.htm",
+          "title": "新闻快递-郑州大学教务部",
+          "search_estimated_date": "Tue, 22 Dec 2026 12:00:00 GMT",
+          "publication_date": null,
+          "author": null,
+          "publisher": null,
+          "biz": null,
+          "read_status": "Tavily正文",
+          "search_provider": "Tavily"
+        },
+        {
           "id": 304,
-          "url": "https://ori.hangzhou.com.cn/ornews/content/2026-12/20/content_9440174.htm",
-          "title": "从备课到育人，AI如何走进课堂？杭四中“AI+教育”应用场景集中亮相",
-          "search_estimated_date": "Sun, 20 Dec 2026 00:00:00 GMT",
+          "url": "https://www.conferenceineurope.org/event-iccce-san-diego-usa-dec-2026-2771574",
+          "title": "International Conference on Computer Cybernetics and Education (ICCCE) 2026 | San Diego",
+          "search_estimated_date": "Wed, 23 Dec 2026 00:00:00 GMT",
           "publication_date": null,
           "author": null,
           "publisher": null,
@@ -4244,9 +4245,9 @@
         },
         {
           "id": 305,
-          "url": "https://zc.51shebao.com/detail/822971",
-          "title": "发展改革委关于发展数字经济稳定并扩大就业的指导意见",
-          "search_estimated_date": "Sun, 20 Dec 2026 00:00:00 GMT",
+          "url": "https://www.jmaak.ir/article_23984.html",
+          "title": "ارائه الگویی برای فرصت‌ها و چالش‌های تصمیم‌گیری مبتنی بر هوش مصنوعی در فرآیند حسابرسی",
+          "search_estimated_date": "Tue, 22 Dec 2026 00:00:00 GMT",
           "publication_date": null,
           "author": null,
           "publisher": null,
@@ -4256,9 +4257,9 @@
         },
         {
           "id": 306,
-          "url": "https://www.163.com/dy/article/LEJGUH0O0514D3UH.html?clickfrom=w_tech",
-          "title": "AI时代教育向何处去？“AI全学段教育新生态论坛”蓉城论道|教学|智能体|人工智能|ai时代教育_网易订阅",
-          "search_estimated_date": "Sun, 20 Dec 2026 04:50:03 GMT",
+          "url": "https://m.youtube.com/watch?v=QK7rYFS0WvA",
+          "title": "How Anthropic 4 papers might lead to a point when we don’t need scientists: Cryptography decoded",
+          "search_estimated_date": "Tue, 22 Dec 2026 00:00:00 GMT",
           "publication_date": null,
           "author": null,
           "publisher": null,
@@ -4268,21 +4269,9 @@
         },
         {
           "id": 307,
-          "url": "https://www.thepaper.cn/newsDetail_forward_34748412",
-          "title": "专家学者谈素质教育3.0：应重视价值判断力、跨文化对话能力培养_教育家_澎湃新闻-The Paper",
-          "search_estimated_date": "Sun, 20 Dec 2026 11:04:32 GMT",
-          "publication_date": null,
-          "author": null,
-          "publisher": null,
-          "biz": null,
-          "read_status": "Tavily正文",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 308,
-          "url": "https://news.ltn.com.tw/news/life/breakingnews/5678480",
-          "title": "數學想想計畫走進16縣市146所國小 助逾2萬學童找回學習樂趣 - 生活 - 自由時報電子報",
-          "search_estimated_date": "Sun, 20 Dec 2026 06:23:15 GMT",
+          "url": "https://res.ssrc.ac.ir/article_5191_en.html",
+          "title": "Identification of the Components of Preserving the Cultural Authenticity of Iranian Zurkhanehs",
+          "search_estimated_date": "Tue, 22 Dec 2026 00:00:00 GMT",
           "publication_date": null,
           "author": null,
           "publisher": null,
@@ -4292,22 +4281,31 @@
         }
       ],
       "rejections": [
-        "主题扩展缺少与教育技术直接相关的正文证据",
-        "主题扩展缺少与教育技术直接相关的正文证据",
-        "主题扩展缺少与教育技术直接相关的正文证据",
         "未通过相关性、正文或发布日期筛选；不等于账号无更新"
       ]
     },
     {
       "account": "游戏化教学",
-      "query": "\"游戏化教学\" 微信公众号 最新文章 2026-12-20 至 2026-12-23（优先限定mp.weixin.qq.com）；无结果后补充：\"游戏化教学\" 教育技术 教育数字化",
+      "query": "\"游戏化教学\" 微信公众号 最新文章 2026-12-22 至 2026-12-25（优先限定mp.weixin.qq.com）；无结果后补充：\"游戏化教学\" 教育技术 教育数字化",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
+          "id": 308,
+          "url": "https://www.conferenceineurope.org/event-iccce-san-diego-usa-dec-2026-2771574",
+          "title": "International Conference on Computer Cybernetics and Education (ICCCE) 2026 | San Diego",
+          "search_estimated_date": "Wed, 23 Dec 2026 00:00:00 GMT",
+          "publication_date": null,
+          "author": null,
+          "publisher": null,
+          "biz": null,
+          "read_status": "Tavily正文",
+          "search_provider": "Tavily"
+        },
+        {
           "id": 309,
-          "url": "https://www.edu.com/blog/how-puzzle-games-like-castle-claymount-build-critical-thinking-skills",
-          "title": "How Puzzle Games Like 'Castle Claymount' Build Critical Thinking Skills",
-          "search_estimated_date": "Sun, 20 Dec 2026 03:25:58 GMT",
+          "url": "https://chemedu.cfu.ac.ir/article_4828.html?lang=en",
+          "title": "Comparison of chemistry laboratory simulation software with an emphasis on educational applications",
+          "search_estimated_date": "Tue, 22 Dec 2026 00:00:00 GMT",
           "publication_date": null,
           "author": null,
           "publisher": null,
@@ -4317,9 +4315,9 @@
         },
         {
           "id": 310,
-          "url": "https://global.hk01.com/01%E4%B8%93%E6%A0%8F/60423011/%E8%AF%86%E5%A4%9A%E5%B0%91%E5%AD%97-%E4%B8%8D%E6%98%AF%E5%8D%87%E5%B0%8F%E5%87%86%E5%A4%87%E7%9A%84%E5%94%AF%E4%B8%80%E5%87%86%E5%88%99-%E5%86%AF%E5%BF%97%E8%B1%AA",
-          "title": "“识多少字” 不是升小准备的唯一准则｜冯志豪",
-          "search_estimated_date": "Sun, 20 Dec 2026 01:00:58 GMT",
+          "url": "https://www.youtube.com/watch?v=jGKOMGs2O68",
+          "title": "How Systems Engineering Measures StarCraft 2 Complexity with IIE framework",
+          "search_estimated_date": "Fri, 25 Dec 2026 00:00:00 GMT",
           "publication_date": null,
           "author": null,
           "publisher": null,
@@ -4329,9 +4327,9 @@
         },
         {
           "id": 311,
-          "url": "https://zc.51shebao.com/detail/822971",
-          "title": "发展改革委关于发展数字经济稳定并扩大就业的指导意见",
-          "search_estimated_date": "Sun, 20 Dec 2026 00:00:00 GMT",
+          "url": "https://www.jmaak.ir/article_23984.html",
+          "title": "ارائه الگویی برای فرصت‌ها و چالش‌های تصمیم‌گیری مبتنی بر هوش مصنوعی در فرآیند حسابرسی",
+          "search_estimated_date": "Tue, 22 Dec 2026 00:00:00 GMT",
           "publication_date": null,
           "author": null,
           "publisher": null,
@@ -4341,21 +4339,9 @@
         },
         {
           "id": 312,
-          "url": "https://www.163.com/dy/article/LEJGUH0O0514D3UH.html?clickfrom=w_tech",
-          "title": "AI时代教育向何处去？“AI全学段教育新生态论坛”蓉城论道|教学|智能体|人工智能|ai时代教育_网易订阅",
-          "search_estimated_date": "Sun, 20 Dec 2026 04:50:03 GMT",
-          "publication_date": null,
-          "author": null,
-          "publisher": null,
-          "biz": null,
-          "read_status": "Tavily正文",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 313,
-          "url": "https://www.qub.ac.uk/courses/postgraduate-taught/creative-games-technologies-ma",
-          "title": "Creative Games Technologies(MA) | Courses | Queen's University Belfast",
-          "search_estimated_date": "Wed, 23 Dec 2026 04:00:45 GMT",
+          "url": "https://gamingenjoyer.com/game/banker-milo-tidy-up-the-bank",
+          "title": "Banker Milo: Tidy Up the Bank release date: December 24, 2026 · Gaming Enjoyer",
+          "search_estimated_date": "Thu, 24 Dec 2026 00:00:00 GMT",
           "publication_date": null,
           "author": null,
           "publisher": null,
@@ -4365,21 +4351,31 @@
         }
       ],
       "rejections": [
-        "主题扩展缺少与教育技术直接相关的正文证据",
-        "主题扩展缺少与教育技术直接相关的正文证据",
         "未通过相关性、正文或发布日期筛选；不等于账号无更新"
       ]
     },
     {
       "account": "创客教育",
-      "query": "\"创客教育\" 微信公众号 最新文章 2026-12-20 至 2026-12-23（优先限定mp.weixin.qq.com）；无结果后补充：\"创客教育\" 教育技术 教育数字化",
+      "query": "\"创客教育\" 微信公众号 最新文章 2026-12-22 至 2026-12-25（优先限定mp.weixin.qq.com）；无结果后补充：\"创客教育\" 教育技术 教育数字化",
       "status": "未取得可新增收录的近期原文（可能已收录或检索覆盖不足；不能判断账号没有更新）",
       "sources": [
         {
+          "id": 313,
+          "url": "https://www.conferenceineurope.org/event-iccce-san-diego-usa-dec-2026-2771574",
+          "title": "International Conference on Computer Cybernetics and Education (ICCCE) 2026 | San Diego",
+          "search_estimated_date": "Wed, 23 Dec 2026 00:00:00 GMT",
+          "publication_date": null,
+          "author": null,
+          "publisher": null,
+          "biz": null,
+          "read_status": "Tavily正文",
+          "search_provider": "Tavily"
+        },
+        {
           "id": 314,
-          "url": "https://www.163.com/dy/article/LEJGUH0O0514D3UH.html?clickfrom=w_tech",
-          "title": "AI时代教育向何处去？“AI全学段教育新生态论坛”蓉城论道|教学|智能体|人工智能|ai时代教育_网易订阅",
-          "search_estimated_date": "Sun, 20 Dec 2026 04:50:03 GMT",
+          "url": "http://www.bsptc.ac.th/files/10000001_26121116162947.pdf",
+          "title": "ประกาศวิทยาลัยเทคนิคบางสะพาน",
+          "search_estimated_date": "Wed, 23 Dec 2026 00:00:00 GMT",
           "publication_date": null,
           "author": null,
           "publisher": null,
@@ -4389,9 +4385,9 @@
         },
         {
           "id": 315,
-          "url": "https://zc.51shebao.com/detail/822971",
-          "title": "发展改革委关于发展数字经济稳定并扩大就业的指导意见",
-          "search_estimated_date": "Sun, 20 Dec 2026 00:00:00 GMT",
+          "url": "https://conferenceinusa.com/e-learning/december",
+          "title": "E-learning conference in December 2026",
+          "search_estimated_date": "Wed, 23 Dec 2026 00:00:00 GMT",
           "publication_date": null,
           "author": null,
           "publisher": null,
@@ -4401,9 +4397,9 @@
         },
         {
           "id": 316,
-          "url": "https://www.163.com/dy/article/LELULHP205568W0A.html",
-          "title": "国子软件2026年12月21日涨停分析：行政事业数字化+AI智能体+教育数字化_网易订阅",
-          "search_estimated_date": "Mon, 21 Dec 2026 03:28:18 GMT",
+          "url": "https://www.youtube.com/watch?v=vb29WeZ2eWs",
+          "title": "CMU Principles of Software Construction (Spring 2026) | Lecture 8: Refactoring and Anti-patterns",
+          "search_estimated_date": "Tue, 22 Dec 2026 00:00:00 GMT",
           "publication_date": null,
           "author": null,
           "publisher": null,
@@ -4413,21 +4409,9 @@
         },
         {
           "id": 317,
-          "url": "https://www.zgjssw.gov.cn/shixianchuanzhen/changzhou/202612/t20261220_8601592.shtml",
-          "title": "常州高新区组织年轻干部走进创客营 聚焦真痛点，“手搓”AI系统_中共江苏省委新闻网",
-          "search_estimated_date": "Sun, 20 Dec 2026 08:19:00 GMT",
-          "publication_date": null,
-          "author": null,
-          "publisher": null,
-          "biz": null,
-          "read_status": "Tavily正文",
-          "search_provider": "Tavily"
-        },
-        {
-          "id": 318,
-          "url": "https://www.sohu.com/a/1117669675_122014422",
-          "title": "国子软件2026年12月21日涨停分析：行政事业数字化+AI智能体+教育数字化_公司_核心_管理",
-          "search_estimated_date": "Mon, 21 Dec 2026 11:28:00 GMT",
+          "url": "https://educativaid.myr.id/webinar/wbfree-hr2",
+          "title": "🥇 FREE WEBINAR HR 101 — End-to-End Recruitment: From Zero to Professional Recruiter + AI by Educativa (Live Webinar, Ringkasan Materi, Akses Komunitas HR) 🚀 - Educativa Indonesia",
+          "search_estimated_date": "Tue, 22 Dec 2026 00:00:00 GMT",
           "publication_date": null,
           "author": null,
           "publisher": null,
@@ -4670,7 +4654,7 @@
     {
       "provider": "Tavily",
       "status": "ok",
-      "results": 2
+      "results": 3
     },
     {
       "provider": "Tavily",
@@ -4768,17 +4752,17 @@
     "spark-x2.5-4b": 0,
     "spark-x2.5-1.7b": 0
   },
-  "included": 3,
-  "confirmed": 3,
-  "report": "2026-12-23_latest.md",
+  "included": 2,
+  "confirmed": 2,
+  "report": "2026-12-25_latest.md",
   "expanded": 0,
-  "merged_entries": 75,
+  "merged_entries": 77,
   "current_entries": 4,
-  "new_entries": 3,
+  "new_entries": 2,
   "archived_reports": 1,
   "briefing_error": "",
-  "window_start": "2026-12-20",
-  "window_end": "2026-12-23T14:52:49.681484+08:00",
+  "window_start": "2026-12-22",
+  "window_end": "2026-12-25T15:23:01.468287+08:00",
   "discovery_events": [
     {
       "stage": "list",
@@ -4812,9 +4796,15 @@
     },
     {
       "stage": "list",
-      "page": 5,
+      "page": 6,
+      "status": "ok",
+      "cards": 40
+    },
+    {
+      "stage": "list",
+      "page": 6,
       "status": "window_boundary_reached",
-      "newest_index_date": "2026-12-18"
+      "newest_index_date": "2026-12-19"
     },
     {
       "stage": "detail",
