@@ -19,6 +19,26 @@
 | 无 AI 保持与迁移 | [职教数据分析](https://doi.org/10.3390/computers15110827)：等值复测评保持；新业务情境和数据结构评迁移 | 三周后两项均无 AI | 同一设计可分开测保持与新任务迁移；延迟结果未获分配层级检验确认 |
 | 平时的作品与工程流程 | [高职 Web 前端](https://doi.org/10.3969/j.issn.2096-711X.2026.19.055)：代码首次通过率、Git 提交规范率 | 课堂过程指标；未核实统一的无 AI 后测 | 可借指标，不把过程记录当独立后测或单独 AI 效应 |
 
+## 2026-12-26｜新增与补查 2 篇：IT 硬件装配与汽车专业多模态沟通
+
+### 实践技能：职校 IT 技术支持，实物计算机组装与功能验证（非 XR）
+
+**实践技能结局：** 是｜完成实物装配、启动及功能检查，按技术正确性和方案解释评分；属于 AI 在场时的任务表现。
+
+- **来源：** Ion Costin、Victoria Lozan（2026，补查）。*Integrating Artificial Intelligence Tools in the Vocational Training of IT Technical Support Operators: Opportunities and Challenges*. *Technological Innovations and Digital Security*, 国际会议论文集（2026 年 5 月 14–15 日），38–50。DOI 10.53486/tids2026.04。[机构存档](https://backend.irek.ase.md/xmlui/handle/123456789/5605)；[论文集全文，§2–3、表 1](https://www.academia.edu/180941926/TECHNOLOGICAL_INNOVATIONS_AND_DIGITAL_SECURIT)。
+- **对象与方法：** 摩尔多瓦 Soroca 职业学校 IT 技术支持专业。研究 2 为 28 名一年级学生，两组各 14 人，完成相同的计算机硬件组装任务；AI 组可用 ChatGPT、Copilot 获取指导，并接受约 45 分钟的提示语训练，对照组用常规材料与教师指导。研究 1 为另一批二年级学生 20 人，先无 AI 完成网络配置，再带 AI 完成相似任务（涉及实体设备和 Cisco Packet Tracer）。
+- **测量与结果：** 研究 2 检查实物装配、能否正常启动、风扇运转、BIOS/UEFI 能否进入，并评价技术准确性和学生对方案的解释；表 1 中 AI 组 **8.36/10**，常规组 **7.00/10**。研究 1 的平均成绩由 6.10 升至 7.10；正文与表 1 的通过人数表述不一致，故不采用通过率。
+- **证据边界：** 小样本，未核实随机分配、盲评及撤掉 AI 后的延迟测评；提示语训练与 AI 使用未分离。研究 1 的固定先后顺序亦混入练习效应。可借鉴将实际功能、解释依据和报告与操作记录的一致性分开评分（这是拟借鉴的测评设计，不是原文已验证的独立量表）。不能把工具在场的表现优势当作独立技能保持。
+
+### 其他能力：中职汽车课程，生成式 AI 支持的学习与多模态沟通（未报告 XR）
+
+**实践技能结局：** 待核｜摘要报告量规评定的多模态沟通成绩，但未核实具体职业沟通任务、学生提交的作品及评分维度。
+
+- **来源：** Cathy Weng、Kifle Kassaw、Chen Chia-le、Apollo Weng、Tsai-Ju Lee（2026-11-25 在线发表）。*Generative AI-supported learning in vocational automotive education: effects on learning effectiveness, motivation, and multimodal communication competence*. *Interactive Learning Environments*。DOI 10.1080/10494820.2026.2767865。[出版商摘要](https://www.tandfonline.com/doi/full/10.1080/10494820.2026.2767865)。
+- **对象与方法：** 中国台湾汽车专业职业高中二年级 59 名学生，2023–2024 学年开展准实验；实验组使用 GenAI 生成文字和图像，对照组使用常规数字学习资源。
+- **测量与结果：** 前后测、改编的学习动机策略问卷（MSLQ）及量规评估。摘要报告 AI 组学习成效显著优于对照组；动机两组均提高但组间无显著差异；**多模态沟通量规成绩反而由对照组领先**。摘要没有提供具体均值或沟通差异的显著性。作者提出，偏重文字的评价标准与 AI 支持的图文活动可能不匹配。
+- **证据边界：** 目前仅核实出版商摘要，未确认量规任务／维度、组别人数、AI 在后测是否可用、保持或迁移；不把学习成效与沟通成绩混为一谈，也不把作者的评价错位解释当作已验证机制。值得补查全文，看沟通评价是否真正对应汽车专业工作任务。
+
 ## 2026-12-25｜补查 2 篇：中职仪表操作与 Python 综合测验
 
 ### 实践技能：中职电子，早期自适应补救学习和万用表操作（非 XR）
