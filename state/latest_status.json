@@ -139,11 +139,35 @@
     },
     {
       "account": "Citedu全媒",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
+      "query": "\"Citedu全媒\" 微信公众号 最新文章 2026-12-24 至 2026-12-30；搜索服务失败，使用公开索引原文入口继续核验",
+      "status": "确认目标账号来源 1 条；期刊线索/领域补充 0 条",
+      "sources": [
+        {
+          "id": 1,
+          "url": "https://mp.weixin.qq.com/s/5tTqCc5qH5Vj618qmKPWrw",
+          "title": "五个词，回顾Citedu全媒的2026 | 关键词④“人工智能+教育”",
+          "search_estimated_date": null,
+          "publication_date": "2026-12-29T11:30:00+08:00",
+          "author": null,
+          "publisher": "Citedu全媒",
+          "biz": "MzIzNDE2NzQwOA==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "公开文章索引（原文待核验）"
+        },
+        {
+          "id": 2,
+          "url": "https://mp.weixin.qq.com/s/LyXbxyPapgRrwKIR190xzA",
+          "title": "五个词，回顾Citedu全媒的2026 | 关键词③“区域实践”",
+          "search_estimated_date": null,
+          "publication_date": "2026-12-28T12:00:00+08:00",
+          "author": null,
+          "publisher": "Citedu全媒",
+          "biz": "MzIzNDE2NzQwOA==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "公开文章索引（原文待核验）"
+        }
+      ],
+      "rejections": []
     },
     {
       "account": "智慧教育 Smart Education",
@@ -163,11 +187,35 @@
     },
     {
       "account": "教育技术学自留地",
-      "query": "未执行",
-      "status": "服务失败：搜索后端均不可用或未配置；",
-      "sources": [],
-      "rejections": [],
-      "failed": true
+      "query": "\"教育技术学自留地\" 微信公众号 最新文章 2026-12-24 至 2026-12-30；搜索服务失败，使用公开索引原文入口继续核验",
+      "status": "确认目标账号来源 2 条；期刊线索/领域补充 0 条",
+      "sources": [
+        {
+          "id": 3,
+          "url": "https://mp.weixin.qq.com/s/2oWMd4N6fidTCioziHONeQ",
+          "title": "AI正在重新定义人类的阅读，阅读这7个趋势，收下我给您准备的这份写给当代读者的AI阅读指南",
+          "search_estimated_date": null,
+          "publication_date": "2026-12-29T08:53:06+08:00",
+          "author": "自留地君",
+          "publisher": "教育技术学自留地",
+          "biz": "MzUxMjA0NTU4Mw==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "公开文章索引（原文待核验）"
+        },
+        {
+          "id": 4,
+          "url": "https://mp.weixin.qq.com/s/esBfyPgCmZYbbPJtXo4w7w",
+          "title": "一条视频，被讲数十不同语言的人听见，那该多好啊！你只要上传文件或粘贴链接，WaveShift分分钟给你搞定！",
+          "search_estimated_date": null,
+          "publication_date": "2026-12-28T07:58:00+08:00",
+          "author": "自留地君",
+          "publisher": "教育技术学自留地",
+          "biz": "MzUxMjA0NTU4Mw==",
+          "read_status": "微信正文读取成功",
+          "search_provider": "公开文章索引（原文待核验）"
+        }
+      ],
+      "rejections": []
     },
     {
       "account": "智慧教与学小能手",
@@ -280,17 +328,17 @@
     "spark-x2.5-4b": 1,
     "spark-x2.5-1.7b": 1
   },
-  "included": 0,
-  "confirmed": 0,
-  "report": "2026-12-28_latest.md",
+  "included": 3,
+  "confirmed": 3,
+  "report": "2026-12-30_latest.md",
   "expanded": 0,
-  "merged_entries": 81,
-  "current_entries": 4,
-  "new_entries": 0,
+  "merged_entries": 84,
+  "current_entries": 5,
+  "new_entries": 3,
   "archived_reports": 1,
   "briefing_error": "",
   "window_start": "2026-12-24",
-  "window_end": "2026-12-28T15:42:26.646106+08:00",
+  "window_end": "2026-12-30T15:35:59.119392+08:00",
   "discovery_events": [
     {
       "stage": "list",
@@ -330,7 +378,19 @@
     },
     {
       "stage": "list",
-      "page": 6,
+      "page": 7,
+      "status": "ok",
+      "cards": 40
+    },
+    {
+      "stage": "list",
+      "page": 8,
+      "status": "ok",
+      "cards": 40
+    },
+    {
+      "stage": "list",
+      "page": 8,
       "status": "window_boundary_reached",
       "newest_index_date": "2026-12-22"
     },
@@ -355,6 +415,24 @@
     {
       "stage": "detail",
       "account": "Citedu全媒",
+      "status": "ok",
+      "links": 1
+    },
+    {
+      "stage": "detail",
+      "account": "Citedu全媒",
+      "status": "ok",
+      "links": 1
+    },
+    {
+      "stage": "detail",
+      "account": "教育技术学自留地",
+      "status": "ok",
+      "links": 1
+    },
+    {
+      "stage": "detail",
+      "account": "教育技术学自留地",
       "status": "ok",
       "links": 1
     },
