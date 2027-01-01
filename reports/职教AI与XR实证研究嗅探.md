@@ -19,6 +19,35 @@
 | 无 AI 保持与迁移 | [职教数据分析](https://doi.org/10.3390/computers15110827)：等值复测评保持；新业务情境和数据结构评迁移 | 三周后两项均无 AI | 同一设计可分开测保持与新任务迁移；延迟结果未获分配层级检验确认 |
 | 平时的作品与工程流程 | [高职 Web 前端](https://doi.org/10.3969/j.issn.2096-711X.2026.19.055)：代码首次通过率、Git 提交规范率 | 课堂过程指标；未核实统一的无 AI 后测 | 可借指标，不把过程记录当独立后测或单独 AI 效应 |
 
+## 2027-01-01｜补查 3 项：中职广告脚本、高职教学改革与 AI 职业建议判断
+
+### 实践技能：印尼中职电视节目制作专业的公益广告脚本创作（非 XR）
+
+**实践技能结局：** 是｜基于专业任务的实际脚本作品，按场景构思、镜头与声音变化、原创概念和脚本规范等四维评分；测的是作品创造表现，不是全部影视制作能力。
+
+- **来源：** Muhamad Ramadhan、Fajar Arianto（2026-12-11）。*Pengaruh model project based learning berbasis AI terhadap kreativitas pembuatan naskah iklan pada siswa kelas XI SMK Negeri 3 Bojonegoro*（AI 项目教学对中职广告脚本创作创造力的影响）。*Jurnal Manajemen Pendidikan*, 11(6), 13583–13593，DOI 10.34125/jmp.v11i6.4016。[期刊全文，表 1、4 及图 1–2](https://ejurnal.stkip-pessel.ac.id/index.php/jmp/article/download/4016/2483/15998)。
+- **对象与方法：** 印尼职业高中电视节目与播出制作专业十一年级两个自然班，67 人（33/34）；两班均用六阶段 PjBL，AI 组在主题构思、框架及内容撰写、作品评价阶段使用 AI，对照组自行创作；非随机、仅后测。
+- **测量与结果：** 公益广告脚本须明确场景、视觉、摄影镜头与声音安排。评分维度按任务表现操作化（流畅、灵活、独创、详尽），图示包含手写作品和分项评分。表 4 报告 AI 组 86.24、对照组 75.65（差 10.59 分；作者报告学生层面 t 检验 p<.001）。
+- **证据边界：** 表 1 原有脚本成绩已有差异（80.44 对 70.79），不是本次正式等值前测；两班后测差异不能确认 AI 的学习增益。未核实 AI 型号、使用剂量、盲评/评分一致性或标准差；项目制作及修改阶段 AI 在场，无独立无 AI 后测、延迟迁移或实拍成品评分。可借鉴把创造力维度嵌入职业脚本量规，同时设计同难度新脚本无 AI 测试。
+
+### 待核：海南六所职业院校 AI 融合五要素改革的技能与项目考核（非确认 XR）
+
+**实践技能结局：** 待核｜论文报告按修订职业能力标准进行表现测验、按统一量规评分专业毕业项目及企业任务成果；未公开各专业的具体考核任务、实际提交物和评分条目，不能确定各结局的可观察行动细节。
+
+- **来源：** Anqi Dou（2026-12-24）。*An Empirical Study of AI-Enabled Reform of the Five Key Teaching Elements in Vocational Education: Evidence from a Quasi-Experiment in Hainan*. *European Journal of Business, Economics & Management*, 2(8), 227–237，DOI 10.71222/h2nvxa27。[全文，表 1–3、§3.3–3.4、§5.4](https://pinnaclepubs.com/index.php/EJBEM/article/download/1501/1412/4211)。
+- **对象与方法：** 六所院校（3 实验、3 比较），1,440 名学生及 72 名教师；按准备程度分配学校、12 周（2026 年 9–11 月）。协调专业岗位映射、课程、教材、教师及企业项目和数字孪生实训；方法部分对照为常规教学和数字资源、未新引入 AI 专项，摘要却称常规 AI 支持教学。
+- **测量与结果：** 原文称技能考核由两名不知分组的评分者评定、专业结课项目共用量规；表 3 技能前后 62.9→82.6 对 62.4→71.8，项目 61.2→84.1 对 60.7→69.5，调整差值 10.8、14.6 分（作者 d=.74、.89）。
+- **证据边界：** 院校按实施准备程度分组，仅六所学校，ANCOVA 调整个人基线和专业类别，不见按院校分配层级的推断；干预同时改变教学内容、评价及实训，不能隔离 AI。原文收稿 2026-10-11，早于其所述 11 月干预结束，时间线须核实（可能后续修订补充）；具体任务、量规、评分一致性数值、测评 AI 可用性、跨专业可比性和延迟迁移未报告。暂不提取为确定的技能效应，也未确认学生使用内嵌 AI 的 XR。
+
+### 其他能力：高职学生对 AI 职业建议的适当依赖与撤除支架后迁移（非 XR；两篇高度重叠报告按一项研究记录）
+
+**实践技能结局：** 否｜判断职业生涯建议并给出理由属于职业决策及 AI 素养，非执行某专业岗位任务；有客观案例反应与评判标准，不是单纯自评。
+
+- **来源：** Senhao Xiong、Yushuang Wu、Haohong Nie、Kuihua Li（2026）。*Teaching higher vocational students to evaluate AI career advice: TRACE scaffolding and appropriate reliance in a cluster-randomised trial*, *British Journal of Guidance & Counselling*，11 月 13 日在线，DOI 10.1080/03069885.2026.2744378。[期刊页面](https://www.tandfonline.com/doi/full/10.1080/03069885.2026.2744378)。关联报告 *Appropriate reliance on AI career advice and unaided transfer: a cluster-randomized trial of the fading TRACE scaffold in Chinese vocational education*，*Frontiers in Psychology*，12 月 23 日接受，DOI 10.3389/fpsyg.2026.1979417，[已公开接受稿摘要](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1979417/abstract)。两报告作者、样本、设计及关键结果高度一致，暂视同一试验；前一篇已见 12 月 31 日工作坊简报，现补入职教专题。
+- **对象与方法：** 重庆三所高职、480 名学生、24 班，按六个教师区组随机分配四种条件（AI+逐步撤除 TRACE 支架、仅 AI、仅 TRACE、均无），四周四次活动。核心比较是有 AI 时增加决策支架，而不是 AI 与无 AI 的比较。
+- **测量与结果：** 第 35 天十个固定建议案例按行动、判断、解释标准评定，AI+TRACE 与仅 AI 的达标反应为 81.3% 对 72.1%；班级调整差 9.06 个百分点，精确检验 Holm 校正 p=.0625，混合模型 OR=1.68。撤除支架后早期独立迁移的推断对分析方法敏感（班级区间跨 0），第 33 天延迟独立迁移接近零。
+- **证据边界：** 仅核验出版商可见摘要，完整任务、量规及数据未能核对；核心比较第 35 天完成 114/120 对 103/120，六对班级、差异脱落及案例低一致性，不以个体层显著性替代分配层级结果。可借鉴撤除支架后的独立决策测评与聚类随机设计，勿将两个 DOI 作独立样本合并。后续须查全文、重叠程度及分析方案。
+
 ## 2026-12-31｜补查 2 篇：高职护理 OSCE 与中职议论文反馈
 
 ### 实践技能：高职老年护理分站实操考核（AI 与 VR/AR 结合，是否内嵌待核）
